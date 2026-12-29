@@ -163,7 +163,7 @@ namespace Ephy.ProfileMigrator {
         } catch (GLib.KeyFileError error) {
         }
         if (tryexec == null)
-            keyfile.set_string (GLib.KeyFileDesktop.GROUP, GLib.KeyFileDesktop.KEY_TRY_EXEC, "oculus-web");
+            keyfile.set_string (GLib.KeyFileDesktop.GROUP, GLib.KeyFileDesktop.KEY_TRY_EXEC, "orbylis-web");
 
         try {
             keyfile.save_to_file (new_desktop_file_name);
@@ -322,8 +322,8 @@ public static int main (string[] args) {
     };
 
     var option_group = new GLib.OptionGroup ("ephy-profile-migrator",
-                                             N_("Oculus Web profile migrator"),
-                                             N_("Oculus Web profile migrator options"));
+                                             N_("Orbylis Web profile migrator"),
+                                             N_("Orbylis Web profile migrator options"));
     option_group.set_translation_domain (Config.GETTEXT_PACKAGE);
     option_group.add_entries (option_entries);
 

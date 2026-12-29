@@ -1,6 +1,6 @@
 /*
  * SPDX-License-Identifier: GPL-3.0-or-later
- * SPDX-FileCopyrightText: 2026 Oculus Desktop
+ * SPDX-FileCopyrightText: 2026 Orbylis Desktop
  *
  * Ask about this page: a side pane next to the tabs, with the Marble Ask panel in it. It answers questions about the
  * page that is open, using the model that runs on this computer. What the model can do is what Marble's page pack lets
@@ -16,12 +16,12 @@
  * An answer belongs to one page. When that page goes (another tab, another address, a new document), the pane starts
  * over with a new panel and stops the old one's question, so a late answer has nowhere to appear.
  */
-namespace Oculus {
+namespace Orbylis {
 
 // What WebKit gives Marble's page adapters: a script run in the isolated world, its result as text. The pack's scripts
 // only read. It and the two classes below hold the pane weakly: the registry that holds them must not keep a window alive
 public class ViewScripts : Marble.ScriptRunner {
-    private const string SCRIPT_WORLD = "oculus-ask";
+    private const string SCRIPT_WORLD = "orbylis-ask";
 
     private weak AskHost? host;
 
@@ -203,7 +203,7 @@ public class AskHost : Gtk.Box {
         } catch (Error e) {
             warning ("Ask tools: %s", e.message);
         }
-        fresh.use_tools (tools, "com.oculusdesktop.web", "page.translate");
+        fresh.use_tools (tools, "org.orbylis.web", "page.translate");
     }
 
     // The panel puts itself in its own registry, so the two would keep each other alive once it is off screen

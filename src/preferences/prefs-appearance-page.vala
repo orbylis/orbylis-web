@@ -24,7 +24,7 @@ public class PrefsAppearancePage : Adw.PreferencesPage {
     private GLib.Cancellable? cancellable;
 
     class construct {
-        set_template_from_resource ("/com/oculusdesktop/web/gtk/prefs-appearance-page.ui");
+        set_template_from_resource ("/org/orbylis/web/gtk/prefs-appearance-page.ui");
 
         /* Fonts */
         bind_template_child_full ("use_gnome_fonts_row", false, 0);

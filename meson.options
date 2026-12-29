@@ -7,7 +7,7 @@ option('developer_mode',
 option('tech_preview',
   type: 'boolean',
   value: false,
-  description: 'Enable Oculus Web Technology Preview branding'
+  description: 'Enable Orbylis Web Technology Preview branding'
 )
 
 option('profile',

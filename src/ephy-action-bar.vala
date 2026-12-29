@@ -25,7 +25,7 @@ namespace Ephy {
         private uint downloads_button_attention_timeout_id;
 
         class construct {
-            set_template_from_resource ("/com/oculusdesktop/web/gtk/action-bar.ui");
+            set_template_from_resource ("/org/orbylis/web/gtk/action-bar.ui");
 
             bind_template_child_full ("toolbar", false, 0);
             bind_template_child_full ("tab_button", false, 0);

@@ -149,7 +149,7 @@ public class ClearDataView : Adw.NavigationPage {
     private GLib.Cancellable? cancellable;
 
     class construct {
-        set_template_from_resource ("/com/oculusdesktop/web/gtk/clear-data-view.ui");
+        set_template_from_resource ("/org/orbylis/web/gtk/clear-data-view.ui");
 
         typeof (Granite.HeaderLabel).ensure ();
 

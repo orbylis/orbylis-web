@@ -1,5 +1,5 @@
 /*
- *  This file is part of Oculus Web. GPL-3.0-or-later.
+ *  This file is part of Orbylis Web. GPL-3.0-or-later.
  */
 
 /* Stand-ins for Mauborgne and for the keyring's sync service, on the test's private bus. Every login is made up. */
@@ -224,7 +224,7 @@ public class FakeItems {
     }
 }
 
-[DBus (name = "com.oculusdesktop.KeyringCloudSync1")]
+[DBus (name = "org.orbylis.KeyringCloudSync1")]
 public class FakeCloudSync : Object {
     private DBusConnection connection;
     private uint registration;
@@ -245,12 +245,12 @@ public class FakeCloudSync : Object {
     public void up () {
         try {
             connection = Bus.get_sync (BusType.SESSION);
-            registration = connection.register_object ("/com/oculusdesktop/KeyringCloudSync", this);
+            registration = connection.register_object ("/org/orbylis/KeyringCloudSync", this);
         } catch (Error e) {
             error ("%s", e.message);
         }
         has_name = false;
-        owner = Bus.own_name_on_connection (connection, "com.oculusdesktop.KeyringCloudSync", BusNameOwnerFlags.NONE,
+        owner = Bus.own_name_on_connection (connection, "org.orbylis.KeyringCloudSync", BusNameOwnerFlags.NONE,
                                             () => { has_name = true; });
         fake_wait (() => has_name, "the sync service's name");
     }
@@ -272,9 +272,9 @@ public class FakeCloudSync : Object {
         var changed = new VariantBuilder (VariantType.VARDICT);
         changed.add ("{sv}", "Enabled", new Variant.boolean (value));
         try {
-            connection.emit_signal (null, "/com/oculusdesktop/KeyringCloudSync", "org.freedesktop.DBus.Properties",
+            connection.emit_signal (null, "/org/orbylis/KeyringCloudSync", "org.freedesktop.DBus.Properties",
                                     "PropertiesChanged",
-                                    new Variant ("(s@a{sv}@as)", "com.oculusdesktop.KeyringCloudSync1", changed.end (),
+                                    new Variant ("(s@a{sv}@as)", "org.orbylis.KeyringCloudSync1", changed.end (),
                                                  new Variant.strv ({})));
         } catch (Error e) {
             error ("%s", e.message);

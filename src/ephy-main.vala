@@ -19,7 +19,7 @@
  *  along with Epiphany.  If not, see <http://www.gnu.org/licenses/>.
  */
 
-/* The oculus-web program: reads the command line and runs EphyShell. */
+/* The orbylis-web program: reads the command line and runs EphyShell. */
 
 private static bool open_in_new_window = false;
 
@@ -65,7 +65,7 @@ private static bool application_mode_cb (string option_name, string? value, void
 }
 
 private static bool option_version_cb (string option_name, string? value, void* data) throws GLib.OptionError {
-    print ("%s %s\n", "Oculus Web", Config.VERSION);
+    print ("%s %s\n", "Orbylis Web", Config.VERSION);
 
     GLib.Process.exit (0);
 }
@@ -186,7 +186,7 @@ private static int run (ref string[] args) {
     Ephy.debug_init ();
 
     var option_context = new GLib.OptionContext ("");
-    var option_group = new GLib.OptionGroup ("oculus-web", "Oculus Web", N_("Oculus Web options"));
+    var option_group = new GLib.OptionGroup ("orbylis-web", "Orbylis Web", N_("Orbylis Web options"));
 
     option_group.set_translation_domain (Config.GETTEXT_PACKAGE);
     option_group.add_entries (option_entries);
@@ -263,7 +263,7 @@ private static int run (ref string[] args) {
     if (incognito_mode)
         flags |= Ephy.FileHelpersFlags.STEAL_DATA;
 
-    /* On the first start, bring across the data of an earlier Oculus Web or of GNOME Web, and give web apps the new ID
+    /* On the first start, bring across the data of an earlier Orbylis Web or of GNOME Web, and give web apps the new ID
      * (ADR 0040). It has to run before the profile folder is created and before any setting is read. */
     if (!incognito_mode && !private_instance && !automation_mode)
         Ephy.profile_utils_migrate_app_data ();
@@ -284,7 +284,7 @@ private static int run (ref string[] args) {
     if (!(private_instance && profile_directory == null) && !incognito_mode && !automation_mode) {
         /* If the migration fails we don't really want to continue. */
         if (!Ephy.profile_utils_do_migration (profile_directory, -1, false)) {
-            print ("Failed to run the migrator process, Oculus Web will now abort.\n");
+            print ("Failed to run the migrator process, Orbylis Web will now abort.\n");
             return 1;
         }
     }
@@ -348,8 +348,8 @@ private static int run (ref string[] args) {
     }
 
     if (mode == Ephy.EmbedShellMode.BROWSER || mode == Ephy.EmbedShellMode.INCOGNITO) {
-        GLib.Environment.set_prgname ("oculus-web");
-        GLib.Environment.set_application_name ("Oculus Web");
+        GLib.Environment.set_prgname ("orbylis-web");
+        GLib.Environment.set_application_name ("Orbylis Web");
 
         Gtk.Window.set_default_icon_name (Config.APPLICATION_ID);
     }

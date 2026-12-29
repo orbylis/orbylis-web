@@ -721,7 +721,7 @@ private class CmdWebAppInstall : GLib.Object {
             GLib.Bytes? bytes = null;
 
             try {
-                bytes = GLib.resources_lookup_data ("/com/oculusdesktop/web/page-icons/web-app-icon-missing.svg",
+                bytes = GLib.resources_lookup_data ("/org/orbylis/web/page-icons/web-app-icon-missing.svg",
                                                     GLib.ResourceLookupFlags.NONE);
             } catch (GLib.Error e) {
             }

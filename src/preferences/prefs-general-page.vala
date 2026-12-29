@@ -66,7 +66,7 @@ public class PrefsGeneralPage : Adw.PreferencesPage {
     public signal void webapp_additional_row_activated ();
 
     class construct {
-        set_template_from_resource ("/com/oculusdesktop/web/gtk/prefs-general-page.ui");
+        set_template_from_resource ("/org/orbylis/web/gtk/prefs-general-page.ui");
 
         /* Web Application */
         bind_template_child_full ("webapp_box", false, 0);
@@ -423,7 +423,7 @@ public class PrefsGeneralPage : Adw.PreferencesPage {
     }
 
     private void create_add_language_dialog () {
-        var builder = new Gtk.Builder.from_resource ("/com/oculusdesktop/web/gtk/prefs-lang-dialog.ui");
+        var builder = new Gtk.Builder.from_resource ("/org/orbylis/web/gtk/prefs-lang-dialog.ui");
         var dialog = new Granite.Dialog ();
         dialog.title = _("Add Language");
         dialog.modal = true;

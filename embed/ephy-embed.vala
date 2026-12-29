@@ -152,7 +152,7 @@ public sealed class Embed : Gtk.Box {
 
         if (web_view.is_controlled_by_automation) {
             /* Translators: this means WebDriver control. */
-            var banner = new Adw.Banner (_("Oculus Web is being controlled by automation"));
+            var banner = new Adw.Banner (_("Orbylis Web is being controlled by automation"));
             banner.set_revealed (true);
 
             add_top_widget (banner, EmbedTopWidgetPolicy.RETAIN_ON_TRANSITION);
@@ -165,7 +165,7 @@ public sealed class Embed : Gtk.Box {
 
     /* What a new tab shows while there is no history to make an overview of */
     private void add_welcome () {
-        var page = new Granite.Placeholder (_("Welcome to Oculus Web")) {
+        var page = new Granite.Placeholder (_("Welcome to Orbylis Web")) {
             description = _("Start browsing and your most-visited sites will appear here."),
             icon = new GLib.ThemedIcon (Config.APPLICATION_ID),
             hexpand = true,
@@ -376,7 +376,7 @@ public sealed class Embed : Gtk.Box {
             if (fullscreen_message_id != 0)
                 GLib.Source.remove (fullscreen_message_id);
             fullscreen_message_id = EmbedC.timeout_add_seconds (5, fullscreen_message_timeout_cb, this);
-            GLib.Source.set_name_by_id (fullscreen_message_id, "[oculus-web] fullscreen_message_label_hide");
+            GLib.Source.set_name_by_id (fullscreen_message_id, "[orbylis-web] fullscreen_message_label_hide");
         }
     }
 
@@ -467,7 +467,7 @@ public sealed class Embed : Gtk.Box {
              *  over a series of links, the overlay widget doesn't flicker on and off. */
             if (pop_statusbar_later_source_id == 0) {
                 pop_statusbar_later_source_id = EmbedC.timeout_add_once (250, pop_statusbar_later_cb, this);
-                GLib.Source.set_name_by_id (pop_statusbar_later_source_id, "[oculus-web] pop_statusbar_later_cb");
+                GLib.Source.set_name_by_id (pop_statusbar_later_source_id, "[orbylis-web] pop_statusbar_later_cb");
             }
         }
     }
@@ -493,7 +493,7 @@ public sealed class Embed : Gtk.Box {
 
         if (fraction == 1.0 || !loading) {
             clear_progress_source_id = EmbedC.timeout_add_once (500, clear_progress_cb, this);
-            GLib.Source.set_name_by_id (clear_progress_source_id, "[oculus-web] clear_progress_cb");
+            GLib.Source.set_name_by_id (clear_progress_source_id, "[orbylis-web] clear_progress_cb");
         } else {
             progress.set_visible (true);
         }
@@ -537,7 +537,7 @@ public sealed class Embed : Gtk.Box {
          * loading them all.
          */
         delayed_request_source_id = EmbedC.timeout_add_once (300, load_delayed_request_if_mapped, this);
-        GLib.Source.set_name_by_id (delayed_request_source_id, "[oculus-web] load_delayed_request_if_mapped");
+        GLib.Source.set_name_by_id (delayed_request_source_id, "[orbylis-web] load_delayed_request_if_mapped");
     }
 
     private void restored_window_cb () {

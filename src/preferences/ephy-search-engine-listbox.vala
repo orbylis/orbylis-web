@@ -11,7 +11,7 @@ public sealed class SearchEngineListBox : Adw.Bin {
     public signal void add_search_engine_row_activated ();
 
     class construct {
-        set_template_from_resource ("/com/oculusdesktop/web/gtk/search-engine-listbox.ui");
+        set_template_from_resource ("/org/orbylis/web/gtk/search-engine-listbox.ui");
 
         bind_template_child_full ("list", false, 0);
     }

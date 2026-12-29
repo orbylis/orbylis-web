@@ -97,7 +97,7 @@ private class ReaderRequest : GLib.Object {
         GLib.Bytes style_css;
 
         try {
-            style_css = GLib.resources_lookup_data ("/com/oculusdesktop/web/readability/reader.css",
+            style_css = GLib.resources_lookup_data ("/org/orbylis/web/readability/reader.css",
                                                     GLib.ResourceLookupFlags.NONE);
         } catch (GLib.Error e) {
             GLib.error ("%s", e.message);
@@ -163,7 +163,7 @@ private class ReaderRequest : GLib.Object {
         GLib.Bytes bytes;
 
         try {
-            bytes = GLib.resources_lookup_data ("/com/oculusdesktop/web/readability/Readability.js",
+            bytes = GLib.resources_lookup_data ("/org/orbylis/web/readability/Readability.js",
                                                 GLib.ResourceLookupFlags.NONE);
         } catch (GLib.Error error) {
             EmbedC.critical ("Failed to get Readability.js from resources: %s", error.message);
@@ -173,7 +173,7 @@ private class ReaderRequest : GLib.Object {
         unowned uint8[] script = bytes.get_data ();
         view.evaluate_javascript.begin ((string) script, script.length,
                                         Defines.EPHY_READER_SCRIPT_WORLD_NAME,
-                                        "resource:///com/oculusdesktop/web/readability/Readability.js",
+                                        "resource:///org/orbylis/web/readability/Readability.js",
                                         cancellable,
                                         (source, result) => {
             readability_js_finished ((WebKit.WebView) source, result);

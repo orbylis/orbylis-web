@@ -1,5 +1,5 @@
 [Desktop Entry]
-Exec=oculus-web %U
+Exec=orbylis-web %U
 StartupNotify=true
 Terminal=false
 Type=Application

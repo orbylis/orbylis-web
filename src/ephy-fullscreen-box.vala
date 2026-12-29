@@ -82,7 +82,7 @@ namespace Ephy {
         }
 
         class construct {
-            set_template_from_resource ("/com/oculusdesktop/web/gtk/fullscreen-box.ui");
+            set_template_from_resource ("/org/orbylis/web/gtk/fullscreen-box.ui");
 
             bind_template_child_full ("toolbar_view", false, 0);
 

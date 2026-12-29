@@ -25,90 +25,90 @@ msgstr ""
 "X-Generator: Minairó 1.17.0\n"
 "X-Project-Style: gnome\n"
 
-#: data/com.oculusdesktop.web.desktop.in.in:2
-msgid "Oculus Web"
-msgstr "Oculus Web"
+#: data/org.orbylis.web.desktop.in.in:2
+msgid "Orbylis Web"
+msgstr "Orbylis Web"
 
-#: data/com.oculusdesktop.web.desktop.in.in:3
+#: data/org.orbylis.web.desktop.in.in:3
 msgid "Web Browser"
 msgstr "Navegador web"
 
-#: data/com.oculusdesktop.web.desktop.in.in:4
-#: data/com.oculusdesktop.web.metainfo.xml.in.in:7
+#: data/org.orbylis.web.desktop.in.in:4
+#: data/org.orbylis.web.metainfo.xml.in.in:7
 msgid "Browse the web"
 msgstr "Navega per la web"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/com.oculusdesktop.web.desktop.in.in:6
+#: data/org.orbylis.web.desktop.in.in:6
 msgid "web;browser;internet;"
 msgstr "web;navegador;Internet;"
 
-#: data/com.oculusdesktop.web.desktop.in.in:20
+#: data/org.orbylis.web.desktop.in.in:20
 msgid "New Window"
 msgstr "Finestra nova"
 
-#: data/com.oculusdesktop.web.desktop.in.in:24
+#: data/org.orbylis.web.desktop.in.in:24
 msgid "New Incognito Window"
 msgstr "Finestra d'incògnit nova"
 
-#: data/com.oculusdesktop.web.metainfo.xml.in.in:9
+#: data/org.orbylis.web.metainfo.xml.in.in:9
 msgid ""
-"The web browser of Oculus Desktop: a simple, clean, beautiful view of the "
+"The web browser of Orbylis Desktop: a simple, clean, beautiful view of the "
 "web, with parental controls, activity history and questions about the page "
 "you are reading, answered on your computer."
 msgstr ""
 
-#: data/com.oculusdesktop.web.metainfo.xml.in.in:14
-msgid "Oculus Web is based on GNOME Web."
+#: data/org.orbylis.web.metainfo.xml.in.in:14
+msgid "Orbylis Web is based on GNOME Web."
 msgstr ""
 
-#: data/com.oculusdesktop.web.metainfo.xml.in.in:20
+#: data/org.orbylis.web.metainfo.xml.in.in:20
 msgid "A browser window"
 msgstr "Una finestra del navegador"
 
-#: data/com.oculusdesktop.web.metainfo.xml.in.in:48
+#: data/org.orbylis.web.metainfo.xml.in.in:48
 msgid ""
-"The browser is now called Oculus Web everywhere, and its version follows the "
-"Oculus Platform."
+"The browser is now called Orbylis Web everywhere, and its version follows the "
+"Orbylis Platform."
 msgstr ""
 
-#: data/com.oculusdesktop.web.metainfo.xml.in.in:49
+#: data/org.orbylis.web.metainfo.xml.in.in:49
 msgid "Firefox Sync and web extensions are no longer part of it."
 msgstr ""
 
-#: data/com.oculusdesktop.web.gschema.xml:12
+#: data/org.orbylis.web.gschema.xml:12
 msgid "Browse with caret"
 msgstr "Navega amb el cursor"
 
-#: data/com.oculusdesktop.web.gschema.xml:16
+#: data/org.orbylis.web.gschema.xml:16
 msgid "Home page"
 msgstr "Pàgina d'inici"
 
-#: data/com.oculusdesktop.web.gschema.xml:17
+#: data/org.orbylis.web.gschema.xml:17
 msgid "Address of the user’s home page."
 msgstr "Adreça de la pàgina d'inici de l'usuari."
 
-#: data/com.oculusdesktop.web.gschema.xml:21
+#: data/org.orbylis.web.gschema.xml:21
 msgid "Default search engine"
 msgstr "Motor de cerca per defecte"
 
-#: data/com.oculusdesktop.web.gschema.xml:22
+#: data/org.orbylis.web.gschema.xml:22
 msgid "Name of the search engine selected by default."
 msgstr "Nom del motor de cerca seleccionat per defecte."
 
-#: data/com.oculusdesktop.web.gschema.xml:26
+#: data/org.orbylis.web.gschema.xml:26
 msgid "Incognito search engine"
 msgstr "Motor de cerca d'incògnit"
 
-#: data/com.oculusdesktop.web.gschema.xml:27
+#: data/org.orbylis.web.gschema.xml:27
 msgid "Name of the search engine selected in incognito mode."
 msgstr "Nom del motor de cerca seleccionat en mode d'incògnit."
 
-#: data/com.oculusdesktop.web.gschema.xml:38
+#: data/org.orbylis.web.gschema.xml:38
 msgid "List of the search engines."
 msgstr "Llistat dels cercadors."
 
-#: data/com.oculusdesktop.web.gschema.xml:39
+#: data/org.orbylis.web.gschema.xml:39
 msgid ""
 "List of the search engines. It is an array of vardicts with each vardict "
 "corresponding to a search engine, and with the following supported keys: "
@@ -122,31 +122,31 @@ msgstr ""
 "cerca substituït per %s. - bang: el «bang» (paraula de drecera) del motor de "
 "cerca."
 
-#: data/com.oculusdesktop.web.gschema.xml:49
+#: data/org.orbylis.web.gschema.xml:49
 msgid "Enable Search Suggestions"
 msgstr "Habilita els suggeriments de cerca"
 
-#: data/com.oculusdesktop.web.gschema.xml:50
+#: data/org.orbylis.web.gschema.xml:50
 msgid "Whether to show Search Suggestion in url entry popdown."
 msgstr ""
 "Si s'ha de mostrar el suggeriment de cerca al desplegable d'entrada URL."
 
-#: data/com.oculusdesktop.web.gschema.xml:54
+#: data/org.orbylis.web.gschema.xml:54
 msgid "Force new windows to be opened in tabs"
 msgstr "Força les finestres noves a obrir-se en pestanyes"
 
-#: data/com.oculusdesktop.web.gschema.xml:55
+#: data/org.orbylis.web.gschema.xml:55
 msgid ""
 "Force new window requests to be opened in tabs instead of using a new window."
 msgstr ""
 "Força les peticions de finestres noves a obrir-se en pestanyes en lloc de "
 "finestres noves."
 
-#: data/com.oculusdesktop.web.gschema.xml:62
+#: data/org.orbylis.web.gschema.xml:62
 msgid "Whether to automatically restore the last session"
 msgstr "Si s'ha de restaurar de forma automàtica la darrera sessió"
 
-#: data/com.oculusdesktop.web.gschema.xml:63
+#: data/org.orbylis.web.gschema.xml:63
 msgid ""
 "Defines how the session will be restored during startup. Allowed values are "
 "“always” (the previous state of the application is always restored) and "
@@ -156,7 +156,7 @@ msgstr ""
 "«always» (l'estat previ de l'aplicació sempre es restaura), «crashed» (la "
 "sessió només es restaura si l'aplicació falla)."
 
-#: data/com.oculusdesktop.web.gschema.xml:67
+#: data/org.orbylis.web.gschema.xml:67
 msgid ""
 "Whether to delay loading of tabs that are not immediately visible on session "
 "restore"
@@ -164,7 +164,7 @@ msgstr ""
 "Si s'ha de retardar la càrrega de pestanyes que no són visibles "
 "immediatament a la sessió restaurada"
 
-#: data/com.oculusdesktop.web.gschema.xml:68
+#: data/org.orbylis.web.gschema.xml:68
 msgid ""
 "When this option is set to true, tabs will not start loading until the user "
 "switches to them, upon session restore."
@@ -173,11 +173,11 @@ msgstr ""
 "carregar-se fins que l'usuari ho marque, una vegada que la sessió haja estat "
 "restaurada."
 
-#: data/com.oculusdesktop.web.gschema.xml:72
+#: data/org.orbylis.web.gschema.xml:72
 msgid "List of adblock filters"
 msgstr "Llista de filtres de bloqueig publicitari"
 
-#: data/com.oculusdesktop.web.gschema.xml:73
+#: data/org.orbylis.web.gschema.xml:73
 msgid ""
 "List of URLs with content filtering rules in JSON format to be used by the "
 "ad blocker."
@@ -185,13 +185,13 @@ msgstr ""
 "Llista d'URL amb regles de filtrat en format JSON a usar per al filtre de "
 "bloqueig publicitari."
 
-#: data/com.oculusdesktop.web.gschema.xml:77
+#: data/org.orbylis.web.gschema.xml:77
 msgid "Whether to ask for setting browser as default"
 msgstr ""
 "Si s'ha de demanar si es vol configurar el navegador com a navegador per "
 "defecte"
 
-#: data/com.oculusdesktop.web.gschema.xml:78
+#: data/org.orbylis.web.gschema.xml:78
 msgid ""
 "When this option is set to true, browser will ask for being default if it is "
 "not already set."
@@ -199,22 +199,22 @@ msgstr ""
 "Quan aquesta opció s'estableix com certa, el navegador demanarà si s'ha de "
 "configurar com a navegador per defecte si encara no ho és."
 
-#: data/com.oculusdesktop.web.gschema.xml:82
+#: data/org.orbylis.web.gschema.xml:82
 msgid "Start in incognito mode"
 msgstr "Inicia en mode d'incògnit"
 
-#: data/com.oculusdesktop.web.gschema.xml:83
+#: data/org.orbylis.web.gschema.xml:83
 msgid ""
 "When this option is set to true, browser will always start in incognito mode"
 msgstr ""
 "Quan aquesta opció s'habilita com certa, el navegador s'iniciarà sempre en "
 "mode d'incògnit"
 
-#: data/com.oculusdesktop.web.gschema.xml:87
+#: data/org.orbylis.web.gschema.xml:87
 msgid "Active clear data items."
 msgstr "Activa la neteja d'elements de dades."
 
-#: data/com.oculusdesktop.web.gschema.xml:88
+#: data/org.orbylis.web.gschema.xml:88
 msgid ""
 "Selection (bitmask) which clear data items should be active by default. 1 = "
 "Cookies, 2 = HTTP disk cache, 4 = Local storage data, 8 = Offline web "
@@ -229,13 +229,13 @@ msgstr ""
 "connectors, 128 = memòria cau de polítiques HSTS, 256 = dades de prevenció "
 "del seguiment intel·ligent."
 
-#: data/com.oculusdesktop.web.gschema.xml:94
+#: data/org.orbylis.web.gschema.xml:94
 msgid "Expand tabs size to fill the available space on the tabs bar."
 msgstr ""
 "Expandeix la mida de les pestanyes per a omplir l'espai disponible a la "
 "barra de pestanyes."
 
-#: data/com.oculusdesktop.web.gschema.xml:95
+#: data/org.orbylis.web.gschema.xml:95
 msgid ""
 "If enabled the tabs will expand to use the entire available space in the "
 "tabs bar. This setting is ignored in Pantheon desktop."
@@ -244,19 +244,19 @@ msgstr ""
 "disponible en la barra de pestanyes. Aquesta configuració s'ignora a "
 "l'escriptori Pantheon."
 
-#: data/com.oculusdesktop.web.gschema.xml:99
+#: data/org.orbylis.web.gschema.xml:99
 msgid "Show url bar at bottom"
 msgstr "Mostra la barra d'URL a la part inferior"
 
-#: data/com.oculusdesktop.web.gschema.xml:100
+#: data/org.orbylis.web.gschema.xml:100
 msgid "Whether to show url bar on bottom."
 msgstr "Si s'ha de mostrar la barra d'URL a la part inferior."
 
-#: data/com.oculusdesktop.web.gschema.xml:104
+#: data/org.orbylis.web.gschema.xml:104
 msgid "The visibility policy for the tabs bar."
 msgstr "La política de visibilitat de la barra de pestanyes."
 
-#: data/com.oculusdesktop.web.gschema.xml:105
+#: data/org.orbylis.web.gschema.xml:105
 msgid ""
 "Controls when the tabs bar is shown. Possible values are “always” (the tabs "
 "bar is always shown), “more-than-one” (the tabs bar is only shown if there’s "
@@ -269,21 +269,21 @@ msgstr ""
 "barra de pestanyes no es mostra mai). Aquesta configuració s'ignora a "
 "l'escriptori Pantheon, i s'usa el valor «sempre»."
 
-#: data/com.oculusdesktop.web.gschema.xml:109
+#: data/org.orbylis.web.gschema.xml:109
 msgid "Keep window open when closing last tab"
 msgstr "Mantén la finestra oberta quan es tanque l'última pestanya"
 
-#: data/com.oculusdesktop.web.gschema.xml:110
+#: data/org.orbylis.web.gschema.xml:110
 msgid "If enabled application window is kept open when closing the last tab."
 msgstr ""
 "Si s'habilita la finestra d'aplicació es manté oberta quan es tanque "
 "l'última pestanya."
 
-#: data/com.oculusdesktop.web.gschema.xml:114
+#: data/org.orbylis.web.gschema.xml:114
 msgid "Show the WebKit features preferences page."
 msgstr "Mostra la pàgina de preferències de les característiques del WebKit."
 
-#: data/com.oculusdesktop.web.gschema.xml:115
+#: data/org.orbylis.web.gschema.xml:115
 msgid ""
 "Controls whether the preferences window shows the page which allows toggling "
 "experimental and development WebKit features. This setting is ignored in "
@@ -293,13 +293,13 @@ msgstr ""
 "les característiques experimentals i de desenvolupament del WebKit. Aquesta "
 "configuració s'ignora a la vista prèvia tècnica, i sempre s'utilitza «true»."
 
-#: data/com.oculusdesktop.web.gschema.xml:119
+#: data/org.orbylis.web.gschema.xml:119
 msgid "Show internal WebKit features in the features preferences page."
 msgstr ""
 "Mostra les característiques internes del WebKit a la pàgina de preferències "
 "de característiques."
 
-#: data/com.oculusdesktop.web.gschema.xml:120
+#: data/org.orbylis.web.gschema.xml:120
 msgid ""
 "Controls whether the features page in the preferences window shows internal "
 "WebKit features."
@@ -307,11 +307,11 @@ msgstr ""
 "Controla si la pàgina de característiques a la finestra de preferències "
 "mostra característiques internes del WebKit."
 
-#: data/com.oculusdesktop.web.gschema.xml:126
+#: data/org.orbylis.web.gschema.xml:126
 msgid "Reader mode article font style."
 msgstr "Estil del tipus de lletra pels articles en mode de lectura."
 
-#: data/com.oculusdesktop.web.gschema.xml:127
+#: data/org.orbylis.web.gschema.xml:127
 msgid ""
 "Chooses the style of the main body text for articles in reader mode. "
 "Possible values are “sans” and “serif”."
@@ -319,11 +319,11 @@ msgstr ""
 "Tria l'estil del text del cos principal pels articles en mode de lectura. "
 "Els valors possibles són «sans» i «serif»."
 
-#: data/com.oculusdesktop.web.gschema.xml:131
+#: data/org.orbylis.web.gschema.xml:131
 msgid "Reader mode color scheme."
 msgstr "Esquema de colors en mode de lectura."
 
-#: data/com.oculusdesktop.web.gschema.xml:132
+#: data/org.orbylis.web.gschema.xml:132
 msgid ""
 "Selects the style of colors for articles displayed in reader mode. Possible "
 "values are “light” (dark text on light background) and “dark” (light text on "
@@ -336,25 +336,25 @@ msgstr ""
 "sistemes que proporcionen una preferència d'estil fosc per a tot el sistema, "
 "com ara GNOME 42 i posteriors."
 
-#: data/com.oculusdesktop.web.gschema.xml:138
+#: data/org.orbylis.web.gschema.xml:138
 msgid "Minimum font size"
 msgstr "Mida mínima del tipus de lletra"
 
-#: data/com.oculusdesktop.web.gschema.xml:142
+#: data/org.orbylis.web.gschema.xml:142
 #, fuzzy
 msgid "Use system fonts"
 msgstr "Utilitza tipus de lletra personalitzats"
 
-#: data/com.oculusdesktop.web.gschema.xml:143
+#: data/org.orbylis.web.gschema.xml:143
 #, fuzzy
 msgid "Use the system font settings."
 msgstr "Useu paràmetres del tipus de lletra GNOME."
 
-#: data/com.oculusdesktop.web.gschema.xml:147
+#: data/org.orbylis.web.gschema.xml:147
 msgid "Custom sans-serif font"
 msgstr "Personalitza el tipus de lletra Sans-serif"
 
-#: data/com.oculusdesktop.web.gschema.xml:148
+#: data/org.orbylis.web.gschema.xml:148
 msgid ""
 "A value to be used to override sans-serif desktop font when use-gnome-fonts "
 "is set."
@@ -362,11 +362,11 @@ msgstr ""
 "Un valor que s'ha d'utilitzar per a sobreescriure el tipus de lletra de  "
 "l'escriptori sans-serif quan s'estableix use-gnome-fonts."
 
-#: data/com.oculusdesktop.web.gschema.xml:152
+#: data/org.orbylis.web.gschema.xml:152
 msgid "Custom serif font"
 msgstr "Personalitza el tipus de lletra serif"
 
-#: data/com.oculusdesktop.web.gschema.xml:153
+#: data/org.orbylis.web.gschema.xml:153
 msgid ""
 "A value to be used to override serif desktop font when use-gnome-fonts is "
 "set."
@@ -374,11 +374,11 @@ msgstr ""
 "Un valor que s'ha d'utilitzar per sobreescriure el tipus de lletra "
 "d'escriptori serif quan s'estableix use-gnome-fonts."
 
-#: data/com.oculusdesktop.web.gschema.xml:157
+#: data/org.orbylis.web.gschema.xml:157
 msgid "Custom monospace font"
 msgstr "Personalitza el tipus de lletra monospace"
 
-#: data/com.oculusdesktop.web.gschema.xml:158
+#: data/org.orbylis.web.gschema.xml:158
 msgid ""
 "A value to be used to override monospace desktop font when use-gnome-fonts "
 "is set."
@@ -386,78 +386,78 @@ msgstr ""
 "Un valor que s'utilitzarà per a sobreescriure el tipus de lletra "
 "d'escriptori monospace quan es configure use-gnome-fonts."
 
-#: data/com.oculusdesktop.web.gschema.xml:162
+#: data/org.orbylis.web.gschema.xml:162
 msgid "Use a custom CSS"
 msgstr "Usa un CSS personalitzat"
 
-#: data/com.oculusdesktop.web.gschema.xml:163
+#: data/org.orbylis.web.gschema.xml:163
 msgid "Use a custom CSS file to modify websites own CSS."
 msgstr ""
 "Useu un fitxer CSS personalitzat per a modificar el CSS dels llocs web."
 
-#: data/com.oculusdesktop.web.gschema.xml:167
+#: data/org.orbylis.web.gschema.xml:167
 msgid "Use a custom JS"
 msgstr "Usa un JS personalitzat"
 
-#: data/com.oculusdesktop.web.gschema.xml:168
+#: data/org.orbylis.web.gschema.xml:168
 msgid "Use a custom JS file to modify websites."
 msgstr "Useu un JS personalitzat per a modificar llocs web."
 
-#: data/com.oculusdesktop.web.gschema.xml:172
+#: data/org.orbylis.web.gschema.xml:172
 msgid "Enable spell checking"
 msgstr "Habilita el verificador ortogràfic"
 
-#: data/com.oculusdesktop.web.gschema.xml:173
+#: data/org.orbylis.web.gschema.xml:173
 msgid "Spell check any text typed in editable areas."
 msgstr "Corregeix l'ortografia de qualsevol text escrit en àrees editables."
 
-#: data/com.oculusdesktop.web.gschema.xml:177
+#: data/org.orbylis.web.gschema.xml:177
 msgid "Default encoding"
 msgstr "Codificació per defecte"
 
-#: data/com.oculusdesktop.web.gschema.xml:178
+#: data/org.orbylis.web.gschema.xml:178
 msgid ""
 "Default encoding. Accepted values are the ones WebKitGTK can understand."
 msgstr ""
 "Codificació per defecte. Els valors acceptats són els que WebKitGTK+ pot "
 "entendre."
 
-#: data/com.oculusdesktop.web.gschema.xml:182
+#: data/org.orbylis.web.gschema.xml:182
 #: src/resources/gtk/prefs-general-page.blp:207
 msgid "Languages"
 msgstr "Llengües"
 
-#: data/com.oculusdesktop.web.gschema.xml:183
+#: data/org.orbylis.web.gschema.xml:183
 msgid ""
 "Preferred languages. Array of locale codes or “system” to use current locale."
 msgstr ""
 "Llengües preferides. Matriu amb els codis localitzats o «sistema» per a usar "
 "com localització actual."
 
-#: data/com.oculusdesktop.web.gschema.xml:187
+#: data/org.orbylis.web.gschema.xml:187
 msgid "Allow popups"
 msgstr "Permet finestres emergents"
 
-#: data/com.oculusdesktop.web.gschema.xml:188
+#: data/org.orbylis.web.gschema.xml:188
 msgid ""
 "Allow sites to open new windows using JavaScript (if JavaScript is enabled)."
 msgstr ""
 "Permet als llocs que obrin finestres noves usant JavaScript (si JavaScript "
 "està habilitat)."
 
-#: data/com.oculusdesktop.web.gschema.xml:192
+#: data/org.orbylis.web.gschema.xml:192
 msgid "Hide cookie banner"
 msgstr "Amaga el bàner de les galetes"
 
-#: data/com.oculusdesktop.web.gschema.xml:193
+#: data/org.orbylis.web.gschema.xml:193
 msgid "Hide cookie banners."
 msgstr "Amaga els bàners de les galetes."
 
-#: data/com.oculusdesktop.web.gschema.xml:197
+#: data/org.orbylis.web.gschema.xml:197
 msgid "User agent"
 msgstr "Agent d'usuari"
 
-#: data/com.oculusdesktop.web.gschema.xml:198
+#: data/org.orbylis.web.gschema.xml:198
 msgid ""
 "String that will be used as user agent, to identify the browser to the web "
 "servers."
@@ -465,11 +465,11 @@ msgstr ""
 "Cadena que s'usarà com agent d'usuari per a identificar el navegador als "
 "servidors web."
 
-#: data/com.oculusdesktop.web.gschema.xml:202
+#: data/org.orbylis.web.gschema.xml:202
 msgid "Enable adblock"
 msgstr "Habilita el bloqueig publicitari"
 
-#: data/com.oculusdesktop.web.gschema.xml:203
+#: data/org.orbylis.web.gschema.xml:203
 msgid ""
 "Whether to block the embedded advertisements that web pages might want to "
 "show."
@@ -477,27 +477,27 @@ msgstr ""
 "Si s'han de bloquejar els anuncis incrustats que les pàgines web poden "
 "mostrar."
 
-#: data/com.oculusdesktop.web.gschema.xml:207
+#: data/org.orbylis.web.gschema.xml:207
 msgid "Remember passwords"
 msgstr "Recorda les contrasenyes"
 
-#: data/com.oculusdesktop.web.gschema.xml:208
+#: data/org.orbylis.web.gschema.xml:208
 msgid "Whether to store and prefill passwords in websites."
 msgstr "Si s'han d'emmagatzemar i pre-omplir contrasenyes en llocs web."
 
-#: data/com.oculusdesktop.web.gschema.xml:212
+#: data/org.orbylis.web.gschema.xml:212
 msgid "Autofill form data"
 msgstr "Ompli automàticament les dades dels formularis"
 
-#: data/com.oculusdesktop.web.gschema.xml:213
+#: data/org.orbylis.web.gschema.xml:213
 msgid "Whether to auto fill form data in websites."
 msgstr "Si s'han d'omplir automàticament els formularis dels llocs web."
 
-#: data/com.oculusdesktop.web.gschema.xml:217
+#: data/org.orbylis.web.gschema.xml:217
 msgid "Enable site-specific quirks"
 msgstr "Habilita peculiaritats en llocs web específics"
 
-#: data/com.oculusdesktop.web.gschema.xml:218
+#: data/org.orbylis.web.gschema.xml:218
 msgid ""
 "Enable quirks to make specific websites work better. You might want to "
 "disable this setting if debugging a specific issue."
@@ -506,19 +506,19 @@ msgstr ""
 "És possible que vulgueu desactivar aquest paràmetre si depureu un problema "
 "específic."
 
-#: data/com.oculusdesktop.web.gschema.xml:222
+#: data/org.orbylis.web.gschema.xml:222
 msgid "Enable Intelligent Tracking Prevention (ITP)"
 msgstr "Habilita la Prevenció de Seguiment Intel·ligent (PSI)"
 
-#: data/com.oculusdesktop.web.gschema.xml:223
+#: data/org.orbylis.web.gschema.xml:223
 msgid "Whether to enable Intelligent Tracking Prevention."
 msgstr "Si s'ha d'habilitar la Prevenció de Seguiment Intel·ligent (PSI)."
 
-#: data/com.oculusdesktop.web.gschema.xml:227
+#: data/org.orbylis.web.gschema.xml:227
 msgid "Allow websites to store local website data"
 msgstr "Permet que els llocs web emmagatzemen dades locals web"
 
-#: data/com.oculusdesktop.web.gschema.xml:228
+#: data/org.orbylis.web.gschema.xml:228
 msgid ""
 "Whether to allow websites to store cookies, local storage data, and "
 "IndexedDB databases. Disabling this will break many websites."
@@ -526,23 +526,23 @@ msgstr ""
 "Si els llocs web poden emmagatzemar galetes, dades locals i bases de dades "
 "IndexedDB. Si no es permet, molts llocs no funcionaran bé."
 
-#: data/com.oculusdesktop.web.gschema.xml:232
+#: data/org.orbylis.web.gschema.xml:232
 msgid "Default zoom level for new pages"
 msgstr "Nivell de zoom predeterminat per a pàgines noves"
 
-#: data/com.oculusdesktop.web.gschema.xml:236
+#: data/org.orbylis.web.gschema.xml:236
 msgid "Default reader mode zoom level."
 msgstr "Nivell de zoom predeterminat en el mode de lectura."
 
-#: data/com.oculusdesktop.web.gschema.xml:237
+#: data/org.orbylis.web.gschema.xml:237
 msgid "Sets the zoom level for reader mode pages."
 msgstr "Estableix el nivell de zoom per a les pàgines en mode de lectura."
 
-#: data/com.oculusdesktop.web.gschema.xml:241
+#: data/org.orbylis.web.gschema.xml:241
 msgid "Enable autosearch"
 msgstr "Habilita la cerca automàtica"
 
-#: data/com.oculusdesktop.web.gschema.xml:242
+#: data/org.orbylis.web.gschema.xml:242
 msgid ""
 "Whether to automatically search the web when something that does not look "
 "like a URL is entered in the address bar. If this setting is disabled, "
@@ -554,11 +554,11 @@ msgstr ""
 "desactivat tot es carregarà com a URL tret que se seleccione explícitament "
 "un motor de cerca des del menú desplegable."
 
-#: data/com.oculusdesktop.web.gschema.xml:246
+#: data/org.orbylis.web.gschema.xml:246
 msgid "Enable mouse gestures"
 msgstr "Habilita els gestos del ratolí"
 
-#: data/com.oculusdesktop.web.gschema.xml:247
+#: data/org.orbylis.web.gschema.xml:247
 msgid ""
 "Whether to enable mouse gestures. Mouse gestures are based on Opera’s "
 "behaviour and are activated using the middle mouse button + gesture."
@@ -567,35 +567,35 @@ msgstr ""
 "de l'Opera i es poden habilitar utilitzant el botó central del ratolí més el "
 "gest corresponent."
 
-#: data/com.oculusdesktop.web.gschema.xml:251
+#: data/org.orbylis.web.gschema.xml:251
 msgid "Enable navigation gestures"
 msgstr "Habilita els gestos de navegació"
 
-#: data/com.oculusdesktop.web.gschema.xml:252
+#: data/org.orbylis.web.gschema.xml:252
 msgid "Whether to enable back and forward navigation gestures."
 msgstr "Si s'han d'activar els gestos de navegació avant i arrere."
 
-#: data/com.oculusdesktop.web.gschema.xml:256
+#: data/org.orbylis.web.gschema.xml:256
 msgid "Last upload directory"
 msgstr "Últim directori de pujada"
 
-#: data/com.oculusdesktop.web.gschema.xml:257
+#: data/org.orbylis.web.gschema.xml:257
 msgid "Keep track of last upload directory"
 msgstr "Fes un seguiment de l'últim directori de pujada"
 
-#: data/com.oculusdesktop.web.gschema.xml:261
+#: data/org.orbylis.web.gschema.xml:261
 msgid "Last download directory"
 msgstr "Últim directori de descàrrega"
 
-#: data/com.oculusdesktop.web.gschema.xml:262
+#: data/org.orbylis.web.gschema.xml:262
 msgid "Keep track of last download directory"
 msgstr "Fes un seguiment de l'últim directori de baixada"
 
-#: data/com.oculusdesktop.web.gschema.xml:266
+#: data/org.orbylis.web.gschema.xml:266
 msgid "Hardware acceleration policy"
 msgstr "Política d'acceleració de maquinari"
 
-#: data/com.oculusdesktop.web.gschema.xml:267
+#: data/org.orbylis.web.gschema.xml:267
 msgid ""
 "Whether to enable hardware acceleration. Possible values are “always” and "
 "“never”. Hardware acceleration may be required to achieve acceptable "
@@ -608,27 +608,27 @@ msgstr ""
 "els requisits d'ús de la memòria i pot exposar errors greus de controladors "
 "gràfics específics del maquinari."
 
-#: data/com.oculusdesktop.web.gschema.xml:271
+#: data/org.orbylis.web.gschema.xml:271
 msgid "Always ask for download directory"
 msgstr "Pregunta sempre pel directori de baixada"
 
-#: data/com.oculusdesktop.web.gschema.xml:272
+#: data/org.orbylis.web.gschema.xml:272
 msgid "Whether to present a directory chooser dialog for every download."
 msgstr "Si s'ha de mostrar el diàleg per a escollir directori a cada baixada."
 
-#: data/com.oculusdesktop.web.gschema.xml:276
+#: data/org.orbylis.web.gschema.xml:276
 msgid "Enable immediately switch to new open tab"
 msgstr "Activa immediatament el canvi a una pestanya oberta nova"
 
-#: data/com.oculusdesktop.web.gschema.xml:277
+#: data/org.orbylis.web.gschema.xml:277
 msgid "Whether to automatically switch to a new open tab."
 msgstr "Si s'ha de canviar automàticament a una pestanya oberta nova."
 
-#: data/com.oculusdesktop.web.gschema.xml:281
+#: data/org.orbylis.web.gschema.xml:281
 msgid "Show developer actions"
 msgstr "Mostra les accions per a desenvolupadors"
 
-#: data/com.oculusdesktop.web.gschema.xml:282
+#: data/org.orbylis.web.gschema.xml:282
 msgid ""
 "Whether to show developer context menu actions. This allows use of the Page "
 "Source and Inspect Element actions."
@@ -636,46 +636,46 @@ msgstr ""
 "Si cal mostrar les accions del menú contextual per als desenvolupadors. Això "
 "permet l'ús de les accions Codi font de la pàgina i Inspecciona l'element."
 
-#: data/com.oculusdesktop.web.gschema.xml:286
+#: data/org.orbylis.web.gschema.xml:286
 msgid "Always show full URL"
 msgstr "Mostra sempre l'URL complet"
 
-#: data/com.oculusdesktop.web.gschema.xml:287
+#: data/org.orbylis.web.gschema.xml:287
 msgid "Whether to show the full URL in the address bar even when unfocused."
 msgstr ""
 "Si s'ha de mostrar l'URL complet a la barra d'adreces fins i tot quan no "
 "està enfocat."
 
-#: data/com.oculusdesktop.web.gschema.xml:291
+#: data/org.orbylis.web.gschema.xml:291
 msgid "Automatically open URIs"
 msgstr "Obri automàticament els URI"
 
-#: data/com.oculusdesktop.web.gschema.xml:292
+#: data/org.orbylis.web.gschema.xml:292
 msgid "This is a permission map of security origins to URL schemes."
 msgstr ""
 "Aquest és un mapa de permisos d'origen de seguretat per als esquemes d'URL."
 
-#: data/com.oculusdesktop.web.gschema.xml:298
+#: data/org.orbylis.web.gschema.xml:298
 msgid "Web application additional URLs"
 msgstr "URL addicionals de l'aplicació web"
 
-#: data/com.oculusdesktop.web.gschema.xml:299
+#: data/org.orbylis.web.gschema.xml:299
 msgid "The list of URLs that should be opened by the web application"
 msgstr "Llista d'URL que han de ser obertes per l'aplicació web"
 
-#: data/com.oculusdesktop.web.gschema.xml:303
+#: data/org.orbylis.web.gschema.xml:303
 msgid "Show navigation buttons in WebApp"
 msgstr "Mostra els botons de navegació a WebApp"
 
-#: data/com.oculusdesktop.web.gschema.xml:304
+#: data/org.orbylis.web.gschema.xml:304
 msgid "Whether to show buttons for navigation in WebApp."
 msgstr "Si s'han de mostrar els botons de navegació a WebApp."
 
-#: data/com.oculusdesktop.web.gschema.xml:308
+#: data/org.orbylis.web.gschema.xml:308
 msgid "Run in background"
 msgstr "Executa en segon pla"
 
-#: data/com.oculusdesktop.web.gschema.xml:309
+#: data/org.orbylis.web.gschema.xml:309
 msgid ""
 "If enabled, application continues running in the background after closing "
 "the window."
@@ -683,19 +683,19 @@ msgstr ""
 "Si està habilitat, l'aplicació continua executant-se en segon pla després de "
 "tancar la finestra."
 
-#: data/com.oculusdesktop.web.gschema.xml:313
+#: data/org.orbylis.web.gschema.xml:313
 msgid "WebApp is system-wide"
 msgstr "WebApp és de tot el sistema"
 
-#: data/com.oculusdesktop.web.gschema.xml:314
+#: data/org.orbylis.web.gschema.xml:314
 msgid "If enabled, application cannot be edited or removed."
 msgstr "Si s'habilita, l'aplicació no es pot editar ni eliminar."
 
-#: data/com.oculusdesktop.web.gschema.xml:320
+#: data/org.orbylis.web.gschema.xml:320
 msgid "The downloads folder"
 msgstr "La carpeta de baixades"
 
-#: data/com.oculusdesktop.web.gschema.xml:321
+#: data/org.orbylis.web.gschema.xml:321
 msgid ""
 "The path of the folder where to download files to; or “Downloads” to use the "
 "default downloads folder, or “Desktop” to use the desktop folder."
@@ -704,11 +704,11 @@ msgstr ""
 "carpeta de baixades per defecte, o «Escriptori» per a usar la carpeta de "
 "l'escriptori."
 
-#: data/com.oculusdesktop.web.gschema.xml:328
+#: data/org.orbylis.web.gschema.xml:328
 msgid "Window position"
 msgstr "Posició de la finestra"
 
-#: data/com.oculusdesktop.web.gschema.xml:329
+#: data/org.orbylis.web.gschema.xml:329
 msgid ""
 "The position to use for a new window that is not restored from a previous "
 "session."
@@ -716,11 +716,11 @@ msgstr ""
 "La posició per a usar una finestra nova que no es restaura des d'una sessió "
 "prèvia."
 
-#: data/com.oculusdesktop.web.gschema.xml:333
+#: data/org.orbylis.web.gschema.xml:333
 msgid "Window size"
 msgstr "Mida de la finestra"
 
-#: data/com.oculusdesktop.web.gschema.xml:334
+#: data/org.orbylis.web.gschema.xml:334
 msgid ""
 "The size to use for a new window that is not restored from a previous "
 "session."
@@ -728,11 +728,11 @@ msgstr ""
 "La mida a usar per a una finestra nova que no restaura des d'una sessió "
 "prèvia."
 
-#: data/com.oculusdesktop.web.gschema.xml:338
+#: data/org.orbylis.web.gschema.xml:338
 msgid "Is maximized"
 msgstr "Està maximitzada"
 
-#: data/com.oculusdesktop.web.gschema.xml:339
+#: data/org.orbylis.web.gschema.xml:339
 msgid ""
 "Whether a new window that is not restored from a previous session should be "
 "initially maximized."
@@ -740,11 +740,11 @@ msgstr ""
 "Si s'hauria de permetre que una finestra nova que no ha estat restaurada des "
 "d'una sessió prèvia estiga maximitzada inicialment."
 
-#: data/com.oculusdesktop.web.gschema.xml:354
+#: data/org.orbylis.web.gschema.xml:354
 msgid "Disable forward and back buttons"
 msgstr "Inhabilita els botons següent i arrere"
 
-#: data/com.oculusdesktop.web.gschema.xml:355
+#: data/org.orbylis.web.gschema.xml:355
 msgid ""
 "If set to “true”, forward and back buttons are disabled, preventing users "
 "from accessing immediate browser history"
@@ -752,12 +752,12 @@ msgstr ""
 "Si s'estableix «true», els botons següent i arrere estan inhabilitats, "
 "prevenint que els usuaris puguen accedir a l'històric de navegació recent"
 
-#: data/com.oculusdesktop.web.gschema.xml:378
+#: data/org.orbylis.web.gschema.xml:378
 msgid "Decision to apply when microphone permission is requested for this host"
 msgstr ""
 "Decisió a aplicar quan es demana el permís del micròfon per a aquest servidor"
 
-#: data/com.oculusdesktop.web.gschema.xml:379
+#: data/org.orbylis.web.gschema.xml:379
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s microphone. The “undecided” default means the browser "
@@ -770,14 +770,14 @@ msgstr ""
 "«Permet» i «Denega», vol dir que prendrà la decisió automàticament sota "
 "demanda."
 
-#: data/com.oculusdesktop.web.gschema.xml:383
+#: data/org.orbylis.web.gschema.xml:383
 msgid ""
 "Decision to apply when geolocation permission is requested for this host"
 msgstr ""
 "Decisió a aplicar quan se sol·licite el permís de geolocalització per a "
 "aquest servidor"
 
-#: data/com.oculusdesktop.web.gschema.xml:384
+#: data/org.orbylis.web.gschema.xml:384
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s location. The “undecided” default means the browser "
@@ -789,13 +789,13 @@ msgstr ""
 "que el navegador necessita demanar permís a l'usuari, mentre que «Permet» i "
 "«Denega», vol dir que prendrà la decisió automàticament sota demanda."
 
-#: data/com.oculusdesktop.web.gschema.xml:388
+#: data/org.orbylis.web.gschema.xml:388
 msgid ""
 "Decision to apply when notification permission is requested for this host"
 msgstr ""
 "Decisió a aplicar quan es demana permís de notificació per a aquest servidor"
 
-#: data/com.oculusdesktop.web.gschema.xml:389
+#: data/org.orbylis.web.gschema.xml:389
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to show notifications. The “undecided” default means the browser needs to "
@@ -807,14 +807,14 @@ msgstr ""
 "navegador necessita demanar permís a l'usuari, mentre que «Permet» i "
 "«Denega», vol dir que prendrà la decisió automàticament sota demanda."
 
-#: data/com.oculusdesktop.web.gschema.xml:393
+#: data/org.orbylis.web.gschema.xml:393
 msgid ""
 "Decision to apply when save password permission is requested for this host"
 msgstr ""
 "Decisió a aplicar quan es demana el permís de guardar la contrasenya per a "
 "aquest servidor"
 
-#: data/com.oculusdesktop.web.gschema.xml:394
+#: data/org.orbylis.web.gschema.xml:394
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to save passwords. The “undecided” default means the browser needs to ask "
@@ -826,13 +826,13 @@ msgstr ""
 "necessita demanar permís a l'usuari, mentre que «Permet» i «Denega», vol dir "
 "que prendrà la decisió automàticament sota demanda."
 
-#: data/com.oculusdesktop.web.gschema.xml:398
+#: data/org.orbylis.web.gschema.xml:398
 msgid "Decision to apply when webcam permission is requested for this host"
 msgstr ""
 "Decisió a aplicar quan es demana el permís per la càmera web per a aquest "
 "servidor"
 
-#: data/com.oculusdesktop.web.gschema.xml:399
+#: data/org.orbylis.web.gschema.xml:399
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s webcam. The “undecided” default means the browser needs "
@@ -844,13 +844,13 @@ msgstr ""
 "necessita demanar permís a l'usuari, mentre que «Permet» i «Denega», vol dir "
 "que prendrà la decisió automàticament sota demanda."
 
-#: data/com.oculusdesktop.web.gschema.xml:403
+#: data/org.orbylis.web.gschema.xml:403
 msgid "Decision to apply when display permission is requested for this host"
 msgstr ""
 "Decisió a aplicar quan es demana el permís de visualització per a aquest "
 "servidor"
 
-#: data/com.oculusdesktop.web.gschema.xml:404
+#: data/org.orbylis.web.gschema.xml:404
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s display. The “undecided” default means the browser "
@@ -862,14 +862,14 @@ msgstr ""
 "que el navegador necessita demanar permís a l'usuari, mentre que «Permet» i "
 "«Denega», vol dir que prendrà la decisió automàticament sota demanda."
 
-#: data/com.oculusdesktop.web.gschema.xml:408
+#: data/org.orbylis.web.gschema.xml:408
 msgid ""
 "Decision to apply when advertisement permission is requested for this host"
 msgstr ""
 "Decisió a aplicar quan es demana el permís per a publicitat web per a aquest "
 "servidor"
 
-#: data/com.oculusdesktop.web.gschema.xml:409
+#: data/org.orbylis.web.gschema.xml:409
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to allow advertisements. The “undecided” default means the browser global "
@@ -881,13 +881,13 @@ msgstr ""
 "necessita demanar permís a l'usuari, mentre que «allow» i «deny», vol dir "
 "que prendrà la decisió automàticament sota demanda."
 
-#: data/com.oculusdesktop.web.gschema.xml:413
+#: data/org.orbylis.web.gschema.xml:413
 msgid "Decision to apply when an autoplay policy is requested for this host"
 msgstr ""
 "Decisió a aplicar quan es demana una política de reproducció automàtica per "
 "a aquest amfitrió"
 
-#: data/com.oculusdesktop.web.gschema.xml:414
+#: data/org.orbylis.web.gschema.xml:414
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to autoplay. The “undecided” default means to allow autoplay of muted media, "
@@ -910,12 +910,12 @@ msgid "Version %s"
 msgstr "Versió %s"
 
 #: embed/ephy-about-handler.vala:113
-msgid "Oculus Web Technology Preview"
-msgstr "Tecnologia de previsualització Oculus Web"
+msgid "Orbylis Web Technology Preview"
+msgstr "Tecnologia de previsualització Orbylis Web"
 
 #: embed/ephy-about-handler.vala:129
-msgid "About Oculus Web"
-msgstr "Quant a l’Oculus Web"
+msgid "About Orbylis Web"
+msgstr "Quant a l’Orbylis Web"
 
 #: embed/ephy-about-handler.vala:133
 msgid "A simple, clean, beautiful view of the web"
@@ -955,8 +955,8 @@ msgstr ""
 
 #. Displayed when opening the browser for the first time.
 #: embed/ephy-about-handler.vala:311
-msgid "Welcome to Oculus Web"
-msgstr "Vos donem la benvinguda a l’Oculus Web"
+msgid "Welcome to Orbylis Web"
+msgstr "Vos donem la benvinguda a l’Orbylis Web"
 
 #: embed/ephy-about-handler.vala:311
 msgid "Start browsing and your most-visited sites will appear here."
@@ -1155,8 +1155,8 @@ msgstr "Pestanya nova"
 
 #: embed/ephy-embed-shell.vala:554
 #, c-format
-msgid "URI %s not authorized to access Oculus Web resource %s"
-msgstr "L'URI %s no està autoritzat a accedir al recurs de l'Oculus Web %s"
+msgid "URI %s not authorized to access Orbylis Web resource %s"
+msgstr "L'URI %s no està autoritzat a accedir al recurs de l'Orbylis Web %s"
 
 #: embed/ephy-embed-utils.vala:73
 #, c-format
@@ -1178,8 +1178,8 @@ msgstr ", «%s»"
 
 #. Translators: this means WebDriver control.
 #: embed/ephy-embed.vala:149
-msgid "Oculus Web is being controlled by automation"
-msgstr "Oculus Web està sent controlat per automatització"
+msgid "Orbylis Web is being controlled by automation"
+msgstr "Orbylis Web està sent controlat per automatització"
 
 #. Translators: 'ESC' and 'F11' are keyboard keys.
 #: embed/ephy-embed.vala:368
@@ -1757,8 +1757,8 @@ msgstr "Vaja! Sembla que hi ha un problema"
 #. Error details when a site cannot be loaded due to a page crash error.
 #: embed/ephy-web-view.vala:2012
 #, c-format
-msgid "The page %s may have caused Oculus Web to close unexpectedly."
-msgstr "La pàgina %s pot haver fet que l’Oculus Web es tanque inesperadament."
+msgid "The page %s may have caused Orbylis Web to close unexpectedly."
+msgstr "La pàgina %s pot haver fet que l’Orbylis Web es tanque inesperadament."
 
 #. Further error details when a site cannot be loaded due to a page crash error.
 #: embed/ephy-web-view.vala:2016
@@ -2186,47 +2186,47 @@ msgstr "Contrasenya en un formulari a %s"
 msgid "Password record not found"
 msgstr "No s'ha pogut trobar %s."
 
-#: oculus/ask.vala:96
+#: orbylis/ask.vala:96
 msgid "Ask about this page…"
 msgstr ""
 
-#: oculus/ask.vala:99
+#: orbylis/ask.vala:99
 msgid "Select some text on the page first."
 msgstr ""
 
-#: oculus/ask.vala:101
+#: orbylis/ask.vala:101
 msgid "Summarize"
 msgstr ""
 
-#: oculus/ask.vala:101
+#: orbylis/ask.vala:101
 msgid "Summarize this page in a few sentences."
 msgstr ""
 
-#: oculus/ask.vala:102
+#: orbylis/ask.vala:102
 msgid "Key points"
 msgstr ""
 
-#: oculus/ask.vala:102
+#: orbylis/ask.vala:102
 msgid "List the key points of this page as short bullet points."
 msgstr ""
 
-#: oculus/ask.vala:103
+#: orbylis/ask.vala:103
 msgid "Explain selection"
 msgstr ""
 
-#: oculus/ask.vala:103
+#: orbylis/ask.vala:103
 msgid "Explain the selected text in simple words."
 msgstr ""
 
-#: oculus/ask.vala:104
+#: orbylis/ask.vala:104
 msgid "Translate selection"
 msgstr ""
 
-#: oculus/ask.vala:104
+#: orbylis/ask.vala:104
 msgid "Translate the selected text into English."
 msgstr ""
 
-#: oculus/ask.vala:244
+#: orbylis/ask.vala:244
 msgid "Your next question is about the selected text."
 msgstr ""
 
@@ -2276,15 +2276,15 @@ msgid "_Undo"
 msgstr "_Desfés"
 
 #: src/bookmarks/ephy-bookmarks-import.vala:83
-msgid "File is not a valid Oculus Web bookmarks file: missing tags table"
+msgid "File is not a valid Orbylis Web bookmarks file: missing tags table"
 msgstr ""
-"El fitxer no és un fitxer vàlid d'adreça d'interés d'Oculus Web: falta la "
+"El fitxer no és un fitxer vàlid d'adreça d'interés d'Orbylis Web: falta la "
 "taula d'etiquetes"
 
 #: src/bookmarks/ephy-bookmarks-import.vala:103
-msgid "File is not a valid Oculus Web bookmarks file: missing bookmarks table"
+msgid "File is not a valid Orbylis Web bookmarks file: missing bookmarks table"
 msgstr ""
-"El fitxer no és un fitxer vàlid d'adreça d'interés d'Oculus Web: falta la "
+"El fitxer no és un fitxer vàlid d'adreça d'interés d'Orbylis Web: falta la "
 "taula d'adreces d'interés"
 
 #: src/bookmarks/ephy-bookmarks-import.vala:207
@@ -2521,7 +2521,7 @@ msgid "URL …"
 msgstr "URL …"
 
 #: src/ephy-main.vala:189
-msgid "Oculus Web options"
+msgid "Orbylis Web options"
 msgstr ""
 
 #: src/ephy-passwords-view.vala:137
@@ -2568,13 +2568,13 @@ msgstr "Llocs on s'ha trobat aquest rastrejador"
 
 #: src/ephy-privacy-report.vala:188
 #, c-format
-msgid "Oculus Web prevented %u tracker from following you across websites"
+msgid "Orbylis Web prevented %u tracker from following you across websites"
 msgid_plural ""
-"Oculus Web prevented %u trackers from following you across websites"
+"Orbylis Web prevented %u trackers from following you across websites"
 msgstr[0] ""
-"L’Oculus Web ha evitat que %u rastrejador vos seguisca per llocs web"
+"L’Orbylis Web ha evitat que %u rastrejador vos seguisca per llocs web"
 msgstr[1] ""
-"L’Oculus Web ha evitat que %u rastrejadors vos seguisquen per llocs web"
+"L’Orbylis Web ha evitat que %u rastrejadors vos seguisquen per llocs web"
 
 #. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
 #: src/ephy-security-dialog.vala:104
@@ -2869,17 +2869,17 @@ msgstr[1] "%d operacions de baixada actives"
 
 #: src/ephy-window.vala:2432
 msgid ""
-"Use Oculus Web as your default web browser and for opening external links"
+"Use Orbylis Web as your default web browser and for opening external links"
 msgstr ""
-"Utilitzeu l’Oculus Web com a navegador web per defecte i per a obrir "
+"Utilitzeu l’Orbylis Web com a navegador web per defecte i per a obrir "
 "enllaços externs"
 
 #: src/ephy-window.vala:2434
 msgid ""
-"Use Oculus Web Technology Preview as your default web browser and for "
+"Use Orbylis Web Technology Preview as your default web browser and for "
 "opening external links"
 msgstr ""
-"Utilitzeu la versió preliminar de la tecnologia Oculus Web com a navegador "
+"Utilitzeu la versió preliminar de la tecnologia Orbylis Web com a navegador "
 "web predeterminat i per a obrir enllaços externs"
 
 #: src/ephy-window.vala:2436
@@ -3309,11 +3309,11 @@ msgid "Specifies the profile where the migrator should run"
 msgstr "Especifica el perfil que hauria d'executar el migrador"
 
 #: src/profile-migrator/ephy-profile-migrator.vala:325
-msgid "Oculus Web profile migrator"
+msgid "Orbylis Web profile migrator"
 msgstr ""
 
 #: src/profile-migrator/ephy-profile-migrator.vala:326
-msgid "Oculus Web profile migrator options"
+msgid "Orbylis Web profile migrator options"
 msgstr ""
 
 #: src/resources/gtk/action-bar-end.blp:28
@@ -3677,7 +3677,7 @@ msgstr "Informe de pri_vacitat"
 msgid "Passw_ords"
 msgstr "C_ontrasenyes"
 
-#. Oculus: a side pane that answers questions about the page, with a model that runs on this computer
+#. Orbylis: a side pane that answers questions about the page, with a model that runs on this computer
 #: src/resources/gtk/page-menu-button.blp:81
 msgid "_Ask About This Page"
 msgstr ""
@@ -4827,14 +4827,14 @@ msgstr "_Habilita"
 #~ "la web, aquest és el vostre navegador."
 
 #~ msgid "Web is often referred to by its code name, Epiphany."
-#~ msgstr "La Web és sovint referida pel seu nom en clau, Oculus Web."
+#~ msgstr "La Web és sovint referida pel seu nom en clau, Orbylis Web."
 
 #~ msgid "The GNOME Project"
 #~ msgstr "El projecte GNOME"
 
 #, c-format
 #~ msgid "%s’s GNOME Web on %s"
-#~ msgstr "%s de Oculus Web a %s"
+#~ msgstr "%s de Orbylis Web a %s"
 
 #, c-format
 #~ msgid "Failed to get desktop filename for webapp id %s"
@@ -5004,8 +5004,8 @@ msgstr "_Habilita"
 #~ "or endorsed by Mozilla."
 #~ msgstr ""
 #~ "Inicieu la sessió amb el vostre compte del Mozilla per a sincronitzar les "
-#~ "vostres dades amb el Oculus Web i el Firefox en altres ordinadors. El "
-#~ "Oculus Web no és Firefox i Mozilla no el produeix ni en dona suport."
+#~ "vostres dades amb el Orbylis Web i el Firefox en altres ordinadors. El "
+#~ "Orbylis Web no és Firefox i Mozilla no el produeix ni en dona suport."
 
 #~ msgid "Mozilla Account"
 #~ msgstr "Compte de Mozilla"
@@ -5049,8 +5049,8 @@ msgstr "_Habilita"
 #~ msgid "_Help"
 #~ msgstr "A_juda"
 
-#~ msgid "_About Oculus Web"
-#~ msgstr "_Quant al Oculus Web"
+#~ msgid "_About Orbylis Web"
+#~ msgstr "_Quant al Orbylis Web"
 
 #~ msgid "Add New Extension"
 #~ msgstr "Afig una extensió nova"
@@ -5063,7 +5063,7 @@ msgstr "_Habilita"
 #~ "and add web extensions, visit <a href=\"https://"
 #~ "addons.mozilla.org\">addons.mozilla.org</a>"
 #~ msgstr ""
-#~ "Oculus Web és compatible amb extensions web per a Mozilla Firefox. Per a "
+#~ "Orbylis Web és compatible amb extensions web per a Mozilla Firefox. Per a "
 #~ "trobar i afegir extensions web, visiteu <a href=\"https://"
 #~ "addons.mozilla.org\">addons.mozilla.org</a>"
 
@@ -5113,8 +5113,8 @@ msgstr "_Habilita"
 #~ msgid "Failed to determine initiating URI"
 #~ msgstr "No s'ha pogut determinar l'URI iniciador"
 
-#~ msgid "Oculus Web Canary"
-#~ msgstr "Versions de prova de l'Oculus Web"
+#~ msgid "Orbylis Web Canary"
+#~ msgstr "Versions de prova de l'Orbylis Web"
 
 #~ msgid "translator-credits"
 #~ msgstr ""

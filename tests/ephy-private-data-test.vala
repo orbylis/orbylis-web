@@ -84,7 +84,7 @@ int main (string[] args) {
             return 1;
         /* A choice made earlier in an ordinary window */
         FileUtils.set_contents (Path.build_filename (profile, "permissions.ini"),
-                                "[com/oculusdesktop/web/permissions/https/saved.example/0]\n" +
+                                "[org/orbylis/web/permissions/https/saved.example/0]\n" +
                                 "video-device-permission='allow'\n");
     } catch (Error e) {
         return 1;

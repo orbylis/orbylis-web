@@ -25,7 +25,7 @@ public sealed class SearchEngineRow : Adw.ActionRow {
     public unowned Ephy.SearchEngine search_engine { private get; construct; }
 
     class construct {
-        set_template_from_resource ("/com/oculusdesktop/web/gtk/search-engine-row.ui");
+        set_template_from_resource ("/org/orbylis/web/gtk/search-engine-row.ui");
 
         bind_template_callback_full ("on_edit_button_clicked", (GLib.Callback) on_edit_button_clicked);
     }

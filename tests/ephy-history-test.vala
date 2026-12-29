@@ -33,7 +33,7 @@ private Run ensure_empty_history () {
 private Run fixture_run;
 
 private void set_up (void* fixture) {
-    db_dir = Fixtures.make_dir ("oculus-web-history");
+    db_dir = Fixtures.make_dir ("orbylis-web-history");
     db_filename = Path.build_filename (db_dir, "history.db");
     fixture_run = ensure_empty_history ();
 }

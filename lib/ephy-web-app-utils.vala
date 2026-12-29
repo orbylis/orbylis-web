@@ -13,7 +13,7 @@
  *  - Name: the user-visible pretty app name
  *  - Normalized name: lowercase name
  *  - ID: SHA-1 of name
- *  - Epiphany App ID: com.oculusdesktop.web or com.oculusdesktop.web.Devel or com.oculusdesktop.web.Canary
+ *  - Epiphany App ID: org.orbylis.web or org.orbylis.web.Devel or org.orbylis.web.Canary
  *  - GApplication ID: <epiphany-app-id>.WebApp_<id>
  *  - Profile directory: <user-data-dir>/<gapplication-id>
  *  - Desktop file: <user-data-dir>/xdg-desktop-portal/applications/<gapplication-id>.desktop
@@ -220,7 +220,7 @@ namespace Ephy {
     }
 
     private string build_exec_string (string profile_dir, string address) {
-        string raw = "oculus-web --application-mode --profile=%s %s".printf (GLib.Shell.quote (profile_dir),
+        string raw = "orbylis-web --application-mode --profile=%s %s".printf (GLib.Shell.quote (profile_dir),
                                                                              GLib.Shell.quote (address));
 
         return escape_exec_string (raw);
@@ -512,7 +512,7 @@ namespace Ephy {
 
         /* sandbox should take the code path above */
         if (Xdp.Portal.running_under_sandbox ()) {
-            C.warning ("Oculus Web is sandboxed but the DynamicLauncher portal is unavailable; can't use web app functionality");
+            C.warning ("Orbylis Web is sandboxed but the DynamicLauncher portal is unavailable; can't use web app functionality");
             return null;
         }
 
@@ -591,24 +591,24 @@ namespace Ephy {
 
     public void web_application_initialize_settings (string profile_directory, WebApplicationOptions options) {
         string name = GLib.Path.get_basename (profile_directory);
-        var settings = new GLib.Settings.with_path (Prefs.EPHY_PREFS_WEB_SCHEMA, "/com/oculusdesktop/web/web/");
+        var settings = new GLib.Settings.with_path (Prefs.EPHY_PREFS_WEB_SCHEMA, "/org/orbylis/web/web/");
 
-        string path = GLib.Path.build_path ("/", "/com/oculusdesktop/web/web-apps/", name, "web/");
+        string path = GLib.Path.build_path ("/", "/org/orbylis/web/web-apps/", name, "web/");
         var web_app_settings = new GLib.Settings.with_path (Prefs.EPHY_PREFS_WEB_SCHEMA, path);
 
         foreach (unowned string key in Prefs.ephy_prefs_web_schema)
             web_app_settings.set_value (key, settings.get_value (key));
 
-        settings = new GLib.Settings.with_path (Prefs.EPHY_PREFS_STATE_SCHEMA, "/com/oculusdesktop/web/state/");
+        settings = new GLib.Settings.with_path (Prefs.EPHY_PREFS_STATE_SCHEMA, "/org/orbylis/web/state/");
 
-        path = GLib.Path.build_path ("/", "/com/oculusdesktop/web/web-apps/", name, "state/");
+        path = GLib.Path.build_path ("/", "/org/orbylis/web/web-apps/", name, "state/");
         web_app_settings = new GLib.Settings.with_path (Prefs.EPHY_PREFS_STATE_SCHEMA, path);
 
         foreach (unowned string key in Prefs.ephy_prefs_state_schema)
             web_app_settings.set_value (key, settings.get_value (key));
 
         if (options != WebApplicationOptions.NONE) {
-            path = GLib.Path.build_path ("/", "/com/oculusdesktop/web/web-apps/", name, "webapp/");
+            path = GLib.Path.build_path ("/", "/org/orbylis/web/web-apps/", name, "webapp/");
             web_app_settings = new GLib.Settings.with_path (Prefs.EPHY_PREFS_WEB_APP_SCHEMA, path);
 
             if ((options & WebApplicationOptions.MOBILE_CAPABLE) != 0)
@@ -753,7 +753,7 @@ namespace Ephy {
 
     public bool web_application_is_system (WebApplication app) {
         string name = GLib.Path.get_basename (web_application_get_profile_directory (app.id));
-        string path = GLib.Path.build_path ("/", "/com/oculusdesktop/web/web-apps/", name, "webapp/");
+        string path = GLib.Path.build_path ("/", "/org/orbylis/web/web-apps/", name, "webapp/");
         var web_app_settings = new GLib.Settings.with_path (Prefs.EPHY_PREFS_WEB_APP_SCHEMA, path);
 
         return web_app_settings.get_boolean (Prefs.EPHY_PREFS_WEB_APP_SYSTEM);

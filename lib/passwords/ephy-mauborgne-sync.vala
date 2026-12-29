@@ -1,5 +1,5 @@
 /*
- *  This file is part of Oculus Web. GPL-3.0-or-later.
+ *  This file is part of Orbylis Web. GPL-3.0-or-later.
  */
 
 /* Saved passwords kept the same here and in Mauborgne, over its Credentials1 D-Bus API. Web's own store stays the

@@ -130,7 +130,7 @@ public class DataView : Adw.Bin, Gtk.Buildable {
     class construct {
         typeof (Granite.Placeholder).ensure ();
         typeof (Granite.Toast).ensure ();
-        set_template_from_resource ("/com/oculusdesktop/web/gtk/data-view.ui");
+        set_template_from_resource ("/org/orbylis/web/gtk/data-view.ui");
 
         bind_template_child_full ("toast", false, 0);
         bind_template_child_full ("no_results_page", false, 0);

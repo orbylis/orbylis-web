@@ -1,5 +1,5 @@
 #!/bin/sh
-# Oculus Web is Vala, so GNOME Web's changes can no longer be merged (ADR 0040). This lists the upstream commits
+# Orbylis Web is Vala, so GNOME Web's changes can no longer be merged (ADR 0040). This lists the upstream commits
 # since the last review, to be ported by hand where they matter. After reviewing, put the newest one in
 # scripts/upstream-reviewed and commit that.
 set -eu

@@ -417,14 +417,14 @@ Ephy.formControlsAssociated = function(pageID, frameID, elements, serializer)
         const formElement = element.closest('form');
         if (formElement && !formElements.includes(formElement)) {
             if (!formElement instanceof HTMLFormElement) {
-                Ephy.log('Attempted to find parent HTMLFormElement, but found something else instead; this is probably an Oculus Web bug');
+                Ephy.log('Attempted to find parent HTMLFormElement, but found something else instead; this is probably an Orbylis Web bug');
                 continue;
             }
             formElements.push(formElement);
 
             const manager = Ephy.FormManager.managerForForm(formElement);
             if (!manager) {
-                Ephy.log('Missing form manager for a form element that should have one already; this is probably an Oculus Web bug');
+                Ephy.log('Missing form manager for a form element that should have one already; this is probably an Orbylis Web bug');
                 continue;
             }
             manager.preFillForms();
@@ -1151,7 +1151,7 @@ Ephy.FormManager = class FormManager
             // The name attribute is obsoleted by ID, but lots of websites have
             // missed that memo, so we should check both. We'll check name
             // before ID for compatibility with passwords saved by old versions
-            // of Oculus Web.
+            // of Orbylis Web.
             if (formAuth.usernameNode.name)
                 formAuth.usernameField = formAuth.usernameNode.name;
             else if (formAuth.usernameNode.id)
@@ -1192,7 +1192,7 @@ Ephy.FormManager = class FormManager
         // Currently WebKit doesn't do anything with that event, but we could
         // pretty easily plumb it to InjectedBundlePageFormClient ->
         // APIInjectedBundleFormClient -> WebKitWebFormManager and create a
-        // signal there for Oculus Web to watch. This would probably be ideal.
+        // signal there for Orbylis Web to watch. This would probably be ideal.
         //
         // But it's even easier to just poll the element on an interval for a
         // few seconds. In practice, websites that try to clobber the autofilled

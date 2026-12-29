@@ -134,7 +134,7 @@ private const RegexTest[] TEST_NON_SEARCH_REGEX = {
     /* FAIL:
      * { "192.168.1.1:80 fails to load", false },
      * { "localhost.localdomain 8080/home/", false },
-     * { "com.oculusdesktop.web: failed to start", false },
+     * { "org.orbylis.web: failed to start", false },
      * { "ephy-web-view.c:130 error something", false },
      * { "[f80e::2a1:f85f:fc8f:a0d1]:80", true },
      */
@@ -208,7 +208,7 @@ private void test_ephy_web_view_normalize_or_autosearch (void* fixture) {
 
     unowned Ephy.SearchEngine default_engine = manager.default_engine;
     var test_engine = (Ephy.SearchEngine) Object.new (typeof (Ephy.SearchEngine),
-                                                      "name", "com.oculusdesktop.web.EphyWebViewTest",
+                                                      "name", "org.orbylis.web.EphyWebViewTest",
                                                       "url", "https://duckduckgo.com/?q=%s");
     manager.add_engine (test_engine);
     manager.default_engine = test_engine;

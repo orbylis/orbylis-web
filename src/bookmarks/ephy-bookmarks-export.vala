@@ -43,7 +43,7 @@ private static GLib.Variant build_variant (Ephy.Bookmark bookmark) {
 }
 
 private static void add_to_tags_order_table (GLib.Variant variant, Gvdb.Builder table) {
-    /* A duplicate of the variant is stored so Oculus Web can still access the
+    /* A duplicate of the variant is stored so Orbylis Web can still access the
      * original one while running. */
     var builder = new GLib.VariantBuilder (new GLib.VariantType ("(sa(si))"));
     string tag = variant.get_child_value (0).get_string ();
@@ -168,7 +168,7 @@ public void bookmarks_export (Ephy.BookmarksManager manager,
         var html = new GLib.StringBuilder ("<!DOCTYPE NETSCAPE-Bookmark-file-1>\n");
         html.append ("<META HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=UTF-8\">\n");
         html.append ("<TITLE>Bookmarks</TITLE>\n");
-        html.append ("<H1>Oculus Web Bookmarks</H1>\n");
+        html.append ("<H1>Orbylis Web Bookmarks</H1>\n");
         html.append ("<DL><p>\n");
 
         for (var iter = manager.get_bookmarks ().get_begin_iter (); !iter.is_end (); iter = iter.next ())

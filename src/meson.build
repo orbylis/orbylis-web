@@ -126,7 +126,7 @@ libephymain_deps = [
 libephymain_includes = include_directories(
   '.',
   '..',
-  '../oculus',
+  '../orbylis',
   '../lib/contrib',
   'bookmarks',
   'preferences',
@@ -135,7 +135,7 @@ libephymain_includes = include_directories(
 libephymain = shared_library('ephymain',
   libephymain_sources,
   dependencies: libephymain_deps,
-  c_args: vala_c_args + ['-DGETTEXT_PACKAGE="oculus-web"', '-DGCR_API_SUBJECT_TO_CHANGE'],  # the Vala code does not include config.h
+  c_args: vala_c_args + ['-DGETTEXT_PACKAGE="orbylis-web"', '-DGCR_API_SUBJECT_TO_CHANGE'],  # the Vala code does not include config.h
   vala_args: vala_args + ['--pkg=posix', '--pkg=ephy-embed-c', '--pkg=ephy-bookmarks-c', '--pkg=ephy-gvdb',
                           '--pkg=ephy-dialogs-c', '--pkg=ephy-prefs-c',
                           '--pkg=ephy-commands-c', '--pkg=ephy-toolbar-c', '--pkg=marble-core-1'],  # for the types in the embed and Marble vapis
@@ -168,7 +168,7 @@ ephy_profile_migrator = executable('ephy-profile-migrator',
 )
 
 
-executable('oculus-web-search-provider',
+executable('orbylis-web-search-provider',
   'search-provider/ephy-search-provider.vala',
   'search-provider/ephy-search-provider-main.vala',
   dependencies: ephymain_dep,
@@ -179,7 +179,7 @@ executable('oculus-web-search-provider',
   install_rpath: pkglibdir
 )
 
-executable('oculus-web-webapp-provider',
+executable('orbylis-web-webapp-provider',
   'webapp-provider/ephy-webapp-provider.vala',
   'webapp-provider/ephy-webapp-provider-main.vala',
   dependencies: ephymain_dep,
@@ -193,13 +193,13 @@ executable('oculus-web-webapp-provider',
 gresource_conf = configuration_data()
 gresource_conf.set('appid', application_id)
 resource_files = configure_file(
-  input: 'resources/oculus-web.gresource.xml.in',
-  output: 'oculus-web.gresource.xml',
+  input: 'resources/orbylis-web.gresource.xml.in',
+  output: 'orbylis-web.gresource.xml',
   configuration: gresource_conf
 )
-resources = gnome.compile_resources('oculus-web-resources',
+resources = gnome.compile_resources('orbylis-web-resources',
     resource_files,
-    c_name: 'oculus_web',
+    c_name: 'orbylis_web',
     dependencies: [blueprints],
     source_dir: [
       'resources',
@@ -208,18 +208,18 @@ resources = gnome.compile_resources('oculus-web-resources',
     ]
 )
 
-oculus_web_sources = [
+orbylis_web_sources = [
   'ephy-main.vala',
   resources,
   highlightjs_resources,
   readability_resources
 ]
 
-# Web app launchers written by Oculus Web 51.2 still start the browser by its old name
-install_symlink('epiphany', install_dir: get_option('prefix') / get_option('bindir'), pointing_to: 'oculus-web')
+# Web app launchers written by Orbylis Web 51.2 still start the browser by its old name
+install_symlink('epiphany', install_dir: get_option('prefix') / get_option('bindir'), pointing_to: 'orbylis-web')
 
-oculus_web = executable('oculus-web',
-  oculus_web_sources,
+orbylis_web = executable('orbylis-web',
+  orbylis_web_sources,
   dependencies: ephymain_dep,
   c_args: vala_c_args,
   vala_args: helper_vala_args,

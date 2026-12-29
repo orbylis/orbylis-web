@@ -41,7 +41,7 @@ public sealed class DownloadWidget : Adw.Bin {
     private ulong content_type_id;
 
     class construct {
-        set_template_from_resource ("/com/oculusdesktop/web/gtk/download-widget.ui");
+        set_template_from_resource ("/org/orbylis/web/gtk/download-widget.ui");
 
         bind_template_child_full ("icon", false, 0);
         bind_template_child_full ("filename", false, 0);

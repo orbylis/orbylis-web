@@ -30,7 +30,7 @@ public sealed class HistoryDialogRow : Adw.ActionRow {
     private GLib.Cancellable? cancellable;
 
     class construct {
-        set_template_from_resource ("/com/oculusdesktop/web/gtk/history-dialog-row.ui");
+        set_template_from_resource ("/org/orbylis/web/gtk/history-dialog-row.ui");
 
         bind_template_child_full ("icon", false, 0);
         bind_template_child_full ("check_button", false, 0);

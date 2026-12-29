@@ -1,4 +1,4 @@
-project('oculus-web', 'c', 'vala',
+project('orbylis-web', 'c', 'vala',
   license: 'GPL3+',
   version: '27.0',
   meson_version: '>= 1.1',
@@ -16,9 +16,9 @@ libdir = join_paths(prefix, get_option('libdir'))
 libexecdir = join_paths(prefix, get_option('libexecdir'))
 liblocaledir = join_paths(prefix, libdir, 'locale')
 localedir = join_paths(prefix, get_option('localedir'))
-pkgdatadir = join_paths(datadir, 'oculus-web')
-pkglibdir = join_paths(libdir, 'oculus-web')
-pkglibexecdir = join_paths(libexecdir, 'oculus-web')
+pkgdatadir = join_paths(datadir, 'orbylis-web')
+pkglibdir = join_paths(libdir, 'orbylis-web')
+pkglibexecdir = join_paths(libexecdir, 'orbylis-web')
 servicedir = join_paths(datadir, 'dbus-1', 'services')
 webprocessextensionsdir = join_paths(pkglibdir, 'web-process-extensions')
 
@@ -26,10 +26,10 @@ iso_codes = dependency('iso-codes')
 iso_codes_prefix = iso_codes.get_variable(pkgconfig: 'prefix')
 
 profile = get_option('profile')
-application_id = 'com.oculusdesktop.web'
+application_id = 'org.orbylis.web'
 
 if profile != ''
-  application_id = 'com.oculusdesktop.web.' + profile
+  application_id = 'org.orbylis.web.' + profile
 endif
 
 conf = configuration_data()
@@ -49,7 +49,7 @@ conf.set_quoted('SOURCE_ROOT', meson.project_source_root())
 tech_preview = get_option('tech_preview')
 conf.set10('TECH_PREVIEW', tech_preview)
 conf.set10('CANARY', profile == 'Canary')
-conf.set_quoted('G_LOG_DOMAIN', 'oculus-web')
+conf.set_quoted('G_LOG_DOMAIN', 'orbylis-web')
 
 version_array = meson.project_version().split('.')
 conf.set('EPHY_MAJOR_VERSION', version_array[0].to_int())
@@ -145,7 +145,7 @@ vala_c_args = ['-include', meson.project_build_root() / 'config.h'] + cc.get_sup
 ])
 
 subdir('data')
-subdir('oculus')
+subdir('orbylis')
 subdir('po')
 subdir('third-party')
 subdir('lib')

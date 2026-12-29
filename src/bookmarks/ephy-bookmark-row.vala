@@ -37,7 +37,7 @@ public sealed class Ephy.BookmarkRow : Adw.ActionRow {
     }
 
     class construct {
-        set_template_from_resource ("/com/oculusdesktop/web/gtk/bookmark-row.ui");
+        set_template_from_resource ("/org/orbylis/web/gtk/bookmark-row.ui");
 
         bind_template_child_full ("favicon_image", false, 0);
         bind_template_child_full ("drag_handle", false, 0);

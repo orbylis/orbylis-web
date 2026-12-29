@@ -1,5 +1,5 @@
 /*
- *  This file is part of Oculus Web. GPL-3.0-or-later.
+ *  This file is part of Orbylis Web. GPL-3.0-or-later.
  */
 
 /* Keeping the saved passwords and Mauborgne the same: the real password manager on a throwaway keyring file, and
@@ -453,7 +453,7 @@ private void test_unreadable_state (void* fixture) {
     engine.stop ();
     try {
         FileUtils.set_contents (state, "not json");
-        Test.expect_message ("oculus-web", LogLevelFlags.LEVEL_WARNING, "*Could not read*");
+        Test.expect_message ("orbylis-web", LogLevelFlags.LEVEL_WARNING, "*Could not read*");
         start (state);
         Test.assert_expected_messages ();
         engine.stop ();
@@ -520,7 +520,7 @@ private void test_no_service (void* fixture) {
     assert_false (other.available);
     other.offer.begin ("");
     bool done = false;
-    Test.expect_message ("oculus-web", LogLevelFlags.LEVEL_WARNING, "*could not be changed*");
+    Test.expect_message ("orbylis-web", LogLevelFlags.LEVEL_WARNING, "*could not be changed*");
     other.request_change.begin (true, "", (object, result) => {
         assert_false (other.request_change.end (result));
         done = true;

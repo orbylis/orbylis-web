@@ -26,90 +26,90 @@ msgstr ""
 "X-DamnedLies-Scope: partial\n"
 "X-Project-Style: gnome\n"
 
-#: data/com.oculusdesktop.web.desktop.in.in:2
-msgid "Oculus Web"
-msgstr "Oculus Web"
+#: data/org.orbylis.web.desktop.in.in:2
+msgid "Orbylis Web"
+msgstr "Orbylis Web"
 
-#: data/com.oculusdesktop.web.desktop.in.in:3
+#: data/org.orbylis.web.desktop.in.in:3
 msgid "Web Browser"
 msgstr "Retumilo"
 
-#: data/com.oculusdesktop.web.desktop.in.in:4
-#: data/com.oculusdesktop.web.metainfo.xml.in.in:7
+#: data/org.orbylis.web.desktop.in.in:4
+#: data/org.orbylis.web.metainfo.xml.in.in:7
 msgid "Browse the web"
 msgstr "Foliumi la reton"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/com.oculusdesktop.web.desktop.in.in:6
+#: data/org.orbylis.web.desktop.in.in:6
 msgid "web;browser;internet;"
 msgstr "reto;retumilo;foliumilo;"
 
-#: data/com.oculusdesktop.web.desktop.in.in:20
+#: data/org.orbylis.web.desktop.in.in:20
 msgid "New Window"
 msgstr "Nova fenestro"
 
-#: data/com.oculusdesktop.web.desktop.in.in:24
+#: data/org.orbylis.web.desktop.in.in:24
 msgid "New Incognito Window"
 msgstr "Nova inkognitofenestro"
 
-#: data/com.oculusdesktop.web.metainfo.xml.in.in:9
+#: data/org.orbylis.web.metainfo.xml.in.in:9
 msgid ""
-"The web browser of Oculus Desktop: a simple, clean, beautiful view of the "
+"The web browser of Orbylis Desktop: a simple, clean, beautiful view of the "
 "web, with parental controls, activity history and questions about the page "
 "you are reading, answered on your computer."
 msgstr ""
 
-#: data/com.oculusdesktop.web.metainfo.xml.in.in:14
-msgid "Oculus Web is based on GNOME Web."
+#: data/org.orbylis.web.metainfo.xml.in.in:14
+msgid "Orbylis Web is based on GNOME Web."
 msgstr ""
 
-#: data/com.oculusdesktop.web.metainfo.xml.in.in:20
+#: data/org.orbylis.web.metainfo.xml.in.in:20
 msgid "A browser window"
 msgstr ""
 
-#: data/com.oculusdesktop.web.metainfo.xml.in.in:48
+#: data/org.orbylis.web.metainfo.xml.in.in:48
 msgid ""
-"The browser is now called Oculus Web everywhere, and its version follows the "
-"Oculus Platform."
+"The browser is now called Orbylis Web everywhere, and its version follows the "
+"Orbylis Platform."
 msgstr ""
 
-#: data/com.oculusdesktop.web.metainfo.xml.in.in:49
+#: data/org.orbylis.web.metainfo.xml.in.in:49
 msgid "Firefox Sync and web extensions are no longer part of it."
 msgstr ""
 
-#: data/com.oculusdesktop.web.gschema.xml:12
+#: data/org.orbylis.web.gschema.xml:12
 msgid "Browse with caret"
 msgstr "Foliumi kun tajpmontrilo"
 
-#: data/com.oculusdesktop.web.gschema.xml:16
+#: data/org.orbylis.web.gschema.xml:16
 msgid "Home page"
 msgstr "Hejmpaĝo"
 
-#: data/com.oculusdesktop.web.gschema.xml:17
+#: data/org.orbylis.web.gschema.xml:17
 msgid "Address of the user’s home page."
 msgstr "Adreso de la hejmpaĝo de la uzanto."
 
-#: data/com.oculusdesktop.web.gschema.xml:21
+#: data/org.orbylis.web.gschema.xml:21
 msgid "Default search engine"
 msgstr "Defaŭlta serĉilo"
 
-#: data/com.oculusdesktop.web.gschema.xml:22
+#: data/org.orbylis.web.gschema.xml:22
 msgid "Name of the search engine selected by default."
 msgstr "Nomo de la serĉilo elektita defaŭlte."
 
-#: data/com.oculusdesktop.web.gschema.xml:26
+#: data/org.orbylis.web.gschema.xml:26
 msgid "Incognito search engine"
 msgstr "Inkognita serĉilo"
 
-#: data/com.oculusdesktop.web.gschema.xml:27
+#: data/org.orbylis.web.gschema.xml:27
 msgid "Name of the search engine selected in incognito mode."
 msgstr "Nomo de la serĉilo elektita en inkognita reĝimo."
 
-#: data/com.oculusdesktop.web.gschema.xml:38
+#: data/org.orbylis.web.gschema.xml:38
 msgid "List of the search engines."
 msgstr "Listo de la serĉiloj."
 
-#: data/com.oculusdesktop.web.gschema.xml:39
+#: data/org.orbylis.web.gschema.xml:39
 msgid ""
 "List of the search engines. It is an array of vardicts with each vardict "
 "corresponding to a search engine, and with the following supported keys: "
@@ -122,30 +122,30 @@ msgstr ""
 "nomo de la serĉilo. \"url\" estas la serĉa URL kun la serĉtermino "
 "anstataŭigita per %s. \"bang\" estas la bang (mallongvorto) de la serĉilo."
 
-#: data/com.oculusdesktop.web.gschema.xml:49
+#: data/org.orbylis.web.gschema.xml:49
 msgid "Enable Search Suggestions"
 msgstr "Ebligi serĉajn sugestojn"
 
-#: data/com.oculusdesktop.web.gschema.xml:50
+#: data/org.orbylis.web.gschema.xml:50
 msgid "Whether to show Search Suggestion in url entry popdown."
 msgstr "Ĉu montri serĉ-sugeston en la URL-eniga falmenuo."
 
-#: data/com.oculusdesktop.web.gschema.xml:54
+#: data/org.orbylis.web.gschema.xml:54
 msgid "Force new windows to be opened in tabs"
 msgstr "Devigi malfermon de novaj fenestroj kiel langetoj"
 
-#: data/com.oculusdesktop.web.gschema.xml:55
+#: data/org.orbylis.web.gschema.xml:55
 msgid ""
 "Force new window requests to be opened in tabs instead of using a new window."
 msgstr ""
 "Devigi malfermon de novaj fenestroj kiel langetoj anstataŭ uzi novan "
 "fenestron."
 
-#: data/com.oculusdesktop.web.gschema.xml:62
+#: data/org.orbylis.web.gschema.xml:62
 msgid "Whether to automatically restore the last session"
 msgstr "Ĉu aŭtomate restaŭri la lastan seancon"
 
-#: data/com.oculusdesktop.web.gschema.xml:63
+#: data/org.orbylis.web.gschema.xml:63
 msgid ""
 "Defines how the session will be restored during startup. Allowed values are "
 "“always” (the previous state of the application is always restored) and "
@@ -155,13 +155,13 @@ msgstr ""
 "estas “always” (la antaŭa stato de la apo ĉiam restaŭriĝas) kaj “crashed” "
 "(la seanco restaŭriĝas nur se la apo paneas)."
 
-#: data/com.oculusdesktop.web.gschema.xml:67
+#: data/org.orbylis.web.gschema.xml:67
 msgid ""
 "Whether to delay loading of tabs that are not immediately visible on session "
 "restore"
 msgstr "Ĉu malfruigi ŝarĝon de ne tuje videblaj langetoj dum seanca restaŭro"
 
-#: data/com.oculusdesktop.web.gschema.xml:68
+#: data/org.orbylis.web.gschema.xml:68
 msgid ""
 "When this option is set to true, tabs will not start loading until the user "
 "switches to them, upon session restore."
@@ -169,11 +169,11 @@ msgstr ""
 "Se oni agordas tiun ĉi elekteblon al vero, oni ekŝarĝos langetojn tuje, nur "
 "se la uzanto ŝanĝas al ili restaŭrinte seancon."
 
-#: data/com.oculusdesktop.web.gschema.xml:72
+#: data/org.orbylis.web.gschema.xml:72
 msgid "List of adblock filters"
 msgstr "Listo de reklam-blokaj filtriloj"
 
-#: data/com.oculusdesktop.web.gschema.xml:73
+#: data/org.orbylis.web.gschema.xml:73
 msgid ""
 "List of URLs with content filtering rules in JSON format to be used by the "
 "ad blocker."
@@ -181,11 +181,11 @@ msgstr ""
 "Listo de URL-oj kun enhavfiltraj reguloj en JSON-formato uzotaj de la "
 "reklamblokilo."
 
-#: data/com.oculusdesktop.web.gschema.xml:77
+#: data/org.orbylis.web.gschema.xml:77
 msgid "Whether to ask for setting browser as default"
 msgstr "Ĉu demandi agordi la retumilon defaŭlta"
 
-#: data/com.oculusdesktop.web.gschema.xml:78
+#: data/org.orbylis.web.gschema.xml:78
 msgid ""
 "When this option is set to true, browser will ask for being default if it is "
 "not already set."
@@ -193,20 +193,20 @@ msgstr ""
 "Kiam ĉi tio estas vera, la retumilo petos esti defaŭlta se ĝi ankoraŭ ne "
 "estas."
 
-#: data/com.oculusdesktop.web.gschema.xml:82
+#: data/org.orbylis.web.gschema.xml:82
 msgid "Start in incognito mode"
 msgstr "Komenci en inkognita reĝimo"
 
-#: data/com.oculusdesktop.web.gschema.xml:83
+#: data/org.orbylis.web.gschema.xml:83
 msgid ""
 "When this option is set to true, browser will always start in incognito mode"
 msgstr "Kiam ĉi tio estas vera, la retumilo ĉiam startos en inkognita reĝimo"
 
-#: data/com.oculusdesktop.web.gschema.xml:87
+#: data/org.orbylis.web.gschema.xml:87
 msgid "Active clear data items."
 msgstr "Aktivaj eroj de datumforigo."
 
-#: data/com.oculusdesktop.web.gschema.xml:88
+#: data/org.orbylis.web.gschema.xml:88
 msgid ""
 "Selection (bitmask) which clear data items should be active by default. 1 = "
 "Cookies, 2 = HTTP disk cache, 4 = Local storage data, 8 = Offline web "
@@ -220,12 +220,12 @@ msgstr ""
 "datumbazoj, 64 = Kromprogramaj datumoj, 128 = HSTS-politika kaŝmemoro, 256 = "
 "Datumoj de Inteligenta Spurado-Prevento."
 
-#: data/com.oculusdesktop.web.gschema.xml:94
+#: data/org.orbylis.web.gschema.xml:94
 msgid "Expand tabs size to fill the available space on the tabs bar."
 msgstr ""
 "Etendi langet-grandecojn por plenigi la haveblan spacon en la langetobreto."
 
-#: data/com.oculusdesktop.web.gschema.xml:95
+#: data/org.orbylis.web.gschema.xml:95
 msgid ""
 "If enabled the tabs will expand to use the entire available space in the "
 "tabs bar. This setting is ignored in Pantheon desktop."
@@ -233,19 +233,19 @@ msgstr ""
 "Se ebligite la langetoj etendiĝos por uzi la tutan haveblan spacon en la "
 "langetobreto. Tiu agordo estas ignorata en la labortablo Pantheon."
 
-#: data/com.oculusdesktop.web.gschema.xml:99
+#: data/org.orbylis.web.gschema.xml:99
 msgid "Show url bar at bottom"
 msgstr "Montri la URL-breton malsupre"
 
-#: data/com.oculusdesktop.web.gschema.xml:100
+#: data/org.orbylis.web.gschema.xml:100
 msgid "Whether to show url bar on bottom."
 msgstr "Ĉu montri la URL-breton malsupre."
 
-#: data/com.oculusdesktop.web.gschema.xml:104
+#: data/org.orbylis.web.gschema.xml:104
 msgid "The visibility policy for the tabs bar."
 msgstr "La videblopolitiko de la langetobreto."
 
-#: data/com.oculusdesktop.web.gschema.xml:105
+#: data/org.orbylis.web.gschema.xml:105
 msgid ""
 "Controls when the tabs bar is shown. Possible values are “always” (the tabs "
 "bar is always shown), “more-than-one” (the tabs bar is only shown if there’s "
@@ -258,21 +258,21 @@ msgstr ""
 "montriĝas). Tiu agordo estas ignorata en la labortablo Pantheon kaj la "
 "valoro “always” estas uzata."
 
-#: data/com.oculusdesktop.web.gschema.xml:109
+#: data/org.orbylis.web.gschema.xml:109
 msgid "Keep window open when closing last tab"
 msgstr "Teni la fenestron malfermita je fermo de la lasta langeto"
 
-#: data/com.oculusdesktop.web.gschema.xml:110
+#: data/org.orbylis.web.gschema.xml:110
 msgid "If enabled application window is kept open when closing the last tab."
 msgstr ""
 "Se ebligite, la fenestro de la apo restas malfermita kiam oni fermas la "
 "lastan langeton."
 
-#: data/com.oculusdesktop.web.gschema.xml:114
+#: data/org.orbylis.web.gschema.xml:114
 msgid "Show the WebKit features preferences page."
 msgstr "Montri la preferopaĝon de WebKit-trajtoj."
 
-#: data/com.oculusdesktop.web.gschema.xml:115
+#: data/org.orbylis.web.gschema.xml:115
 #, fuzzy
 msgid ""
 "Controls whether the preferences window shows the page which allows toggling "
@@ -282,11 +282,11 @@ msgstr ""
 "Regas ĉu la preferofenestro montras la paĝon kiu permesas baskuli "
 "eksperimentajn kaj programistajn WebKit-trajtojn."
 
-#: data/com.oculusdesktop.web.gschema.xml:119
+#: data/org.orbylis.web.gschema.xml:119
 msgid "Show internal WebKit features in the features preferences page."
 msgstr "Montri internajn WebKit-trajtojn en la preferopaĝo pri trajtoj."
 
-#: data/com.oculusdesktop.web.gschema.xml:120
+#: data/org.orbylis.web.gschema.xml:120
 msgid ""
 "Controls whether the features page in the preferences window shows internal "
 "WebKit features."
@@ -294,11 +294,11 @@ msgstr ""
 "Regas ĉu la trajt-paĝo en la preferofenestro montras internajn WebKit-"
 "trajtojn."
 
-#: data/com.oculusdesktop.web.gschema.xml:126
+#: data/org.orbylis.web.gschema.xml:126
 msgid "Reader mode article font style."
 msgstr "Tiparstilo por artikoloj en lega reĝimo."
 
-#: data/com.oculusdesktop.web.gschema.xml:127
+#: data/org.orbylis.web.gschema.xml:127
 msgid ""
 "Chooses the style of the main body text for articles in reader mode. "
 "Possible values are “sans” and “serif”."
@@ -306,11 +306,11 @@ msgstr ""
 "Elektas la stilon de la ĉefa korpa teksto por artikoloj en lega reĝimo. "
 "Eblaj valoroj estas “sans” kaj “serif”."
 
-#: data/com.oculusdesktop.web.gschema.xml:131
+#: data/org.orbylis.web.gschema.xml:131
 msgid "Reader mode color scheme."
 msgstr "Kolorskemo de lega reĝimo."
 
-#: data/com.oculusdesktop.web.gschema.xml:132
+#: data/org.orbylis.web.gschema.xml:132
 msgid ""
 "Selects the style of colors for articles displayed in reader mode. Possible "
 "values are “light” (dark text on light background) and “dark” (light text on "
@@ -322,25 +322,25 @@ msgstr ""
 "malhela fono). Tiu agordo estas ignorata en sistemoj kiuj liveras "
 "sistemampleksan malluman stilpreferon, kiel GNOMO 42 kaj pli novaj."
 
-#: data/com.oculusdesktop.web.gschema.xml:138
+#: data/org.orbylis.web.gschema.xml:138
 msgid "Minimum font size"
 msgstr "Minimuma tiparogrando"
 
-#: data/com.oculusdesktop.web.gschema.xml:142
+#: data/org.orbylis.web.gschema.xml:142
 #, fuzzy
 msgid "Use system fonts"
 msgstr "Uzi proprajn tiparojn"
 
-#: data/com.oculusdesktop.web.gschema.xml:143
+#: data/org.orbylis.web.gschema.xml:143
 #, fuzzy
 msgid "Use the system font settings."
 msgstr "Uzi GNOMO-tiparagordojn."
 
-#: data/com.oculusdesktop.web.gschema.xml:147
+#: data/org.orbylis.web.gschema.xml:147
 msgid "Custom sans-serif font"
 msgstr "Propra senserifa tiparo"
 
-#: data/com.oculusdesktop.web.gschema.xml:148
+#: data/org.orbylis.web.gschema.xml:148
 msgid ""
 "A value to be used to override sans-serif desktop font when use-gnome-fonts "
 "is set."
@@ -348,11 +348,11 @@ msgstr ""
 "Valoro uzota por anstataŭigi la senserifan labortiparon kiam use-gnome-fonts "
 "estas agordita."
 
-#: data/com.oculusdesktop.web.gschema.xml:152
+#: data/org.orbylis.web.gschema.xml:152
 msgid "Custom serif font"
 msgstr "Propra serifa tiparo"
 
-#: data/com.oculusdesktop.web.gschema.xml:153
+#: data/org.orbylis.web.gschema.xml:153
 msgid ""
 "A value to be used to override serif desktop font when use-gnome-fonts is "
 "set."
@@ -360,11 +360,11 @@ msgstr ""
 "Valoro uzota por anstataŭigi la serifan labortiparon kiam use-gnome-fonts "
 "estas agordita."
 
-#: data/com.oculusdesktop.web.gschema.xml:157
+#: data/org.orbylis.web.gschema.xml:157
 msgid "Custom monospace font"
 msgstr "Propra egallarĝa tiparo"
 
-#: data/com.oculusdesktop.web.gschema.xml:158
+#: data/org.orbylis.web.gschema.xml:158
 msgid ""
 "A value to be used to override monospace desktop font when use-gnome-fonts "
 "is set."
@@ -372,114 +372,114 @@ msgstr ""
 "Valoro uzota por anstataŭigi la egallarĝan labortiparon kiam use-gnome-fonts "
 "estas agordita."
 
-#: data/com.oculusdesktop.web.gschema.xml:162
+#: data/org.orbylis.web.gschema.xml:162
 msgid "Use a custom CSS"
 msgstr "Uzi propran CSS"
 
-#: data/com.oculusdesktop.web.gschema.xml:163
+#: data/org.orbylis.web.gschema.xml:163
 msgid "Use a custom CSS file to modify websites own CSS."
 msgstr "Uzi propran CSS-dosieron por modifi la propran CSS de retejoj."
 
-#: data/com.oculusdesktop.web.gschema.xml:167
+#: data/org.orbylis.web.gschema.xml:167
 msgid "Use a custom JS"
 msgstr "Uzi propran JS"
 
-#: data/com.oculusdesktop.web.gschema.xml:168
+#: data/org.orbylis.web.gschema.xml:168
 msgid "Use a custom JS file to modify websites."
 msgstr "Uzi propran JS-dosieron por modifi retejojn."
 
-#: data/com.oculusdesktop.web.gschema.xml:172
+#: data/org.orbylis.web.gschema.xml:172
 msgid "Enable spell checking"
 msgstr "Ŝalti literumkontrolon"
 
-#: data/com.oculusdesktop.web.gschema.xml:173
+#: data/org.orbylis.web.gschema.xml:173
 msgid "Spell check any text typed in editable areas."
 msgstr "Kontroli literumadon de ĉiu teksto tajpita en redakteblaj areoj."
 
-#: data/com.oculusdesktop.web.gschema.xml:177
+#: data/org.orbylis.web.gschema.xml:177
 msgid "Default encoding"
 msgstr "Implicita kodoprezento"
 
-#: data/com.oculusdesktop.web.gschema.xml:178
+#: data/org.orbylis.web.gschema.xml:178
 msgid ""
 "Default encoding. Accepted values are the ones WebKitGTK can understand."
 msgstr ""
 "Implicita kodoprezento. Validaj valoroj estas tiuj, kiujn WebKitGTK "
 "komprenas."
 
-#: data/com.oculusdesktop.web.gschema.xml:182
+#: data/org.orbylis.web.gschema.xml:182
 #: src/resources/gtk/prefs-general-page.blp:207
 msgid "Languages"
 msgstr "Lingvoj"
 
-#: data/com.oculusdesktop.web.gschema.xml:183
+#: data/org.orbylis.web.gschema.xml:183
 msgid ""
 "Preferred languages. Array of locale codes or “system” to use current locale."
 msgstr ""
 "Preferataj lingvoj. Tabelo de lokaĵaraj kodoj aŭ “system” por uzi la nunan "
 "lokaĵaron."
 
-#: data/com.oculusdesktop.web.gschema.xml:187
+#: data/org.orbylis.web.gschema.xml:187
 msgid "Allow popups"
 msgstr "Permesi ŝprucfenestrojn"
 
-#: data/com.oculusdesktop.web.gschema.xml:188
+#: data/org.orbylis.web.gschema.xml:188
 msgid ""
 "Allow sites to open new windows using JavaScript (if JavaScript is enabled)."
 msgstr ""
 "Permesi al retejoj malfermi novajn fenestrojn uzante Ĝavoskripton (se "
 "Ĝavoskripto estas ŝaltita)."
 
-#: data/com.oculusdesktop.web.gschema.xml:192
+#: data/org.orbylis.web.gschema.xml:192
 msgid "Hide cookie banner"
 msgstr ""
 
-#: data/com.oculusdesktop.web.gschema.xml:193
+#: data/org.orbylis.web.gschema.xml:193
 msgid "Hide cookie banners."
 msgstr ""
 
-#: data/com.oculusdesktop.web.gschema.xml:197
+#: data/org.orbylis.web.gschema.xml:197
 msgid "User agent"
 msgstr "Klienta aplikaĵo"
 
-#: data/com.oculusdesktop.web.gschema.xml:198
+#: data/org.orbylis.web.gschema.xml:198
 msgid ""
 "String that will be used as user agent, to identify the browser to the web "
 "servers."
 msgstr ""
 "Ĉeno uzata kiel uzanto-agento, por identigi la retumilon en retserviloj."
 
-#: data/com.oculusdesktop.web.gschema.xml:202
+#: data/org.orbylis.web.gschema.xml:202
 msgid "Enable adblock"
 msgstr "Ŝalti adblock"
 
-#: data/com.oculusdesktop.web.gschema.xml:203
+#: data/org.orbylis.web.gschema.xml:203
 msgid ""
 "Whether to block the embedded advertisements that web pages might want to "
 "show."
 msgstr "Ĉu bloki la enigitajn reklamojn kiujn retpaĝoj eble volas montri."
 
-#: data/com.oculusdesktop.web.gschema.xml:207
+#: data/org.orbylis.web.gschema.xml:207
 msgid "Remember passwords"
 msgstr "Memori pasvortojn"
 
-#: data/com.oculusdesktop.web.gschema.xml:208
+#: data/org.orbylis.web.gschema.xml:208
 msgid "Whether to store and prefill passwords in websites."
 msgstr "Ĉu konservi kaj antaŭskribi pasvortojn en retejoj."
 
-#: data/com.oculusdesktop.web.gschema.xml:212
+#: data/org.orbylis.web.gschema.xml:212
 msgid "Autofill form data"
 msgstr "Aŭtomate plenigi formularajn datumojn"
 
-#: data/com.oculusdesktop.web.gschema.xml:213
+#: data/org.orbylis.web.gschema.xml:213
 msgid "Whether to auto fill form data in websites."
 msgstr "Ĉu aŭtomate plenigi formularajn datumojn en retejoj."
 
-#: data/com.oculusdesktop.web.gschema.xml:217
+#: data/org.orbylis.web.gschema.xml:217
 msgid "Enable site-specific quirks"
 msgstr "Ŝalti retejo-specifajn kuriozaĵojn"
 
-#: data/com.oculusdesktop.web.gschema.xml:218
+#: data/org.orbylis.web.gschema.xml:218
 msgid ""
 "Enable quirks to make specific websites work better. You might want to "
 "disable this setting if debugging a specific issue."
@@ -487,19 +487,19 @@ msgstr ""
 "Ŝaltu kuriozaĵojn por igi specifajn retejojn funkcii pli bone. Eble vi volos "
 "malŝalti tion dum sencimigo de specifa problemo."
 
-#: data/com.oculusdesktop.web.gschema.xml:222
+#: data/org.orbylis.web.gschema.xml:222
 msgid "Enable Intelligent Tracking Prevention (ITP)"
 msgstr "Ŝalti Inteligentan Spurado-Preventon (ITP)"
 
-#: data/com.oculusdesktop.web.gschema.xml:223
+#: data/org.orbylis.web.gschema.xml:223
 msgid "Whether to enable Intelligent Tracking Prevention."
 msgstr "Ĉu ebligi Inteligentan Spurado-Preventon."
 
-#: data/com.oculusdesktop.web.gschema.xml:227
+#: data/org.orbylis.web.gschema.xml:227
 msgid "Allow websites to store local website data"
 msgstr "Permesi al retejoj konservi lokajn retej-datumojn"
 
-#: data/com.oculusdesktop.web.gschema.xml:228
+#: data/org.orbylis.web.gschema.xml:228
 msgid ""
 "Whether to allow websites to store cookies, local storage data, and "
 "IndexedDB databases. Disabling this will break many websites."
@@ -507,23 +507,23 @@ msgstr ""
 "Ĉu permesi al retejoj konservi kuketojn, lokajn konservajn datumojn kaj "
 "IndexedDB-datumbazojn. Malŝalto de tio rompos multajn retejojn."
 
-#: data/com.oculusdesktop.web.gschema.xml:232
+#: data/org.orbylis.web.gschema.xml:232
 msgid "Default zoom level for new pages"
 msgstr "Implicita zomnivelo por novaj paĝoj"
 
-#: data/com.oculusdesktop.web.gschema.xml:236
+#: data/org.orbylis.web.gschema.xml:236
 msgid "Default reader mode zoom level."
 msgstr "Implicita zomnivelo de lega reĝimo."
 
-#: data/com.oculusdesktop.web.gschema.xml:237
+#: data/org.orbylis.web.gschema.xml:237
 msgid "Sets the zoom level for reader mode pages."
 msgstr "Agordas la zomnivelon por paĝoj de lega reĝimo."
 
-#: data/com.oculusdesktop.web.gschema.xml:241
+#: data/org.orbylis.web.gschema.xml:241
 msgid "Enable autosearch"
 msgstr "Ŝalti aŭtomatan serĉon"
 
-#: data/com.oculusdesktop.web.gschema.xml:242
+#: data/org.orbylis.web.gschema.xml:242
 msgid ""
 "Whether to automatically search the web when something that does not look "
 "like a URL is entered in the address bar. If this setting is disabled, "
@@ -534,11 +534,11 @@ msgstr ""
 "la adresbreton. Se tiu agordo estas malŝaltita, ĉio ŝargiĝos kiel URL krom "
 "se serĉilo estas eksplicite elektita el la falmenuo."
 
-#: data/com.oculusdesktop.web.gschema.xml:246
+#: data/org.orbylis.web.gschema.xml:246
 msgid "Enable mouse gestures"
 msgstr "Ŝalti musmoviĝ-gestojn"
 
-#: data/com.oculusdesktop.web.gschema.xml:247
+#: data/org.orbylis.web.gschema.xml:247
 msgid ""
 "Whether to enable mouse gestures. Mouse gestures are based on Opera’s "
 "behaviour and are activated using the middle mouse button + gesture."
@@ -546,35 +546,35 @@ msgstr ""
 "Ĉu ebligi musgestojn. Musgestoj baziĝas sur la konduto de Opera kaj estas "
 "aktivigataj per la meza musbutono + gesto."
 
-#: data/com.oculusdesktop.web.gschema.xml:251
+#: data/org.orbylis.web.gschema.xml:251
 msgid "Enable navigation gestures"
 msgstr "Ŝalti navigajn gestojn"
 
-#: data/com.oculusdesktop.web.gschema.xml:252
+#: data/org.orbylis.web.gschema.xml:252
 msgid "Whether to enable back and forward navigation gestures."
 msgstr "Ĉu ebligi antaŭenajn kaj malantaŭenajn navigajn gestojn."
 
-#: data/com.oculusdesktop.web.gschema.xml:256
+#: data/org.orbylis.web.gschema.xml:256
 msgid "Last upload directory"
 msgstr "Lasta alŝuta dosierujo"
 
-#: data/com.oculusdesktop.web.gschema.xml:257
+#: data/org.orbylis.web.gschema.xml:257
 msgid "Keep track of last upload directory"
 msgstr "Atendadi lastan alŝutan dosierujon"
 
-#: data/com.oculusdesktop.web.gschema.xml:261
+#: data/org.orbylis.web.gschema.xml:261
 msgid "Last download directory"
 msgstr "Lasta elŝuta dosierujo"
 
-#: data/com.oculusdesktop.web.gschema.xml:262
+#: data/org.orbylis.web.gschema.xml:262
 msgid "Keep track of last download directory"
 msgstr "Memori la lastan alŝutan dosierujon"
 
-#: data/com.oculusdesktop.web.gschema.xml:266
+#: data/org.orbylis.web.gschema.xml:266
 msgid "Hardware acceleration policy"
 msgstr "Politiko pri aparatakcelado"
 
-#: data/com.oculusdesktop.web.gschema.xml:267
+#: data/org.orbylis.web.gschema.xml:267
 msgid ""
 "Whether to enable hardware acceleration. Possible values are “always” and "
 "“never”. Hardware acceleration may be required to achieve acceptable "
@@ -586,27 +586,27 @@ msgstr ""
 "enkorpigitaj aparatoj, sed pliigas memoruzon kaj povus elmontri severajn "
 "aparatspecifajn grafikpelilajn cimojn."
 
-#: data/com.oculusdesktop.web.gschema.xml:271
+#: data/org.orbylis.web.gschema.xml:271
 msgid "Always ask for download directory"
 msgstr "Ĉiam demandi pri elŝuta dosierujo"
 
-#: data/com.oculusdesktop.web.gschema.xml:272
+#: data/org.orbylis.web.gschema.xml:272
 msgid "Whether to present a directory chooser dialog for every download."
 msgstr "Ĉu prezenti dosieruj-elektan dialogon por ĉiu elŝuto."
 
-#: data/com.oculusdesktop.web.gschema.xml:276
+#: data/org.orbylis.web.gschema.xml:276
 msgid "Enable immediately switch to new open tab"
 msgstr "Ebligi tujajn ŝaltilojn al nove malfermita langeto"
 
-#: data/com.oculusdesktop.web.gschema.xml:277
+#: data/org.orbylis.web.gschema.xml:277
 msgid "Whether to automatically switch to a new open tab."
 msgstr "Ĉu aŭtomate ŝanĝi al nove malfermita langeto."
 
-#: data/com.oculusdesktop.web.gschema.xml:281
+#: data/org.orbylis.web.gschema.xml:281
 msgid "Show developer actions"
 msgstr "Montri programistajn agojn"
 
-#: data/com.oculusdesktop.web.gschema.xml:282
+#: data/org.orbylis.web.gschema.xml:282
 msgid ""
 "Whether to show developer context menu actions. This allows use of the Page "
 "Source and Inspect Element actions."
@@ -614,63 +614,63 @@ msgstr ""
 "Ĉu montri programistajn kuntekstomenuajn agojn. Tio permesas uzi la agojn "
 "Paĝfonto kaj Inspekti Elementon."
 
-#: data/com.oculusdesktop.web.gschema.xml:286
+#: data/org.orbylis.web.gschema.xml:286
 msgid "Always show full URL"
 msgstr "Ĉiam montri plenan URL-on"
 
-#: data/com.oculusdesktop.web.gschema.xml:287
+#: data/org.orbylis.web.gschema.xml:287
 msgid "Whether to show the full URL in the address bar even when unfocused."
 msgstr ""
 "Ĉu montri la plenan URL-on en la adresbreto eĉ kiam ĝi ne estas fokusa."
 
-#: data/com.oculusdesktop.web.gschema.xml:291
+#: data/org.orbylis.web.gschema.xml:291
 msgid "Automatically open URIs"
 msgstr "Aŭtomate malfermi URI-ojn"
 
-#: data/com.oculusdesktop.web.gschema.xml:292
+#: data/org.orbylis.web.gschema.xml:292
 msgid "This is a permission map of security origins to URL schemes."
 msgstr "Tio estas permesmapo de sekurecaj originoj al URL-skemoj."
 
-#: data/com.oculusdesktop.web.gschema.xml:298
+#: data/org.orbylis.web.gschema.xml:298
 msgid "Web application additional URLs"
 msgstr "Aldonaj URL-oj por la ret-aplikaĵo"
 
-#: data/com.oculusdesktop.web.gschema.xml:299
+#: data/org.orbylis.web.gschema.xml:299
 msgid "The list of URLs that should be opened by the web application"
 msgstr "Listo de URL-oj, kiuj malfermiĝu per la ret-aplikaĵo"
 
-#: data/com.oculusdesktop.web.gschema.xml:303
+#: data/org.orbylis.web.gschema.xml:303
 msgid "Show navigation buttons in WebApp"
 msgstr "Montri navigbutonojn en RetApo"
 
-#: data/com.oculusdesktop.web.gschema.xml:304
+#: data/org.orbylis.web.gschema.xml:304
 msgid "Whether to show buttons for navigation in WebApp."
 msgstr "Ĉu montri butonojn por navigi en RetApo."
 
-#: data/com.oculusdesktop.web.gschema.xml:308
+#: data/org.orbylis.web.gschema.xml:308
 msgid "Run in background"
 msgstr "Ruli en fono"
 
-#: data/com.oculusdesktop.web.gschema.xml:309
+#: data/org.orbylis.web.gschema.xml:309
 msgid ""
 "If enabled, application continues running in the background after closing "
 "the window."
 msgstr ""
 "Se ebligite, la aplikaĵo plu rulas en la fono post fermo de la fenestro."
 
-#: data/com.oculusdesktop.web.gschema.xml:313
+#: data/org.orbylis.web.gschema.xml:313
 msgid "WebApp is system-wide"
 msgstr "RetApo estas sistemampleksa"
 
-#: data/com.oculusdesktop.web.gschema.xml:314
+#: data/org.orbylis.web.gschema.xml:314
 msgid "If enabled, application cannot be edited or removed."
 msgstr "Se ebligite, la aplikaĵo ne povas esti redaktata aŭ forigata."
 
-#: data/com.oculusdesktop.web.gschema.xml:320
+#: data/org.orbylis.web.gschema.xml:320
 msgid "The downloads folder"
 msgstr "La elŝut-dosierujo"
 
-#: data/com.oculusdesktop.web.gschema.xml:321
+#: data/org.orbylis.web.gschema.xml:321
 msgid ""
 "The path of the folder where to download files to; or “Downloads” to use the "
 "default downloads folder, or “Desktop” to use the desktop folder."
@@ -679,33 +679,33 @@ msgstr ""
 "“Elŝutoj” por uzi la implicitan elŝut-dosierujon, aŭ “Labortablo” por uzi la "
 "labortablan dosierujon."
 
-#: data/com.oculusdesktop.web.gschema.xml:328
+#: data/org.orbylis.web.gschema.xml:328
 msgid "Window position"
 msgstr "Fenestra pozicio"
 
-#: data/com.oculusdesktop.web.gschema.xml:329
+#: data/org.orbylis.web.gschema.xml:329
 msgid ""
 "The position to use for a new window that is not restored from a previous "
 "session."
 msgstr ""
 "La pozicio uzota por nova fenestro kiu ne estas restaŭrita el antaŭa seanco."
 
-#: data/com.oculusdesktop.web.gschema.xml:333
+#: data/org.orbylis.web.gschema.xml:333
 msgid "Window size"
 msgstr "Fenestra grando"
 
-#: data/com.oculusdesktop.web.gschema.xml:334
+#: data/org.orbylis.web.gschema.xml:334
 msgid ""
 "The size to use for a new window that is not restored from a previous "
 "session."
 msgstr ""
 "La grando uzota por nova fenestro kiu ne estas restaŭrita el antaŭa seanco."
 
-#: data/com.oculusdesktop.web.gschema.xml:338
+#: data/org.orbylis.web.gschema.xml:338
 msgid "Is maximized"
 msgstr "Estas maksimumigite"
 
-#: data/com.oculusdesktop.web.gschema.xml:339
+#: data/org.orbylis.web.gschema.xml:339
 msgid ""
 "Whether a new window that is not restored from a previous session should be "
 "initially maximized."
@@ -713,11 +713,11 @@ msgstr ""
 "Ĉu nova fenestro kiu ne estas restaŭrita el antaŭa seanco komence estu "
 "maksimumigita."
 
-#: data/com.oculusdesktop.web.gschema.xml:354
+#: data/org.orbylis.web.gschema.xml:354
 msgid "Disable forward and back buttons"
 msgstr "Malŝalti antaŭen- kaj malantaŭen-butonojn"
 
-#: data/com.oculusdesktop.web.gschema.xml:355
+#: data/org.orbylis.web.gschema.xml:355
 msgid ""
 "If set to “true”, forward and back buttons are disabled, preventing users "
 "from accessing immediate browser history"
@@ -725,11 +725,11 @@ msgstr ""
 "Se agordita al “true”, antaŭen- kaj malantaŭen-butonoj estas malŝaltitaj, "
 "malhelpante uzantojn aliri la tuj-retejan historion"
 
-#: data/com.oculusdesktop.web.gschema.xml:378
+#: data/org.orbylis.web.gschema.xml:378
 msgid "Decision to apply when microphone permission is requested for this host"
 msgstr "Decido apliki kiam mikrofon-permeso estas petata por ĉi tiu gastiganto"
 
-#: data/com.oculusdesktop.web.gschema.xml:379
+#: data/org.orbylis.web.gschema.xml:379
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s microphone. The “undecided” default means the browser "
@@ -741,12 +741,12 @@ msgstr ""
 "devas demandi la uzanton, dum “allow” kaj “deny” igas ĝin aŭtomate fari la "
 "decidon je peto."
 
-#: data/com.oculusdesktop.web.gschema.xml:383
+#: data/org.orbylis.web.gschema.xml:383
 msgid ""
 "Decision to apply when geolocation permission is requested for this host"
 msgstr "Decido apliki kiam geoloka permeso estas petata por ĉi tiu gastiganto"
 
-#: data/com.oculusdesktop.web.gschema.xml:384
+#: data/org.orbylis.web.gschema.xml:384
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s location. The “undecided” default means the browser "
@@ -758,12 +758,12 @@ msgstr ""
 "demandi la uzanton, dum “allow” kaj “deny” igas ĝin aŭtomate fari la decidon "
 "je peto."
 
-#: data/com.oculusdesktop.web.gschema.xml:388
+#: data/org.orbylis.web.gschema.xml:388
 msgid ""
 "Decision to apply when notification permission is requested for this host"
 msgstr "Decido apliki kiam sciiga permeso estas petata por ĉi tiu gastiganto"
 
-#: data/com.oculusdesktop.web.gschema.xml:389
+#: data/org.orbylis.web.gschema.xml:389
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to show notifications. The “undecided” default means the browser needs to "
@@ -774,14 +774,14 @@ msgstr ""
 "sciigojn. La implicita “undecided” signifas ke la retumilo devas demandi la "
 "uzanton, dum “allow” kaj “deny” igas ĝin aŭtomate fari la decidon je peto."
 
-#: data/com.oculusdesktop.web.gschema.xml:393
+#: data/org.orbylis.web.gschema.xml:393
 msgid ""
 "Decision to apply when save password permission is requested for this host"
 msgstr ""
 "Decido apliki kiam permeso konservi pasvorton estas petata por ĉi tiu "
 "gastiganto"
 
-#: data/com.oculusdesktop.web.gschema.xml:394
+#: data/org.orbylis.web.gschema.xml:394
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to save passwords. The “undecided” default means the browser needs to ask "
@@ -792,12 +792,12 @@ msgstr ""
 "pasvortojn. La implicita “undecided” signifas ke la retumilo devas demandi "
 "la uzanton, dum “allow” kaj “deny” igas ĝin aŭtomate fari la decidon je peto."
 
-#: data/com.oculusdesktop.web.gschema.xml:398
+#: data/org.orbylis.web.gschema.xml:398
 msgid "Decision to apply when webcam permission is requested for this host"
 msgstr ""
 "Decido apliki kiam retkamera-permeso estas petata por ĉi tiu gastiganto"
 
-#: data/com.oculusdesktop.web.gschema.xml:399
+#: data/org.orbylis.web.gschema.xml:399
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s webcam. The “undecided” default means the browser needs "
@@ -809,11 +809,11 @@ msgstr ""
 "devas demandi la uzanton, dum “allow” kaj “deny” igas ĝin aŭtomate fari la "
 "decidon je peto."
 
-#: data/com.oculusdesktop.web.gschema.xml:403
+#: data/org.orbylis.web.gschema.xml:403
 msgid "Decision to apply when display permission is requested for this host"
 msgstr "Decido apliki kiam montro-permeso estas petata por ĉi tiu gastiganto"
 
-#: data/com.oculusdesktop.web.gschema.xml:404
+#: data/org.orbylis.web.gschema.xml:404
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s display. The “undecided” default means the browser "
@@ -825,12 +825,12 @@ msgstr ""
 "demandi la uzanton, dum “allow” kaj “deny” igas ĝin aŭtomate fari la decidon "
 "je peto."
 
-#: data/com.oculusdesktop.web.gschema.xml:408
+#: data/org.orbylis.web.gschema.xml:408
 msgid ""
 "Decision to apply when advertisement permission is requested for this host"
 msgstr "Decido apliki kiam reklama permeso estas petata por ĉi tiu gastiganto"
 
-#: data/com.oculusdesktop.web.gschema.xml:409
+#: data/org.orbylis.web.gschema.xml:409
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to allow advertisements. The “undecided” default means the browser global "
@@ -842,12 +842,12 @@ msgstr ""
 "retumilo estas uzata, dum “allow” kaj “deny” igas ĝin aŭtomate fari la "
 "decidon je peto."
 
-#: data/com.oculusdesktop.web.gschema.xml:413
+#: data/org.orbylis.web.gschema.xml:413
 msgid "Decision to apply when an autoplay policy is requested for this host"
 msgstr ""
 "Decido apliki kiam aŭtomata-luda politiko estas petata por ĉi tiu gastiganto"
 
-#: data/com.oculusdesktop.web.gschema.xml:414
+#: data/org.orbylis.web.gschema.xml:414
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to autoplay. The “undecided” default means to allow autoplay of muted media, "
@@ -869,12 +869,12 @@ msgid "Version %s"
 msgstr "Versio %s"
 
 #: embed/ephy-about-handler.vala:113
-msgid "Oculus Web Technology Preview"
+msgid "Orbylis Web Technology Preview"
 msgstr ""
 
 #: embed/ephy-about-handler.vala:129
-msgid "About Oculus Web"
-msgstr "Pri Oculus Web"
+msgid "About Orbylis Web"
+msgstr "Pri Orbylis Web"
 
 #: embed/ephy-about-handler.vala:133
 msgid "A simple, clean, beautiful view of the web"
@@ -914,8 +914,8 @@ msgstr ""
 
 #. Displayed when opening the browser for the first time.
 #: embed/ephy-about-handler.vala:311
-msgid "Welcome to Oculus Web"
-msgstr "Bonvenon al Oculus Web"
+msgid "Welcome to Orbylis Web"
+msgstr "Bonvenon al Orbylis Web"
 
 #: embed/ephy-about-handler.vala:311
 msgid "Start browsing and your most-visited sites will appear here."
@@ -1111,7 +1111,7 @@ msgstr "Nova langeto"
 
 #: embed/ephy-embed-shell.vala:554
 #, c-format
-msgid "URI %s not authorized to access Oculus Web resource %s"
+msgid "URI %s not authorized to access Orbylis Web resource %s"
 msgstr ""
 
 #: embed/ephy-embed-utils.vala:73
@@ -1134,8 +1134,8 @@ msgstr ", “%s”"
 
 #. Translators: this means WebDriver control.
 #: embed/ephy-embed.vala:149
-msgid "Oculus Web is being controlled by automation"
-msgstr "Oculus Web estas regata de aŭtomatigo"
+msgid "Orbylis Web is being controlled by automation"
+msgstr "Orbylis Web estas regata de aŭtomatigo"
 
 #. Translators: 'ESC' and 'F11' are keyboard keys.
 #: embed/ephy-embed.vala:368
@@ -1708,8 +1708,8 @@ msgstr "Ups! Renkontis problemon"
 #. Error details when a site cannot be loaded due to a page crash error.
 #: embed/ephy-web-view.vala:2012
 #, c-format
-msgid "The page %s may have caused Oculus Web to close unexpectedly."
-msgstr "Povus esti, ke la paĝo %s kaŭzis tion, ke Oculus Web finis neatendite."
+msgid "The page %s may have caused Orbylis Web to close unexpectedly."
+msgstr "Povus esti, ke la paĝo %s kaŭzis tion, ke Orbylis Web finis neatendite."
 
 #. Further error details when a site cannot be loaded due to a page crash error.
 #: embed/ephy-web-view.vala:2016
@@ -2127,47 +2127,47 @@ msgstr "Pasvorto por en respondilo en %s"
 msgid "Password record not found"
 msgstr "%s ne estis trovita."
 
-#: oculus/ask.vala:96
+#: orbylis/ask.vala:96
 msgid "Ask about this page…"
 msgstr ""
 
-#: oculus/ask.vala:99
+#: orbylis/ask.vala:99
 msgid "Select some text on the page first."
 msgstr ""
 
-#: oculus/ask.vala:101
+#: orbylis/ask.vala:101
 msgid "Summarize"
 msgstr ""
 
-#: oculus/ask.vala:101
+#: orbylis/ask.vala:101
 msgid "Summarize this page in a few sentences."
 msgstr ""
 
-#: oculus/ask.vala:102
+#: orbylis/ask.vala:102
 msgid "Key points"
 msgstr ""
 
-#: oculus/ask.vala:102
+#: orbylis/ask.vala:102
 msgid "List the key points of this page as short bullet points."
 msgstr ""
 
-#: oculus/ask.vala:103
+#: orbylis/ask.vala:103
 msgid "Explain selection"
 msgstr ""
 
-#: oculus/ask.vala:103
+#: orbylis/ask.vala:103
 msgid "Explain the selected text in simple words."
 msgstr ""
 
-#: oculus/ask.vala:104
+#: orbylis/ask.vala:104
 msgid "Translate selection"
 msgstr ""
 
-#: oculus/ask.vala:104
+#: orbylis/ask.vala:104
 msgid "Translate the selected text into English."
 msgstr ""
 
-#: oculus/ask.vala:244
+#: orbylis/ask.vala:244
 msgid "Your next question is about the selected text."
 msgstr ""
 
@@ -2218,11 +2218,11 @@ msgid "_Undo"
 msgstr "_Malfari"
 
 #: src/bookmarks/ephy-bookmarks-import.vala:83
-msgid "File is not a valid Oculus Web bookmarks file: missing tags table"
+msgid "File is not a valid Orbylis Web bookmarks file: missing tags table"
 msgstr ""
 
 #: src/bookmarks/ephy-bookmarks-import.vala:103
-msgid "File is not a valid Oculus Web bookmarks file: missing bookmarks table"
+msgid "File is not a valid Orbylis Web bookmarks file: missing bookmarks table"
 msgstr ""
 
 #: src/bookmarks/ephy-bookmarks-import.vala:207
@@ -2458,8 +2458,8 @@ msgid "URL …"
 msgstr "URL …"
 
 #: src/ephy-main.vala:189
-msgid "Oculus Web options"
-msgstr "Elektebloj de Oculus Web"
+msgid "Orbylis Web options"
+msgstr "Elektebloj de Orbylis Web"
 
 #: src/ephy-passwords-view.vala:137
 msgid "Delete All Passwords?"
@@ -2503,9 +2503,9 @@ msgstr "Retejoj kie ĉi tiu spurilo troviĝis"
 
 #: src/ephy-privacy-report.vala:188
 #, c-format
-msgid "Oculus Web prevented %u tracker from following you across websites"
+msgid "Orbylis Web prevented %u tracker from following you across websites"
 msgid_plural ""
-"Oculus Web prevented %u trackers from following you across websites"
+"Orbylis Web prevented %u trackers from following you across websites"
 msgstr[0] ""
 msgstr[1] ""
 
@@ -2803,15 +2803,15 @@ msgstr[1] "%d elŝutaj operacioj aktivaj"
 
 #: src/ephy-window.vala:2432
 msgid ""
-"Use Oculus Web as your default web browser and for opening external links"
+"Use Orbylis Web as your default web browser and for opening external links"
 msgstr ""
 
 #: src/ephy-window.vala:2434
 msgid ""
-"Use Oculus Web Technology Preview as your default web browser and for "
+"Use Orbylis Web Technology Preview as your default web browser and for "
 "opening external links"
 msgstr ""
-"Uzi Oculus Web Technology Preview kiel vian defaŭltan retumilon kaj por "
+"Uzi Orbylis Web Technology Preview kiel vian defaŭltan retumilon kaj por "
 "malfermi eksterajn ligilojn"
 
 #: src/ephy-window.vala:2436
@@ -3246,11 +3246,11 @@ msgid "Specifies the profile where the migrator should run"
 msgstr "Specifas la profilon kie la migrigilo rulu"
 
 #: src/profile-migrator/ephy-profile-migrator.vala:325
-msgid "Oculus Web profile migrator"
+msgid "Orbylis Web profile migrator"
 msgstr ""
 
 #: src/profile-migrator/ephy-profile-migrator.vala:326
-msgid "Oculus Web profile migrator options"
+msgid "Orbylis Web profile migrator options"
 msgstr ""
 
 #: src/resources/gtk/action-bar-end.blp:28
@@ -3615,7 +3615,7 @@ msgstr "Pri_vateca raporto"
 msgid "Passw_ords"
 msgstr "Pasv_ortoj"
 
-#. Oculus: a side pane that answers questions about the page, with a model that runs on this computer
+#. Orbylis: a side pane that answers questions about the page, with a model that runs on this computer
 #: src/resources/gtk/page-menu-button.blp:81
 msgid "_Ask About This Page"
 msgstr ""
@@ -5007,7 +5007,7 @@ msgstr "Ŝ_alti"
 #~ "and add web extensions, visit <a href=\"https://"
 #~ "addons.mozilla.org\">addons.mozilla.org</a>"
 #~ msgstr ""
-#~ "Oculus Web kongruas kun retaj etendaĵoj por Mozilla Firefox. Por trovi "
+#~ "Orbylis Web kongruas kun retaj etendaĵoj por Mozilla Firefox. Por trovi "
 #~ "kaj aldoni retajn etendaĵojn, vizitu <a href=\"https://"
 #~ "addons.mozilla.org\">addons.mozilla.org</a>"
 

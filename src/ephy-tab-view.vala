@@ -47,7 +47,7 @@ public sealed class TabView : Adw.Bin {
     }
 
     class construct {
-        set_template_from_resource ("/com/oculusdesktop/web/gtk/tab-view.ui");
+        set_template_from_resource ("/org/orbylis/web/gtk/tab-view.ui");
 
         bind_template_child_full ("tab_view", false, 0);
 

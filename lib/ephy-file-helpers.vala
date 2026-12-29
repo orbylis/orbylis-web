@@ -47,7 +47,7 @@ namespace Ephy {
     /* The temp dir for the running instance */
     public unowned string? file_tmp_dir () {
         if (tmp_dir_global == null) {
-            string partial_name = "oculus-web-" + GLib.Environment.get_user_name () + "-XXXXXX";
+            string partial_name = "orbylis-web-" + GLib.Environment.get_user_name () + "-XXXXXX";
             string full_name = GLib.Path.build_filename (GLib.Environment.get_tmp_dir (), partial_name);
             if (C.mkdtemp ((char*) full_name) != null)
                 tmp_dir_global = (owned) full_name;
@@ -128,17 +128,17 @@ namespace Ephy {
         return name;
     }
 
-    /* The profile directory, usually ~/.local/share/oculus-web */
+    /* The profile directory, usually ~/.local/share/orbylis-web */
     public unowned string? profile_dir () {
         return profile_dir_global;
     }
 
-    /* The configuration directory, usually ~/.config/oculus-web */
+    /* The configuration directory, usually ~/.config/orbylis-web */
     public unowned string? config_dir () {
         return config_dir_global;
     }
 
-    /* The cache directory, usually ~/.cache/oculus-web */
+    /* The cache directory, usually ~/.cache/orbylis-web */
     public unowned string? cache_dir () {
         return cache_dir_global;
     }
@@ -159,21 +159,21 @@ namespace Ephy {
         if (profile_dir_type == ProfileDirType.TEST)
             return profile_dir ();
 
-        return GLib.Path.build_filename (GLib.Environment.get_user_data_dir (), "oculus-web");
+        return GLib.Path.build_filename (GLib.Environment.get_user_data_dir (), "orbylis-web");
     }
 
     public string default_cache_dir () {
         if (profile_dir_type == ProfileDirType.TEST)
             return GLib.Path.build_filename (profile_dir (), "cache");
 
-        return GLib.Path.build_filename (GLib.Environment.get_user_cache_dir (), "oculus-web");
+        return GLib.Path.build_filename (GLib.Environment.get_user_cache_dir (), "orbylis-web");
     }
 
     public string default_config_dir () {
         if (profile_dir_type == ProfileDirType.TEST)
             return GLib.Path.build_filename (profile_dir (), "config");
 
-        return GLib.Path.build_filename (GLib.Environment.get_user_config_dir (), "oculus-web");
+        return GLib.Path.build_filename (GLib.Environment.get_user_config_dir (), "orbylis-web");
     }
 
     /* Sets the profile dir and whether the running session is private. False if it couldn't be created or accessed. */
@@ -209,7 +209,7 @@ namespace Ephy {
                                       GLib.Environment.get_tmp_dir ());
             }
 
-            profile_dir_global = GLib.Path.build_filename (file_tmp_dir (), "oculus-web");
+            profile_dir_global = GLib.Path.build_filename (file_tmp_dir (), "orbylis-web");
             cache_dir_global = GLib.Path.build_filename (profile_dir_global, "cache");
             config_dir_global = GLib.Path.build_filename (profile_dir_global, "config");
             if ((flags & FileHelpersFlags.TESTING_MODE) != 0)
@@ -453,7 +453,7 @@ namespace Ephy {
 
     public void open_default_instance_window () {
         try {
-            GLib.Process.spawn_command_line_async ("oculus-web --new-window");
+            GLib.Process.spawn_command_line_async ("orbylis-web --new-window");
         } catch (GLib.SpawnError e) {
             C.warning ("Couldn't open default instance: %s", e.message);
         }
@@ -464,9 +464,9 @@ namespace Ephy {
         string command;
 
         if (uri != null)
-            command = "oculus-web --incognito-mode --profile %s -- %s".printf (quoted_profile_dir, GLib.Shell.quote (uri));
+            command = "orbylis-web --incognito-mode --profile %s -- %s".printf (quoted_profile_dir, GLib.Shell.quote (uri));
         else
-            command = "oculus-web --incognito-mode --new-window --profile %s".printf (quoted_profile_dir);
+            command = "orbylis-web --incognito-mode --new-window --profile %s".printf (quoted_profile_dir);
 
         try {
             GLib.Process.spawn_command_line_async (command);

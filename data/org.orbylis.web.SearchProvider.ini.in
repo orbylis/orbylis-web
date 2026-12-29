@@ -1,5 +1,5 @@
 [Shell Search Provider]
 DesktopId=@appid@.desktop
 BusName=@appid@.SearchProvider
-ObjectPath=/com/oculusdesktop/web@profile@/SearchProvider
+ObjectPath=/org/orbylis/web@profile@/SearchProvider
 Version=2

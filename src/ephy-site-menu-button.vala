@@ -22,7 +22,7 @@ namespace Ephy {
         private int[] queued_states = {};
 
         class construct {
-            set_template_from_resource ("/com/oculusdesktop/web/gtk/site-menu-button.ui");
+            set_template_from_resource ("/org/orbylis/web/gtk/site-menu-button.ui");
 
             bind_template_child_full ("menu_model", false, 0);
             bind_template_child_full ("items_section", false, 0);

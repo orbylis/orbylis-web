@@ -169,7 +169,7 @@ public sealed class Shell : Ephy.EmbedShell {
         var shell = GLib.Object.new (typeof (Ephy.Shell),
                                      "application-id", id,
                                      "mode", mode,
-                                     "resource-base-path", "/com/oculusdesktop/web");
+                                     "resource-base-path", "/org/orbylis/web");
 
         /* The caller owns the instance, and releases it when the application has run */
         shell.ref ();
@@ -237,9 +237,9 @@ public sealed class Shell : Ephy.EmbedShell {
                 size_t size;
                 uint32 resource_flags;
 
-                GLib.resources_get_info ("/com/oculusdesktop/web/style-elementary.css",
+                GLib.resources_get_info ("/org/orbylis/web/style-elementary.css",
                                          GLib.ResourceLookupFlags.NONE, out size, out resource_flags);
-                style_provider.load_from_resource ("/com/oculusdesktop/web/style-elementary.css");
+                style_provider.load_from_resource ("/org/orbylis/web/style-elementary.css");
             } catch (GLib.Error error) {
             }
 
@@ -504,7 +504,7 @@ public sealed class Shell : Ephy.EmbedShell {
     private static void automation_started_cb (WebKit.WebContext web_context, WebKit.AutomationSession automation) {
         var info = new WebKit.ApplicationInfo ();
 
-        info.set_name ("OculusWeb");
+        info.set_name ("OrbylisWeb");
         info.set_version (Config.EPHY_MAJOR_VERSION, Config.EPHY_MINOR_VERSION, Config.EPHY_MICRO_VERSION);
         automation.set_application_info (info);
 
@@ -644,7 +644,7 @@ public sealed class Shell : Ephy.EmbedShell {
     /* Static: a closure made in a method would keep the shell alive */
     private static void arm_die_timeout () {
         GLib.Timeout.add_seconds (30, () => {
-            GLib.error ("One or more EphyWindow objects are still alive long after Oculus Web shutdown was requested. This is a bug.");
+            GLib.error ("One or more EphyWindow objects are still alive long after Orbylis Web shutdown was requested. This is a bug.");
         });
     }
 

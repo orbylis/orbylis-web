@@ -15,7 +15,7 @@ public class PrefsSearchEnginePage : Adw.NavigationPage {
     public bool engine_is_new { private get; construct; }
 
     class construct {
-        set_template_from_resource ("/com/oculusdesktop/web/gtk/prefs-search-engine-page.ui");
+        set_template_from_resource ("/org/orbylis/web/gtk/prefs-search-engine-page.ui");
 
         bind_template_child_full ("name_row", false, 0);
         bind_template_child_full ("address_row", false, 0);

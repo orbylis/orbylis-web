@@ -26,7 +26,7 @@ public sealed class DownloadsPopover : Gtk.Popover {
     private ulong download_removed_id;
 
     class construct {
-        set_template_from_resource ("/com/oculusdesktop/web/gtk/downloads-popover.ui");
+        set_template_from_resource ("/org/orbylis/web/gtk/downloads-popover.ui");
 
         bind_template_child_full ("downloads_box", false, 0);
         bind_template_child_full ("clear_button", false, 0);

@@ -101,7 +101,7 @@ public sealed class AutoFillView : Adw.NavigationPage {
     private GLib.Cancellable? cancellable;
 
     class construct {
-        set_template_from_resource ("/com/oculusdesktop/web/gtk/autofill-view.ui");
+        set_template_from_resource ("/org/orbylis/web/gtk/autofill-view.ui");
 
         bind_template_callback_full ("on_clear_all", (GLib.Callback) on_clear_all);
 

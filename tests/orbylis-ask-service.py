@@ -22,11 +22,11 @@ class Handler(http.server.BaseHTTPRequestHandler):
         self.wfile.write(data)
 
     def do_GET(self):
-        if self.path == "/oculus/v1/status":
+        if self.path == "/orbylis/v1/status":
             self.send_json({"enabled": True})
         elif self.path == "/v1/models":
             self.send_json({"data": [{"id": "tiny", "tools": True}]})
-        elif self.path == "/oculus/v1/catalog":
+        elif self.path == "/orbylis/v1/catalog":
             self.send_json({"models": [{"id": "tiny", "name": "Tiny", "kind": "chat", "tools": True}]})
         else:
             self.send_error(404)

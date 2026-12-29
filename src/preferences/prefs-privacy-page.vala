@@ -23,7 +23,7 @@ public class PrefsPrivacyPage : Adw.PreferencesPage {
     public signal void autofill_row_activated ();
 
     class construct {
-        set_template_from_resource ("/com/oculusdesktop/web/gtk/prefs-privacy-page.ui");
+        set_template_from_resource ("/org/orbylis/web/gtk/prefs-privacy-page.ui");
 
         /* Web Tracking */
         bind_template_child_full ("enable_itp_row", false, 0);

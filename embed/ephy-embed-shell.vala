@@ -550,10 +550,10 @@ public class EmbedShell : Adw.Application {
          * needed for our alternate HTML error pages.
          */
         if (uri.has_prefix ("ephy-resource:") ||
-            path.has_prefix ("/com/oculusdesktop/web/page-icons/") ||
-            path.has_prefix ("/com/oculusdesktop/web/page-templates/") ||
-            (uri.has_prefix ("ephy-reader:") && path.has_prefix ("/com/oculusdesktop/web/readability/")) ||
-            (uri.has_prefix (Defines.EPHY_VIEW_SOURCE_SCHEME + ":") && path.has_prefix ("/com/oculusdesktop/web/highlightjs/"))) {
+            path.has_prefix ("/org/orbylis/web/page-icons/") ||
+            path.has_prefix ("/org/orbylis/web/page-templates/") ||
+            (uri.has_prefix ("ephy-reader:") && path.has_prefix ("/org/orbylis/web/readability/")) ||
+            (uri.has_prefix (Defines.EPHY_VIEW_SOURCE_SCHEME + ":") && path.has_prefix ("/org/orbylis/web/highlightjs/"))) {
             try {
                 var stream = GLib.resources_open_stream (path, GLib.ResourceLookupFlags.NONE);
                 request.finish (stream, (int64) size, null);
@@ -563,7 +563,7 @@ public class EmbedShell : Adw.Application {
             return;
         }
 
-        request.finish_error (new WebKit.NetworkError.FAILED (_("URI %s not authorized to access Oculus Web resource %s").printf (uri, path)));
+        request.finish_error (new WebKit.NetworkError.FAILED (_("URI %s not authorized to access Orbylis Web resource %s").printf (uri, path)));
     }
 
     private bool is_private_profile_mode () {
@@ -630,7 +630,7 @@ public class EmbedShell : Adw.Application {
         /* Only create an EphyDownload for the WebKitDownload if it doesn't exist yet.
          * This can happen when the download has been started automatically by WebKit,
          * due to a context menu action or policy checker decision. Downloads started
-         * explicitly by Oculus Web are marked with ephy-download-set GObject data.
+         * explicitly by Orbylis Web are marked with ephy-download-set GObject data.
          */
         if (download.get_data<void*> ("ephy-download-set") != null)
             return;

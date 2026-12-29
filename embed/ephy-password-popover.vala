@@ -24,7 +24,7 @@ private class PasswordPopoverRow : Gtk.Button {
     public string username;
 
     class construct {
-        set_template_from_resource ("/com/oculusdesktop/web/gtk/password-popover-row.ui");
+        set_template_from_resource ("/org/orbylis/web/gtk/password-popover-row.ui");
         bind_template_child_full ("title_label", false, 0);
         bind_template_child_full ("origin_label", false, 0);
     }
@@ -61,7 +61,7 @@ public sealed class PasswordPopover : Gtk.Popover {
     private string? password;
 
     class construct {
-        set_template_from_resource ("/com/oculusdesktop/web/gtk/password-popover.ui");
+        set_template_from_resource ("/org/orbylis/web/gtk/password-popover.ui");
 
         bind_template_child_full ("stack", false, 0);
         bind_template_child_full ("users_box", false, 0);

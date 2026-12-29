@@ -1,5 +1,5 @@
 /*
- *  This file is part of Oculus Web. GPL-3.0-or-later.
+ *  This file is part of Orbylis Web. GPL-3.0-or-later.
  */
 
 /* Where syncing shows in the browser: the offer when a password is saved or used, and the switch in the preferences.
@@ -235,7 +235,7 @@ private void screenshot (string name, Gtk.Window? of = null) {
     if (folder == null)
         return;
 
-    /* As on an Oculus desktop, where these come from the session */
+    /* As on an Orbylis desktop, where these come from the session */
     Gtk.Settings.get_default ().gtk_icon_theme_name = "elementary";
     Gtk.Settings.get_default ().gtk_font_name = "Inter 9";
     Ui.spin (600);

@@ -1,8 +1,8 @@
-app-id: com.oculusdesktop.web
-runtime: com.oculusdesktop.Platform
+app-id: org.orbylis.web
+runtime: org.orbylis.Platform
 runtime-version: '27.0'
-sdk: com.oculusdesktop.Sdk
-command: oculus-web
+sdk: org.orbylis.Sdk
+command: orbylis-web
 
 finish-args:
   - --share=ipc
@@ -18,14 +18,14 @@ finish-args:
   - --filesystem=~/.var/app/org.gnome.Epiphany:ro
   - --filesystem=~/.var/app/org.gnome.Epiphany/cache/epiphany/thumbnails
   # Parental controls and the activity history
-  - --talk-name=com.oculusdesktop.FamilyAgent
-  - --talk-name=com.oculusdesktop.Activity1
+  - --talk-name=org.orbylis.FamilyAgent
+  - --talk-name=org.orbylis.Activity1
   # Ask about this page talks to the model service that runs on this computer
-  - --filesystem=xdg-run/oculus-models
+  - --filesystem=xdg-run/orbylis-models
   # Lets the AI gate start the model service when the setting is on
-  - --talk-name=com.oculusdesktop.Models1
+  - --talk-name=org.orbylis.Models1
   # Keeping saved passwords in Mauborgne: the setting and offer are the keyring service's, the passwords go to Mauborgne
-  - --talk-name=com.oculusdesktop.KeyringCloudSync
+  - --talk-name=org.orbylis.KeyringCloudSync
   - --talk-name=io.github.jhaygood86.mauborgne.Credentials
 
 cleanup:
@@ -37,8 +37,8 @@ cleanup:
   - '*.a'
 
 modules:
-  # Granite, Marble (the Ask panel and the model service client) and libpwquality come from the Oculus Platform and SDK
-  - name: oculus-web
+  # Granite, Marble (the Ask panel and the model service client) and libpwquality come from the Orbylis Platform and SDK
+  - name: orbylis-web
     buildsystem: meson
     run-tests: false
     sources:

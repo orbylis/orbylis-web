@@ -43,7 +43,7 @@ private string get_launch_url (string desktop_path) {
         assert_no_error (e);
     }
     assert_cmpint (argv.length, CompareOperator.EQ, 4);
-    assert_cmpstr (argv[0], CompareOperator.EQ, "oculus-web");
+    assert_cmpstr (argv[0], CompareOperator.EQ, "orbylis-web");
     assert_cmpstr (argv[1], CompareOperator.EQ, "--application-mode");
     assert_true (argv[2].has_prefix ("--profile="));
 
@@ -84,7 +84,7 @@ private void test_web_app_save_url () {
     keyfile.set_value ("Desktop Entry", "Name", "Test");
     keyfile.set_value ("Desktop Entry", "Icon", "/nonexistent/icon.png");
     keyfile.set_value ("Desktop Entry", "Exec",
-                       "oculus-web --application-mode --profile='/tmp/my profile' '" + ORIGINAL_URL + "'");
+                       "orbylis-web --application-mode --profile='/tmp/my profile' '" + ORIGINAL_URL + "'");
     bool saved = false;
     try {
         saved = keyfile.save_to_file (path);

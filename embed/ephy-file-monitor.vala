@@ -119,7 +119,7 @@ public sealed class Ephy.FileMonitor : GLib.Object {
 
             if (reload_scheduled_id == 0) {
                 reload_scheduled_id = EmbedC.timeout_add (RELOAD_DELAY, reload_cb, this);
-                GLib.Source.set_name_by_id (reload_scheduled_id, "[oculus-web] file_monitor");
+                GLib.Source.set_name_by_id (reload_scheduled_id, "[orbylis-web] file_monitor");
             }
         }
     }

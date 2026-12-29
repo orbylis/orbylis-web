@@ -19,7 +19,7 @@ namespace Ephy {
         private NavigationHistoryMenu history_menu;
 
         class construct {
-            set_template_from_resource ("/com/oculusdesktop/web/gtk/action-bar-start.ui");
+            set_template_from_resource ("/org/orbylis/web/gtk/action-bar-start.ui");
 
             bind_template_child_full ("navigation_box", false, 0);
             bind_template_child_full ("navigation_back", false, 0);

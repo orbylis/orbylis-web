@@ -1,6 +1,6 @@
 /*
  * SPDX-License-Identifier: GPL-3.0-or-later
- * SPDX-FileCopyrightText: 2026 Oculus Desktop
+ * SPDX-FileCopyrightText: 2026 Orbylis Desktop
  *
  * The Ask pane: what it sends is cut between characters, an answer never outlives its page, and what the model suggests
  * is shown only when the person accepts it.
@@ -79,14 +79,14 @@ private class Fixture {
     public WebKit.WebView second = new WebKit.WebView ();
     public WebKit.WebView current;
     public SimpleActionGroup actions = new SimpleActionGroup ();
-    public Oculus.AskHost host;
+    public Orbylis.AskHost host;
 
     public Fixture () {
         current = first;
         var content = new Gtk.Box (Gtk.Orientation.VERTICAL, 0);
         content.append (first);
         content.append (second);
-        host = new Oculus.AskHost (content, actions, () => current);
+        host = new Orbylis.AskHost (content, actions, () => current);
         window.child = host;
         window.present ();
         wait_for (() => actions.lookup_action ("toggle-ask") != null);
@@ -117,13 +117,13 @@ private void tear_down (void* fixture) {
 }
 
 private void test_limit_text () {
-    assert_cmpstr (Oculus.AskHost.limit_text ("short"), CompareOperator.EQ, "short");
+    assert_cmpstr (Orbylis.AskHost.limit_text ("short"), CompareOperator.EQ, "short");
 
     var text = new StringBuilder ("a");
     for (int i = 0; i < 13000; i++) {
         text.append ("é");
     }
-    var cut = Oculus.AskHost.limit_text (text.str);
+    var cut = Orbylis.AskHost.limit_text (text.str);
     assert_true (cut.validate ());
     assert_cmpint (cut.char_count (), CompareOperator.EQ, 12000);
     assert_true (text.str.has_prefix (cut));
@@ -224,7 +224,7 @@ private void test_translation (void* fixture) {
     assert_null (translation_dialog ());
 
     // Accepting takes a person's click, which Marble does not let a program make: show what it would show
-    var reader = new Oculus.AskPage (new Oculus.ViewScripts (f.host), f.host);
+    var reader = new Orbylis.AskPage (new Orbylis.ViewScripts (f.host), f.host);
     reader.show_translation.begin ("<b>bonjour</b>");
     wait_for (() => translation_dialog () != null);
     var dialog = translation_dialog ();
@@ -245,19 +245,19 @@ int main (string[] args) {
     Subprocess service;
     string dir;
     try {
-        dir = DirUtils.make_tmp ("oculus-ask-XXXXXX");
+        dir = DirUtils.make_tmp ("orbylis-ask-XXXXXX");
         var socket = Path.build_filename (dir, "api.sock");
-        Environment.set_variable ("OCULUS_MODELS_SOCKET", socket, true);
+        Environment.set_variable ("ORBYLIS_MODELS_SOCKET", socket, true);
         // Its own output goes nowhere, so that it cannot keep a test harness waiting if this program is killed
         service = new Subprocess (SubprocessFlags.STDIN_PIPE | SubprocessFlags.STDOUT_SILENCE
                                   | SubprocessFlags.STDERR_SILENCE, "python3", "-I",
-                                  Test.build_filename (Test.FileType.DIST, "oculus-ask-service.py"), socket);
+                                  Test.build_filename (Test.FileType.DIST, "orbylis-ask-service.py"), socket);
         wait_for (() => FileUtils.test (socket, FileTest.EXISTS));
     } catch (Error e) {
         error ("%s", e.message);
     }
 
-    Test.add_func ("/oculus/ask/limit-text", test_limit_text);
+    Test.add_func ("/orbylis/ask/limit-text", test_limit_text);
     var suite = new TestSuite ("ask-pane");
     Fixtures.add (suite, "page-changes", set_up, test_page_changes, tear_down);
     Fixtures.add (suite, "late-answer", set_up, test_late_answer, tear_down);

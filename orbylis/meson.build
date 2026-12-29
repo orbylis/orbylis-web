@@ -1,5 +1,5 @@
-# Oculus: the browser's own icon at every size, and elementary's symbolic status icons that Epiphany's elementary
-# stylesheet and patches use. Both came from elementary/browser, which the old Oculus Web Flatpak installed.
+# Orbylis: the browser's own icon at every size, and elementary's symbolic status icons that Epiphany's elementary
+# stylesheet and patches use. Both came from elementary/browser, which the old Orbylis Web Flatpak installed.
 foreach size : ['16', '24', '32', '48', '64', '128']
   foreach scale : ['', '@2']
     install_data(
@@ -16,7 +16,7 @@ endforeach
 
 # The first-start migration from an earlier version or from GNOME Web (ADR 0040). Vala, as our own code is. Started by src/ephy-main.vala.
 add_languages('vala', required: true)
-migrate = executable('oculus-web-migrate',
+migrate = executable('orbylis-web-migrate',
   'migrate.vala',
   c_args: vala_c_args,
   dependencies: [dependency('glib-2.0'), dependency('gio-2.0')],
@@ -28,12 +28,12 @@ migrate = executable('oculus-web-migrate',
 marble_dep = dependency('marble-9')
 ask_sources = files('ask.vala', 'shots.vala')
 
-test('oculus-web-migrate', find_program('migrate-test.sh'), args: [migrate])
+test('orbylis-web-migrate', find_program('migrate-test.sh'), args: [migrate])
 
 # Every model action is a Marble tool (ADR 0041): Marble's lint finds app code that reacts to model output on its own. It
-# reads the Ask pane (oculus/) and the browser (src/), which has no Ask code of its own.
+# reads the Ask pane (orbylis/) and the browser (src/), which has no Ask code of its own.
 no_app_actions = find_program('check-no-app-actions', required: false)
 if no_app_actions.found()
-  test('no-app-actions', no_app_actions, args: [meson.project_source_root() / 'oculus', meson.project_source_root() / 'src'],
+  test('no-app-actions', no_app_actions, args: [meson.project_source_root() / 'orbylis', meson.project_source_root() / 'src'],
     workdir: meson.project_source_root())
 endif

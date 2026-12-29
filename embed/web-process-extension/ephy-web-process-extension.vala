@@ -9,7 +9,7 @@
  * JavaScript are nullable so that a null never trips a (fatal) critical. */
 
 namespace Ephy {
-    private const string JS_RESOURCE_DIR = "/com/oculusdesktop/web-process-extension/js/";
+    private const string JS_RESOURCE_DIR = "/org/orbylis/web-process-extension/js/";
 
     /* What the page's passkey function acts on. Weak, so that a function a page holds on to keeps nothing alive. */
     private sealed class PasskeyFrame : GLib.Object {

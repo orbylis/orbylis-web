@@ -28,7 +28,7 @@ public sealed class Ephy.BookmarkTagRow : Adw.ActionRow {
     public string tag { get; construct; default = ""; }
 
     class construct {
-        set_template_from_resource ("/com/oculusdesktop/web/gtk/bookmark-tag-row.ui");
+        set_template_from_resource ("/org/orbylis/web/gtk/bookmark-tag-row.ui");
 
         bind_template_child_full ("tag_image", false, 0);
         bind_template_child_full ("drag_handle", false, 0);

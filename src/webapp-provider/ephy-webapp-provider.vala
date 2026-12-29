@@ -5,16 +5,16 @@
  */
 
 namespace Ephy {
-    [DBus (name = "com.oculusdesktop.web.WebAppProvider.Error")]
+    [DBus (name = "org.orbylis.web.WebAppProvider.Error")]
     public errordomain WebappProviderError {
         FAILED,
         INVALID_ARGS,
         NOT_INSTALLED
     }
 
-    /* The interface used for handling Oculus Web web apps in GNOME Software, or other
+    /* The interface used for handling Orbylis Web web apps in GNOME Software, or other
      * clients (version 1). */
-    [DBus (name = "com.oculusdesktop.web.WebAppProvider")]
+    [DBus (name = "org.orbylis.web.WebAppProvider")]
     public class WebAppProvider : GLib.Object {
         private unowned WebAppProviderService app;
 
@@ -29,7 +29,7 @@ namespace Ephy {
             get { return 1; }
         }
 
-        /* The set of installed Oculus Web web applications, as .desktop file names with
+        /* The set of installed Orbylis Web web applications, as .desktop file names with
          * the suffix. The caller can use them with g_desktop_app_info_new() if outside
          * the sandbox. */
         public void get_installed_apps (out string[] webapps) throws GLib.DBusError, GLib.IOError {
@@ -43,7 +43,7 @@ namespace Ephy {
         /* Installs a web app and returns the id (with ".desktop" suffix) of its desktop
          * file. This is expected to be used by trusted system components such as GNOME
          * Software, which can acquire an @install_token using the portal method
-         * org.freedesktop.portal.DynamicLauncher.RequestInstallToken(). This allows Oculus
+         * org.freedesktop.portal.DynamicLauncher.RequestInstallToken(). This allows Orbylis
          * Web to install the web app without user interaction and despite being sandboxed,
          * as the user already clicked "Install" in Software.
          *
@@ -124,7 +124,7 @@ namespace Ephy {
         public WebAppProviderService () {
             /* Note the application ID is constant for release/devel/canary builds
              * because we want to always use the same well-known D-Bus name. */
-            GLib.Object (application_id: "com.oculusdesktop.web.WebAppProvider");
+            GLib.Object (application_id: "org.orbylis.web.WebAppProvider");
         }
 
         construct {

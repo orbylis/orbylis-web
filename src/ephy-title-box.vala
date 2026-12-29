@@ -40,7 +40,7 @@ namespace Ephy {
         }
 
         class construct {
-            set_template_from_resource ("/com/oculusdesktop/web/gtk/title-box.ui");
+            set_template_from_resource ("/org/orbylis/web/gtk/title-box.ui");
 
             bind_template_child_full ("title", false, 0);
             bind_template_child_full ("security_button", false, 0);

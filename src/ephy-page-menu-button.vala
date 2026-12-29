@@ -9,7 +9,7 @@ namespace Ephy {
         private unowned Gtk.MenuButton menu_button;
 
         class construct {
-            set_template_from_resource ("/com/oculusdesktop/web/gtk/page-menu-button.ui");
+            set_template_from_resource ("/org/orbylis/web/gtk/page-menu-button.ui");
 
             bind_template_child_full ("menu_button", false, 0);
             bind_template_child_full ("page_menu", false, 0);

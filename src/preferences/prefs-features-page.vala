@@ -9,7 +9,7 @@ public class PrefsFeaturesPage : Adw.PreferencesPage {
     public Ephy.AdaptiveMode adaptive_mode { get; set; default = Ephy.AdaptiveMode.NORMAL; }
 
     class construct {
-        set_template_from_resource ("/com/oculusdesktop/web/gtk/prefs-features-page.ui");
+        set_template_from_resource ("/org/orbylis/web/gtk/prefs-features-page.ui");
         bind_template_child_full ("reset_all_row", false, 0);
 
         bind_template_callback_full ("reset_all_row_activated_cb", (GLib.Callback) reset_all_row_activated_cb);

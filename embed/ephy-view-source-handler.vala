@@ -71,14 +71,14 @@ private class ViewSourceRequest : GLib.Object {
         var encoded_uri = Ephy.encode_for_html (resource.get_uri ());
 
         var html = ("<head>" +
-                    "  <link rel='stylesheet' href='ephy-resource:///com/oculusdesktop/web/highlightjs/nnfx-light.css' media='(prefers-color-scheme: no-preference), (prefers-color-scheme: light)'>" +
-                    "  <link rel='stylesheet' href='ephy-resource:///com/oculusdesktop/web/highlightjs/nnfx-dark.css' media='(prefers-color-scheme: dark)'>" +
-                    "  <link rel='stylesheet' href='ephy-resource:///com/oculusdesktop/web/highlightjs/oculus-web.css'>" +
+                    "  <link rel='stylesheet' href='ephy-resource:///org/orbylis/web/highlightjs/nnfx-light.css' media='(prefers-color-scheme: no-preference), (prefers-color-scheme: light)'>" +
+                    "  <link rel='stylesheet' href='ephy-resource:///org/orbylis/web/highlightjs/nnfx-dark.css' media='(prefers-color-scheme: dark)'>" +
+                    "  <link rel='stylesheet' href='ephy-resource:///org/orbylis/web/highlightjs/orbylis-web.css'>" +
                     "  <title>%s</title>" +
                     "</head>" +
                     "<body class='hljs'>" +
-                    "  <script src='ephy-resource:///com/oculusdesktop/web/highlightjs/highlight.js'></script>" +
-                    "  <script src='ephy-resource:///com/oculusdesktop/web/highlightjs/highlightjs-line-numbers.js'></script>" +
+                    "  <script src='ephy-resource:///org/orbylis/web/highlightjs/highlight.js'></script>" +
+                    "  <script src='ephy-resource:///org/orbylis/web/highlightjs/highlightjs-line-numbers.js'></script>" +
                     "  <script>hljs.highlightAll();" +
                     "          hljs.initLineNumbersOnLoad();</script>" +
                     "  <pre><code class='html'>%s</code></pre>" +

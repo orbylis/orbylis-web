@@ -58,7 +58,7 @@ namespace Ephy {
 
     /* The password field recorded for HTTP authentication logins. It is stored with each password in the keyring, so it
      * keeps the name earlier versions saved it under */
-    private const string HTTP_AUTH_PASSWORD_FIELD = "org.gnome.Epiphany.HTTPAuthCredentials.Password";
+    private const string HTTP_AUTH_PASSWORD_FIELD = "org.orbylis.web.HTTPAuthCredentials.Password";
 
     private bool should_warn_for_secret_error (GLib.Error error) {
         if (error.matches (GLib.IOError.quark (), GLib.IOError.CANCELLED))
@@ -321,7 +321,7 @@ namespace Ephy {
                         return;
                     }
 
-                    C.debug ("[ ephy-password-manager.vala ] Attempted to update password record that doesn't exist (likely an Oculus Web bug)");
+                    C.debug ("[ ephy-password-manager.vala ] Attempted to update password record that doesn't exist (likely an Orbylis Web bug)");
                     return;
                 }
 

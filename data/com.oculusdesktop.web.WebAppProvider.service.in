@@ -1,3 +1,0 @@
-[D-BUS Service]
-Name=com.oculusdesktop.web.WebAppProvider
-Exec=@libexecdir@/oculus-web-webapp-provider

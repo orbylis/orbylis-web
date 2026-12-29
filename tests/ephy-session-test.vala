@@ -9,7 +9,7 @@
 private const string SESSION_DATA =
     "<?xml version=\"1.0\"?>" +
     "<session>" +
-    "<window x=\"94\" y=\"48\" width=\"1132\" height=\"684\" active-tab=\"0\" role=\"oculus-web-window-67c6e8a5\">" +
+    "<window x=\"94\" y=\"48\" width=\"1132\" height=\"684\" active-tab=\"0\" role=\"orbylis-web-window-67c6e8a5\">" +
     "<embed url=\"about:memory\" title=\"Memory usage\"/>" +
     "</window>" +
     "</session>";
@@ -17,11 +17,11 @@ private const string SESSION_DATA =
 private const string SESSION_DATA_MANY_WINDOWS =
     "<?xml version=\"1.0\"?>" +
     "<session>" +
-    "<window x=\"100\" y=\"26\" width=\"1067\" height=\"740\" active-tab=\"0\" role=\"oculus-web-window-7da420dd\">" +
-    "<embed url=\"about:memory\" title=\"Oculus Web\"/>" +
+    "<window x=\"100\" y=\"26\" width=\"1067\" height=\"740\" active-tab=\"0\" role=\"orbylis-web-window-7da420dd\">" +
+    "<embed url=\"about:memory\" title=\"Orbylis Web\"/>" +
     "</window>" +
-    "<window x=\"73\" y=\"26\" width=\"1067\" height=\"740\" active-tab=\"0\" role=\"oculus-web-window-1261c786\">" +
-    "<embed url=\"about:config\" title=\"Oculus Web\"/>" +
+    "<window x=\"73\" y=\"26\" width=\"1067\" height=\"740\" active-tab=\"0\" role=\"orbylis-web-window-1261c786\">" +
+    "<embed url=\"about:config\" title=\"Orbylis Web\"/>" +
     "</window>" +
     "</session>";
 

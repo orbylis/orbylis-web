@@ -77,7 +77,7 @@ namespace Ephy.Passkeys {
         succeeded = false;
         try {
             var connection = yield GLib.Bus.get (GLib.BusType.SESSION);
-            var token = "oculus_web_%u_%u".printf (++next_token, GLib.Random.next_int ());
+            var token = "orbylis_web_%u_%u".printf (++next_token, GLib.Random.next_int ());
             var sender = connection.get_unique_name ().substring (1).replace (".", "_");
             var handle = "%s/request/%s/%s".printf (PATH, sender, token);
 

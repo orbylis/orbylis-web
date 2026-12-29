@@ -138,7 +138,7 @@ public sealed class Window : Adw.ApplicationWindow, Ephy.EmbedContainer, Ephy.Li
     private bool go_to_previous_tab;
 
     class construct {
-        set_template_from_resource ("/com/oculusdesktop/web/gtk/window.ui");
+        set_template_from_resource ("/org/orbylis/web/gtk/window.ui");
 
         bind_template_child_full ("overlay_split_view", false, 0);
         bind_template_child_full ("overview", false, 0);
@@ -1175,7 +1175,7 @@ public sealed class Window : Adw.ApplicationWindow, Ephy.EmbedContainer, Ephy.Li
                 add_action_to_context_menu (context_menu, "popup", "context-bookmark-page");
         }
 
-        /* Oculus: the pane adds the action only where Ask is there: not with AI off, nor in private windows */
+        /* Orbylis: the pane adds the action only where Ask is there: not with AI off, nor in private windows */
         if (is_selected_text && !is_password && action_groups.get ("win").lookup_action ("ask-selection") != null) {
             append_separator (context_menu);
             add_action_to_context_menu (context_menu, "win", GLib.Action.print_detailed_name ("ask-selection",
@@ -2429,9 +2429,9 @@ public sealed class Window : Adw.ApplicationWindow, Ephy.EmbedContainer, Ephy.Li
         unowned string body;
 
         if (Config.TECH_PREVIEW == 0)
-            body = _("Use Oculus Web as your default web browser and for opening external links");
+            body = _("Use Orbylis Web as your default web browser and for opening external links");
         else
-            body = _("Use Oculus Web Technology Preview as your default web browser and for opening external links");
+            body = _("Use Orbylis Web Technology Preview as your default web browser and for opening external links");
 
         var dialog = Ephy.message_dialog_new (this, _("Set as Default Browser?"), body, Config.APPLICATION_ID);
 
@@ -2831,7 +2831,7 @@ public sealed class Window : Adw.ApplicationWindow, Ephy.EmbedContainer, Ephy.Li
             ((Adw.ShortcutsDialog) dialog).add ((owned) section);
         }
 
-        /* Oculus: only where Ask is there: not with AI off, nor in private windows */
+        /* Orbylis: only where Ask is there: not with AI off, nor in private windows */
         if (action_groups.get ("win").lookup_action ("toggle-ask") != null) {
             var section = new Adw.ShortcutsSection (C_("shortcuts dialog", "Ask"));
             var item = new Adw.ShortcutsItem (C_("shortcuts dialog", "Ask About This Page"), "<Primary><Alt>A");
@@ -2841,7 +2841,7 @@ public sealed class Window : Adw.ApplicationWindow, Ephy.EmbedContainer, Ephy.Li
         }
     }
 
-    /* Oculus: Ask about this page (ADR 0040, oculus/ask.vala). The pane reads the page itself; the window only tells
+    /* Orbylis: Ask about this page (ADR 0040, orbylis/ask.vala). The pane reads the page itself; the window only tells
      * it which page is open. */
     private static void install_ask (Window window) {
         /* The pane must not keep its own window alive */
@@ -2850,7 +2850,7 @@ public sealed class Window : Adw.ApplicationWindow, Ephy.EmbedContainer, Ephy.Li
         Gtk.Widget content = overlay.child;
 
         overlay.child = null;
-        var host = new Oculus.AskHost (content, window.action_groups.get ("win"), () => {
+        var host = new Orbylis.AskHost (content, window.action_groups.get ("win"), () => {
             return weak_window.active_embed != null ? (WebKit.WebView) weak_window.active_embed.web_view : null;
         });
         overlay.child = host;
@@ -3210,7 +3210,7 @@ public sealed class Window : Adw.ApplicationWindow, Ephy.EmbedContainer, Ephy.Li
 
         setup_location_controller ();
 
-        /* Oculus: Ask about this page, in ordinary browser windows (also with --profile) only: not in private windows,
+        /* Orbylis: Ask about this page, in ordinary browser windows (also with --profile) only: not in private windows,
          * web apps or automation */
         if (mode == Ephy.EmbedShellMode.BROWSER || mode == Ephy.EmbedShellMode.STANDALONE)
             install_ask (this);

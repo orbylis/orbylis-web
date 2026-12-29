@@ -43,7 +43,7 @@ public sealed class Ephy.BookmarkProperties : Adw.Dialog {
     }
 
     class construct {
-        set_template_from_resource ("/com/oculusdesktop/web/gtk/bookmark-properties.ui");
+        set_template_from_resource ("/org/orbylis/web/gtk/bookmark-properties.ui");
 
         bind_template_child_full ("navigation_view", false, 0);
         bind_template_child_full ("name_row", false, 0);

@@ -57,7 +57,7 @@ public sealed class SecurityDialog : Adw.Dialog {
     private unowned Adw.ComboRow autoplay_combo_row;
 
     class construct {
-        set_template_from_resource ("/com/oculusdesktop/web/gtk/security-dialog.ui");
+        set_template_from_resource ("/org/orbylis/web/gtk/security-dialog.ui");
 
         bind_template_child_full ("status_page", false, 0);
         bind_template_child_full ("listbox", false, 0);

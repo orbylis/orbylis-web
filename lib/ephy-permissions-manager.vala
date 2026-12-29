@@ -113,11 +113,11 @@ namespace Ephy {
             if (pos >= 0)
                 trimmed_protocol = trimmed_protocol.substring (0, pos);
 
-            string origin_path = "/com/oculusdesktop/web/permissions/%s/%s/%u/".printf (trimmed_protocol,
+            string origin_path = "/org/orbylis/web/permissions/%s/%s/%u/".printf (trimmed_protocol,
                                                                                        security_origin.get_host (),
                                                                                        security_origin.get_port ());
 
-            var created = new GLib.Settings.with_backend_and_path ("com.oculusdesktop.web.permissions", backend, origin_path);
+            var created = new GLib.Settings.with_backend_and_path ("org.orbylis.web.permissions", backend, origin_path);
             settings = created;
             origins_mapping.insert (origin, created);
 
@@ -223,7 +223,7 @@ namespace Ephy {
         }
 
         private static WebKit.SecurityOrigin? group_name_to_security_origin (string group) {
-            /* Should be of form com/oculusdesktop/web/permissions/http/example.com/0 */
+            /* Should be of form org/orbylis/web/permissions/http/example.com/0 */
             string[] tokens = group.split ("/", -1);
             if (tokens.length != 7)
                 return null;

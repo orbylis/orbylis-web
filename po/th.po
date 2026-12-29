@@ -20,90 +20,90 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Poedit 3.9\n"
 
-#: data/com.oculusdesktop.web.desktop.in.in:2
-msgid "Oculus Web"
-msgstr "Oculus Web"
+#: data/org.orbylis.web.desktop.in.in:2
+msgid "Orbylis Web"
+msgstr "Orbylis Web"
 
-#: data/com.oculusdesktop.web.desktop.in.in:3
+#: data/org.orbylis.web.desktop.in.in:3
 msgid "Web Browser"
 msgstr "เว็บเบราว์เซอร์"
 
-#: data/com.oculusdesktop.web.desktop.in.in:4
-#: data/com.oculusdesktop.web.metainfo.xml.in.in:7
+#: data/org.orbylis.web.desktop.in.in:4
+#: data/org.orbylis.web.metainfo.xml.in.in:7
 msgid "Browse the web"
 msgstr "ท่องเว็บ"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/com.oculusdesktop.web.desktop.in.in:6
+#: data/org.orbylis.web.desktop.in.in:6
 msgid "web;browser;internet;"
 msgstr "เว็บ;เบราว์เซอร์;อินเทอร์เน็ต;"
 
-#: data/com.oculusdesktop.web.desktop.in.in:20
+#: data/org.orbylis.web.desktop.in.in:20
 msgid "New Window"
 msgstr "หน้าต่างใหม่"
 
-#: data/com.oculusdesktop.web.desktop.in.in:24
+#: data/org.orbylis.web.desktop.in.in:24
 msgid "New Incognito Window"
 msgstr "หน้าต่างใหม่ไม่เปิดเผยตัว"
 
-#: data/com.oculusdesktop.web.metainfo.xml.in.in:9
+#: data/org.orbylis.web.metainfo.xml.in.in:9
 msgid ""
-"The web browser of Oculus Desktop: a simple, clean, beautiful view of the "
+"The web browser of Orbylis Desktop: a simple, clean, beautiful view of the "
 "web, with parental controls, activity history and questions about the page "
 "you are reading, answered on your computer."
 msgstr ""
 
-#: data/com.oculusdesktop.web.metainfo.xml.in.in:14
-msgid "Oculus Web is based on GNOME Web."
+#: data/org.orbylis.web.metainfo.xml.in.in:14
+msgid "Orbylis Web is based on GNOME Web."
 msgstr ""
 
-#: data/com.oculusdesktop.web.metainfo.xml.in.in:20
+#: data/org.orbylis.web.metainfo.xml.in.in:20
 msgid "A browser window"
 msgstr "หน้าต่างเบราว์เซอร์"
 
-#: data/com.oculusdesktop.web.metainfo.xml.in.in:48
+#: data/org.orbylis.web.metainfo.xml.in.in:48
 msgid ""
-"The browser is now called Oculus Web everywhere, and its version follows the "
-"Oculus Platform."
+"The browser is now called Orbylis Web everywhere, and its version follows the "
+"Orbylis Platform."
 msgstr ""
 
-#: data/com.oculusdesktop.web.metainfo.xml.in.in:49
+#: data/org.orbylis.web.metainfo.xml.in.in:49
 msgid "Firefox Sync and web extensions are no longer part of it."
 msgstr ""
 
-#: data/com.oculusdesktop.web.gschema.xml:12
+#: data/org.orbylis.web.gschema.xml:12
 msgid "Browse with caret"
 msgstr "ดูเว็บโดยมีเคอร์เซอร์"
 
-#: data/com.oculusdesktop.web.gschema.xml:16
+#: data/org.orbylis.web.gschema.xml:16
 msgid "Home page"
 msgstr "หน้าแรก"
 
-#: data/com.oculusdesktop.web.gschema.xml:17
+#: data/org.orbylis.web.gschema.xml:17
 msgid "Address of the user’s home page."
 msgstr "ที่อยู่ของหน้าแรกของผู้ใช้"
 
-#: data/com.oculusdesktop.web.gschema.xml:21
+#: data/org.orbylis.web.gschema.xml:21
 msgid "Default search engine"
 msgstr "เครื่องมือค้นหาเริ่มต้น"
 
-#: data/com.oculusdesktop.web.gschema.xml:22
+#: data/org.orbylis.web.gschema.xml:22
 msgid "Name of the search engine selected by default."
 msgstr "ชื่อเครื่องมือค้นหาที่จะให้เลือกเป็นค่าเริ่มต้น"
 
-#: data/com.oculusdesktop.web.gschema.xml:26
+#: data/org.orbylis.web.gschema.xml:26
 msgid "Incognito search engine"
 msgstr "เครื่องมือค้นหาไม่เปิดเผยตัว"
 
-#: data/com.oculusdesktop.web.gschema.xml:27
+#: data/org.orbylis.web.gschema.xml:27
 msgid "Name of the search engine selected in incognito mode."
 msgstr "ชื่อเครื่องมือค้นหาที่จะให้เลือกในโหมดไม่เปิดเผยตัว"
 
-#: data/com.oculusdesktop.web.gschema.xml:38
+#: data/org.orbylis.web.gschema.xml:38
 msgid "List of the search engines."
 msgstr "รายชื่อเครื่องมือค้นหา"
 
-#: data/com.oculusdesktop.web.gschema.xml:39
+#: data/org.orbylis.web.gschema.xml:39
 msgid ""
 "List of the search engines. It is an array of vardicts with each vardict "
 "corresponding to a search engine, and with the following supported keys: "
@@ -116,28 +116,28 @@ msgstr ""
 "\"url\" คือ URL การค้นหา โดยคำค้นหาจะถูกแทนที่ด้วย %s \"bang\" "
 "คือคำเรียกแบบย่อของเครื่องมือค้นหา"
 
-#: data/com.oculusdesktop.web.gschema.xml:49
+#: data/org.orbylis.web.gschema.xml:49
 msgid "Enable Search Suggestions"
 msgstr "เปิดใช้คำแนะนำการค้นหา"
 
-#: data/com.oculusdesktop.web.gschema.xml:50
+#: data/org.orbylis.web.gschema.xml:50
 msgid "Whether to show Search Suggestion in url entry popdown."
 msgstr "กำหนดว่าจะแสดงคำแนะนำการค้นหาในป๊อปดาวน์รายการ URL หรือไม่"
 
-#: data/com.oculusdesktop.web.gschema.xml:54
+#: data/org.orbylis.web.gschema.xml:54
 msgid "Force new windows to be opened in tabs"
 msgstr "บังคับเปิดหน้าต่างใหม่ในแท็บ"
 
-#: data/com.oculusdesktop.web.gschema.xml:55
+#: data/org.orbylis.web.gschema.xml:55
 msgid ""
 "Force new window requests to be opened in tabs instead of using a new window."
 msgstr "บังคับการขอเปิดหน้าต่างใหม่ให้เปิดในแท็บแทนการใช้หน้าต่างใหม่"
 
-#: data/com.oculusdesktop.web.gschema.xml:62
+#: data/org.orbylis.web.gschema.xml:62
 msgid "Whether to automatically restore the last session"
 msgstr "กำหนดว่าจะกู้วาระเก่าคืนโดยอัตโนมัติหรือไม่"
 
-#: data/com.oculusdesktop.web.gschema.xml:63
+#: data/org.orbylis.web.gschema.xml:63
 msgid ""
 "Defines how the session will be restored during startup. Allowed values are "
 "“always” (the previous state of the application is always restored) and "
@@ -147,13 +147,13 @@ msgstr ""
 "(กู้คืนสถานะเดิมของโปรแกรมเสมอ) และ “crashed” "
 "(กู้วาระเก่าคืนก็ต่อเมื่อโปรแกรมพังในครั้งก่อนเท่านั้น)"
 
-#: data/com.oculusdesktop.web.gschema.xml:67
+#: data/org.orbylis.web.gschema.xml:67
 msgid ""
 "Whether to delay loading of tabs that are not immediately visible on session "
 "restore"
 msgstr "กำหนดว่าจะชะลอการโหลดแท็บที่ยังไม่เผยให้เห็นในวาระที่เรียกคืนหรือไม่"
 
-#: data/com.oculusdesktop.web.gschema.xml:68
+#: data/org.orbylis.web.gschema.xml:68
 msgid ""
 "When this option is set to true, tabs will not start loading until the user "
 "switches to them, upon session restore."
@@ -161,42 +161,42 @@ msgstr ""
 "เมื่อตัวเลือกนี้กำหนดเป็นค่าจริง แท็บจะไม่เริ่มต้นโหลดจนกว่าผู้ใช้จะสลับไปยังแท็บนั้นๆ "
 "ในการเรียกคืนวาระ"
 
-#: data/com.oculusdesktop.web.gschema.xml:72
+#: data/org.orbylis.web.gschema.xml:72
 msgid "List of adblock filters"
 msgstr "รายชื่อตัวกรอง Adblock"
 
-#: data/com.oculusdesktop.web.gschema.xml:73
+#: data/org.orbylis.web.gschema.xml:73
 msgid ""
 "List of URLs with content filtering rules in JSON format to be used by the "
 "ad blocker."
 msgstr ""
 "รายชื่อ URL ที่มีการตั้งกฎการกลั่นกรองเนื้อหาไว้ในรูปแบบ JSON ที่จะใช้โดยเครื่องมือปิดกั้นโฆษณา"
 
-#: data/com.oculusdesktop.web.gschema.xml:77
+#: data/org.orbylis.web.gschema.xml:77
 msgid "Whether to ask for setting browser as default"
 msgstr "กำหนดว่าจะขอให้กำหนดเบราว์เซอร์เป็นค่าเริ่มต้นหรือไม่"
 
-#: data/com.oculusdesktop.web.gschema.xml:78
+#: data/org.orbylis.web.gschema.xml:78
 msgid ""
 "When this option is set to true, browser will ask for being default if it is "
 "not already set."
 msgstr ""
 "เมื่อตัวเลือกนี้กำหนดเป็นค่าจริง เบราว์เซอร์จะขอให้ผู้ใช้กำหนดเป็นเบราว์เซอร์เริ่มต้นถ้ายังไม่ได้กำหนด"
 
-#: data/com.oculusdesktop.web.gschema.xml:82
+#: data/org.orbylis.web.gschema.xml:82
 msgid "Start in incognito mode"
 msgstr "เริ่มทำงานในโหมดไม่เปิดเผยตัว"
 
-#: data/com.oculusdesktop.web.gschema.xml:83
+#: data/org.orbylis.web.gschema.xml:83
 msgid ""
 "When this option is set to true, browser will always start in incognito mode"
 msgstr "เมื่อตัวเลือกนี้กำหนดเป็นค่าจริง เบราว์เซอร์จะเริ่มทำงานในโหมดไม่เปิดเผยตัวเสมอ"
 
-#: data/com.oculusdesktop.web.gschema.xml:87
+#: data/org.orbylis.web.gschema.xml:87
 msgid "Active clear data items."
 msgstr "รายการล้างข้อมูลที่ใช้งานอยู่"
 
-#: data/com.oculusdesktop.web.gschema.xml:88
+#: data/org.orbylis.web.gschema.xml:88
 msgid ""
 "Selection (bitmask) which clear data items should be active by default. 1 = "
 "Cookies, 2 = HTTP disk cache, 4 = Local storage data, 8 = Offline web "
@@ -209,11 +209,11 @@ msgstr ""
 "= ฐานข้อมูล IndexDB, 32 = ฐานข้อมูล WebSQL, 64 = ข้อมูลปลั๊กอิน, 128 = แคชนโยบาย "
 "HSTS, 256 = ข้อมูลระบบป้องกันการติดตามอัจฉริยะ"
 
-#: data/com.oculusdesktop.web.gschema.xml:94
+#: data/org.orbylis.web.gschema.xml:94
 msgid "Expand tabs size to fill the available space on the tabs bar."
 msgstr "ขยายขนาดของแท็บให้เต็มเนื้อที่ว่างที่มีอยู่บนแถบแท็บ"
 
-#: data/com.oculusdesktop.web.gschema.xml:95
+#: data/org.orbylis.web.gschema.xml:95
 msgid ""
 "If enabled the tabs will expand to use the entire available space in the "
 "tabs bar. This setting is ignored in Pantheon desktop."
@@ -221,19 +221,19 @@ msgstr ""
 "ถ้าเปิดใช้ แท็บจะขยายพื้นที่โดยใช้เนื้อที่ว่างทั้งหมดที่มีอยู่ในแถบแท็บ การตั้งค่านี้จะถูกละเลยในเดสก์ท็อป "
 "Pantheon"
 
-#: data/com.oculusdesktop.web.gschema.xml:99
+#: data/org.orbylis.web.gschema.xml:99
 msgid "Show url bar at bottom"
 msgstr "แสดงแถบ URL ด้านล่าง"
 
-#: data/com.oculusdesktop.web.gschema.xml:100
+#: data/org.orbylis.web.gschema.xml:100
 msgid "Whether to show url bar on bottom."
 msgstr "กำหนดว่าจะแสดงแถบ URL ด้านล่างหรือไม่"
 
-#: data/com.oculusdesktop.web.gschema.xml:104
+#: data/org.orbylis.web.gschema.xml:104
 msgid "The visibility policy for the tabs bar."
 msgstr "นโยบายการแสดงผลของแถบแท็บ"
 
-#: data/com.oculusdesktop.web.gschema.xml:105
+#: data/org.orbylis.web.gschema.xml:105
 msgid ""
 "Controls when the tabs bar is shown. Possible values are “always” (the tabs "
 "bar is always shown), “more-than-one” (the tabs bar is only shown if there’s "
@@ -244,19 +244,19 @@ msgstr ""
 "one” (แสดงแถบแท็บก็ต่อเมื่อมีแท็บตั้งแต่สองแท็บขึ้นไป) และ “never” (ไม่ต้องแสดงแถบแท็บเลย) "
 "การตั้งค่านี้จะถูกละเลยในเดสก์ท็อป Pantheon โดยจะใช้ค่า “always” เสมอ"
 
-#: data/com.oculusdesktop.web.gschema.xml:109
+#: data/org.orbylis.web.gschema.xml:109
 msgid "Keep window open when closing last tab"
 msgstr "ปล่อยให้หน้าต่างเปิดไว้เมื่อปิดแท็บสุดท้าย"
 
-#: data/com.oculusdesktop.web.gschema.xml:110
+#: data/org.orbylis.web.gschema.xml:110
 msgid "If enabled application window is kept open when closing the last tab."
 msgstr "ถ้าเปิดใช้ หน้าต่างแอปพลิเคชันจะถูกปล่อยให้เปิดไว้เมื่อปิดแท็บสุดท้ายแล้ว"
 
-#: data/com.oculusdesktop.web.gschema.xml:114
+#: data/org.orbylis.web.gschema.xml:114
 msgid "Show the WebKit features preferences page."
 msgstr "แสดงหน้าค่าปรับแต่งคุณลักษณะของ WebKit"
 
-#: data/com.oculusdesktop.web.gschema.xml:115
+#: data/org.orbylis.web.gschema.xml:115
 msgid ""
 "Controls whether the preferences window shows the page which allows toggling "
 "experimental and development WebKit features. This setting is ignored in "
@@ -266,33 +266,33 @@ msgstr ""
 "ที่อยู่ในระยะทดลองและพัฒนาด้วยหรือไม่ การตั้งค่านี้จะถูกละเลยในรุ่นทดสอบเทคโนโลยี โดยจะใช้ค่า "
 "true เสมอ"
 
-#: data/com.oculusdesktop.web.gschema.xml:119
+#: data/org.orbylis.web.gschema.xml:119
 msgid "Show internal WebKit features in the features preferences page."
 msgstr "แสดงคุณลักษณะภายในของ WebKit ในหน้าค่าปรับแต่งคุณลักษณะ"
 
-#: data/com.oculusdesktop.web.gschema.xml:120
+#: data/org.orbylis.web.gschema.xml:120
 msgid ""
 "Controls whether the features page in the preferences window shows internal "
 "WebKit features."
 msgstr ""
 "ควบคุมว่าจะให้หน้าคุณลักษณะในหน้าต่างค่าปรับแต่งแสดงคุณลักษณะภายในของ WebKit ด้วยหรือไม่"
 
-#: data/com.oculusdesktop.web.gschema.xml:126
+#: data/org.orbylis.web.gschema.xml:126
 msgid "Reader mode article font style."
 msgstr "ลักษณะแบบอักษรสำหรับบทความในโหมดผู้อ่าน"
 
-#: data/com.oculusdesktop.web.gschema.xml:127
+#: data/org.orbylis.web.gschema.xml:127
 msgid ""
 "Chooses the style of the main body text for articles in reader mode. "
 "Possible values are “sans” and “serif”."
 msgstr ""
 "เลือกลักษณะสำหรับเนื้อความหลักของบทความในโหมดผู้อ่าน ค่าที่ใช้ได้คือ “sans” และ “serif”"
 
-#: data/com.oculusdesktop.web.gschema.xml:131
+#: data/org.orbylis.web.gschema.xml:131
 msgid "Reader mode color scheme."
 msgstr "ชุดสีสำหรับโหมดผู้อ่าน"
 
-#: data/com.oculusdesktop.web.gschema.xml:132
+#: data/org.orbylis.web.gschema.xml:132
 msgid ""
 "Selects the style of colors for articles displayed in reader mode. Possible "
 "values are “light” (dark text on light background) and “dark” (light text on "
@@ -303,153 +303,153 @@ msgstr ""
 "(ข้อความสีมืดบนพื้นหลังสีสว่าง) และ “dark” (ข้อความสีสว่างบนพื้นหลังสีมืด) "
 "ค่าตั้งนี้จะถูกละเลยในระบบที่ใช้ค่าปรับแต่งรูปแบบมืดในทั้งระบบ เช่น GNOME 42 ขึ้นไป"
 
-#: data/com.oculusdesktop.web.gschema.xml:138
+#: data/org.orbylis.web.gschema.xml:138
 msgid "Minimum font size"
 msgstr "ขนาดอย่างต่ำของแบบอักษร"
 
-#: data/com.oculusdesktop.web.gschema.xml:142
+#: data/org.orbylis.web.gschema.xml:142
 #, fuzzy
 msgid "Use system fonts"
 msgstr "ใช้แบบอักษรกำหนดเอง"
 
-#: data/com.oculusdesktop.web.gschema.xml:143
+#: data/org.orbylis.web.gschema.xml:143
 #, fuzzy
 msgid "Use the system font settings."
 msgstr "ใช้การตั้งค่าแบบอักษรของ GNOME"
 
-#: data/com.oculusdesktop.web.gschema.xml:147
+#: data/org.orbylis.web.gschema.xml:147
 msgid "Custom sans-serif font"
 msgstr "แบบอักษรไม่มีเชิงกำหนดเอง"
 
-#: data/com.oculusdesktop.web.gschema.xml:148
+#: data/org.orbylis.web.gschema.xml:148
 msgid ""
 "A value to be used to override sans-serif desktop font when use-gnome-fonts "
 "is set."
 msgstr "ค่าที่จะใช้ทับแบบอักษรไม่มีเชิงของเดสก์ท็อปเมื่อเปิดใช้ use-gnome-fonts"
 
-#: data/com.oculusdesktop.web.gschema.xml:152
+#: data/org.orbylis.web.gschema.xml:152
 msgid "Custom serif font"
 msgstr "แบบอักษรมีเชิงกำหนดเอง"
 
-#: data/com.oculusdesktop.web.gschema.xml:153
+#: data/org.orbylis.web.gschema.xml:153
 msgid ""
 "A value to be used to override serif desktop font when use-gnome-fonts is "
 "set."
 msgstr "ค่าที่จะใช้ทับแบบอักษรมีเชิงของเดสก์ท็อปเมื่อเปิดใช้ use-gnome-fonts"
 
-#: data/com.oculusdesktop.web.gschema.xml:157
+#: data/org.orbylis.web.gschema.xml:157
 msgid "Custom monospace font"
 msgstr "แบบอักษรความกว้างคงที่กำหนดเอง"
 
-#: data/com.oculusdesktop.web.gschema.xml:158
+#: data/org.orbylis.web.gschema.xml:158
 msgid ""
 "A value to be used to override monospace desktop font when use-gnome-fonts "
 "is set."
 msgstr "ค่าที่จะใช้ทับแบบอักษรความกว้างคงที่ของเดสก์ท็อปเมื่อเปิดใช้ use-gnome-fonts"
 
-#: data/com.oculusdesktop.web.gschema.xml:162
+#: data/org.orbylis.web.gschema.xml:162
 msgid "Use a custom CSS"
 msgstr "ใช้ CSS ที่กำหนดเอง"
 
-#: data/com.oculusdesktop.web.gschema.xml:163
+#: data/org.orbylis.web.gschema.xml:163
 msgid "Use a custom CSS file to modify websites own CSS."
 msgstr "ใช้ไฟล์ CSS ที่กำหนดเองเพื่อแก้ไข CSS ของเว็บไซต์"
 
-#: data/com.oculusdesktop.web.gschema.xml:167
+#: data/org.orbylis.web.gschema.xml:167
 msgid "Use a custom JS"
 msgstr "ใช้ JS ที่กำหนดเอง"
 
-#: data/com.oculusdesktop.web.gschema.xml:168
+#: data/org.orbylis.web.gschema.xml:168
 msgid "Use a custom JS file to modify websites."
 msgstr "ใช้ไฟล์ JS ที่กำหนดเองเพื่อเปลี่ยนแปลงเว็บไซต์"
 
-#: data/com.oculusdesktop.web.gschema.xml:172
+#: data/org.orbylis.web.gschema.xml:172
 msgid "Enable spell checking"
 msgstr "เปิดใช้การตรวจตัวสะกด"
 
-#: data/com.oculusdesktop.web.gschema.xml:173
+#: data/org.orbylis.web.gschema.xml:173
 msgid "Spell check any text typed in editable areas."
 msgstr "ตรวจตัวสะกดทุกข้อความที่ป้อนในพื้นที่ป้อนข้อความ"
 
-#: data/com.oculusdesktop.web.gschema.xml:177
+#: data/org.orbylis.web.gschema.xml:177
 msgid "Default encoding"
 msgstr "รหัสอักขระเริ่มต้น"
 
-#: data/com.oculusdesktop.web.gschema.xml:178
+#: data/org.orbylis.web.gschema.xml:178
 msgid ""
 "Default encoding. Accepted values are the ones WebKitGTK can understand."
 msgstr "รหัสอักขระเริ่มต้น ใช้ได้เฉพาะค่าที่ WebKitGTK รู้จักเท่านั้น"
 
-#: data/com.oculusdesktop.web.gschema.xml:182
+#: data/org.orbylis.web.gschema.xml:182
 #: src/resources/gtk/prefs-general-page.blp:207
 msgid "Languages"
 msgstr "ภาษา"
 
-#: data/com.oculusdesktop.web.gschema.xml:183
+#: data/org.orbylis.web.gschema.xml:183
 msgid ""
 "Preferred languages. Array of locale codes or “system” to use current locale."
 msgstr ""
 "ภาษาที่ต้องการ ในรูปแบบอาร์เรย์ที่ประกอบด้วยรหัสโลเคล หรือกำหนดเป็น “system” "
 "เพื่อใช้โลเคลปัจจุบัน"
 
-#: data/com.oculusdesktop.web.gschema.xml:187
+#: data/org.orbylis.web.gschema.xml:187
 msgid "Allow popups"
 msgstr "อนุญาตให้ผุดหน้าต่าง"
 
-#: data/com.oculusdesktop.web.gschema.xml:188
+#: data/org.orbylis.web.gschema.xml:188
 msgid ""
 "Allow sites to open new windows using JavaScript (if JavaScript is enabled)."
 msgstr "อนุญาตให้เว็บไซต์เปิดหน้าต่างใหม่ด้วยจาวาสคริปต์ (ถ้าเปิดใช้จาวาสคริปต์)"
 
-#: data/com.oculusdesktop.web.gschema.xml:192
+#: data/org.orbylis.web.gschema.xml:192
 msgid "Hide cookie banner"
 msgstr "ซ่อนแบนเนอร์คุกกี้"
 
-#: data/com.oculusdesktop.web.gschema.xml:193
+#: data/org.orbylis.web.gschema.xml:193
 msgid "Hide cookie banners."
 msgstr "ซ่อนแบนเนอร์คุกกี้"
 
-#: data/com.oculusdesktop.web.gschema.xml:197
+#: data/org.orbylis.web.gschema.xml:197
 msgid "User agent"
 msgstr "เอเจนต์ผู้ใช้"
 
-#: data/com.oculusdesktop.web.gschema.xml:198
+#: data/org.orbylis.web.gschema.xml:198
 msgid ""
 "String that will be used as user agent, to identify the browser to the web "
 "servers."
 msgstr "ข้อความที่จะใช้เป็นเอเจนต์ของผู้ใช้ เพื่อระบุยี่ห้อของเบราว์เซอร์ต่อเว็บเซิร์ฟเวอร์"
 
-#: data/com.oculusdesktop.web.gschema.xml:202
+#: data/org.orbylis.web.gschema.xml:202
 msgid "Enable adblock"
 msgstr "เปิดใช้ Adblock"
 
-#: data/com.oculusdesktop.web.gschema.xml:203
+#: data/org.orbylis.web.gschema.xml:203
 msgid ""
 "Whether to block the embedded advertisements that web pages might want to "
 "show."
 msgstr "กำหนดว่าจะปิดกั้นโฆษณาที่ฝังอยู่ในหน้าเว็บต่างๆ หรือไม่"
 
-#: data/com.oculusdesktop.web.gschema.xml:207
+#: data/org.orbylis.web.gschema.xml:207
 msgid "Remember passwords"
 msgstr "จำรหัสผ่าน"
 
-#: data/com.oculusdesktop.web.gschema.xml:208
+#: data/org.orbylis.web.gschema.xml:208
 msgid "Whether to store and prefill passwords in websites."
 msgstr "กำหนดว่าจะเก็บรหัสผ่านและนำมาเติมในช่องรหัสผ่านในเว็บต่างๆ หรือไม่"
 
-#: data/com.oculusdesktop.web.gschema.xml:212
+#: data/org.orbylis.web.gschema.xml:212
 msgid "Autofill form data"
 msgstr "เติมข้อมูลแบบฟอร์มอัตโนมัติ"
 
-#: data/com.oculusdesktop.web.gschema.xml:213
+#: data/org.orbylis.web.gschema.xml:213
 msgid "Whether to auto fill form data in websites."
 msgstr "กำหนดว่าจะเติมข้อมูลแบบฟอร์มในเว็บไซต์ต่างๆ โดยอัตโนมัติหรือไม่"
 
-#: data/com.oculusdesktop.web.gschema.xml:217
+#: data/org.orbylis.web.gschema.xml:217
 msgid "Enable site-specific quirks"
 msgstr "เปิดใช้การดัดแปลงสำหรับไซต์ที่เจาะจง"
 
-#: data/com.oculusdesktop.web.gschema.xml:218
+#: data/org.orbylis.web.gschema.xml:218
 msgid ""
 "Enable quirks to make specific websites work better. You might want to "
 "disable this setting if debugging a specific issue."
@@ -457,19 +457,19 @@ msgstr ""
 "เปิดใช้การดัดแปลงเพื่อแก้ไขให้เว็บไซต์ที่เจาะจงทำงานได้ดีขึ้น "
 "คุณอาจต้องการปิดใช้การตั้งค่านี้ถ้าจะแก้จุดบกพร่องซึ่งเป็นปัญหาเฉพาะอย่าง"
 
-#: data/com.oculusdesktop.web.gschema.xml:222
+#: data/org.orbylis.web.gschema.xml:222
 msgid "Enable Intelligent Tracking Prevention (ITP)"
 msgstr "เปิดใช้ระบบป้องกันการติดตามอัจฉริยะ (ITP)"
 
-#: data/com.oculusdesktop.web.gschema.xml:223
+#: data/org.orbylis.web.gschema.xml:223
 msgid "Whether to enable Intelligent Tracking Prevention."
 msgstr "กำหนดว่าจะเปิดใช้ระบบป้องกันการติดตามอัจฉริยะหรือไม่"
 
-#: data/com.oculusdesktop.web.gschema.xml:227
+#: data/org.orbylis.web.gschema.xml:227
 msgid "Allow websites to store local website data"
 msgstr "ให้เว็บไซต์เก็บข้อมูลไว้ในเครื่องได้"
 
-#: data/com.oculusdesktop.web.gschema.xml:228
+#: data/org.orbylis.web.gschema.xml:228
 msgid ""
 "Whether to allow websites to store cookies, local storage data, and "
 "IndexedDB databases. Disabling this will break many websites."
@@ -477,23 +477,23 @@ msgstr ""
 "กำหนดว่าจะให้เว็บไซต์เก็บคุกกี้ ข้อมูลที่เก็บข้อมูลภายในเครื่อง และฐานข้อมูล IndexedDB "
 "การปิดใช้ตัวเลือกนี้อาจส่งผลให้เว็บไซต์จำนวนมากทำงานผิดพลาดได้"
 
-#: data/com.oculusdesktop.web.gschema.xml:232
+#: data/org.orbylis.web.gschema.xml:232
 msgid "Default zoom level for new pages"
 msgstr "ระดับการซูมเริ่มต้นสำหรับหน้าใหม่"
 
-#: data/com.oculusdesktop.web.gschema.xml:236
+#: data/org.orbylis.web.gschema.xml:236
 msgid "Default reader mode zoom level."
 msgstr "ระดับการซูมเริ่มต้นสำหรับโหมดเครื่องมืออ่าน"
 
-#: data/com.oculusdesktop.web.gschema.xml:237
+#: data/org.orbylis.web.gschema.xml:237
 msgid "Sets the zoom level for reader mode pages."
 msgstr "ระดับการซูมสำหรับหน้าในโหมดเครื่องมืออ่าน"
 
-#: data/com.oculusdesktop.web.gschema.xml:241
+#: data/org.orbylis.web.gschema.xml:241
 msgid "Enable autosearch"
 msgstr "เปิดใช้การค้นหาอัตโนมัติ"
 
-#: data/com.oculusdesktop.web.gschema.xml:242
+#: data/org.orbylis.web.gschema.xml:242
 msgid ""
 "Whether to automatically search the web when something that does not look "
 "like a URL is entered in the address bar. If this setting is disabled, "
@@ -504,11 +504,11 @@ msgstr ""
 "หากปิดใช้ค่าตั้งนี้ ก็จะโหลดทุกอย่างเป็น URL "
 "เว้นแต่จะเลือกเครื่องมือค้นหาจากเมนูดรอปดาวน์ไว้อย่างชัดเจน"
 
-#: data/com.oculusdesktop.web.gschema.xml:246
+#: data/org.orbylis.web.gschema.xml:246
 msgid "Enable mouse gestures"
 msgstr "เปิดใช้คำสั่งเมาส์"
 
-#: data/com.oculusdesktop.web.gschema.xml:247
+#: data/org.orbylis.web.gschema.xml:247
 msgid ""
 "Whether to enable mouse gestures. Mouse gestures are based on Opera’s "
 "behaviour and are activated using the middle mouse button + gesture."
@@ -516,35 +516,35 @@ msgstr ""
 "กำหนดว่าจะเปิดใช้คำสั่งเมาส์หรือไม่ คำสั่งเมาส์จะอยู่บนพื้นฐานของการทำงานของ Opera "
 "และเรียกใช้โดยกดปุ่มกลางของเมาส์พร้อมคำสั่งที่ต้องการ"
 
-#: data/com.oculusdesktop.web.gschema.xml:251
+#: data/org.orbylis.web.gschema.xml:251
 msgid "Enable navigation gestures"
 msgstr "เปิดใช้คำสั่งนำทาง"
 
-#: data/com.oculusdesktop.web.gschema.xml:252
+#: data/org.orbylis.web.gschema.xml:252
 msgid "Whether to enable back and forward navigation gestures."
 msgstr "กำหนดว่าจะเปิดใช้คำสั่งนำทางย้อนกลับและเดินหน้าหรือไม่"
 
-#: data/com.oculusdesktop.web.gschema.xml:256
+#: data/org.orbylis.web.gschema.xml:256
 msgid "Last upload directory"
 msgstr "ไดเรกทอรีอัปโหลดที่ใช้ครั้งล่าสุด"
 
-#: data/com.oculusdesktop.web.gschema.xml:257
+#: data/org.orbylis.web.gschema.xml:257
 msgid "Keep track of last upload directory"
 msgstr "เฝ้าติดตามข้อมูลเกี่ยวกับไดเรกทอรีอัปโหลดที่ใช้ครั้งล่าสุด"
 
-#: data/com.oculusdesktop.web.gschema.xml:261
+#: data/org.orbylis.web.gschema.xml:261
 msgid "Last download directory"
 msgstr "ไดเรกทอรีดาวน์โหลดที่ใช้ครั้งล่าสุด"
 
-#: data/com.oculusdesktop.web.gschema.xml:262
+#: data/org.orbylis.web.gschema.xml:262
 msgid "Keep track of last download directory"
 msgstr "เฝ้าติดตามข้อมูลเกี่ยวกับไดเรกทอรีดาวน์โหลดที่ใช้ครั้งล่าสุด"
 
-#: data/com.oculusdesktop.web.gschema.xml:266
+#: data/org.orbylis.web.gschema.xml:266
 msgid "Hardware acceleration policy"
 msgstr "นโยบายการเร่งประสิทธิภาพด้วยฮาร์ดแวร์"
 
-#: data/com.oculusdesktop.web.gschema.xml:267
+#: data/org.orbylis.web.gschema.xml:267
 msgid ""
 "Whether to enable hardware acceleration. Possible values are “always” and "
 "“never”. Hardware acceleration may be required to achieve acceptable "
@@ -556,27 +556,27 @@ msgstr ""
 "การเร่งประสิทธิภาพด้วยฮาร์ดแวร์อาจเป็นสิ่งจำเป็นเพื่อให้ได้ประสิทธิภาพที่ยอมรับได้เมื่อใช้งานบนอุปกรณ์แบบฝังตัว "
 "แต่จะเพิ่มความต้องการใช้หน่วยความจำและอาจทำให้เกิดบักไดรเวอร์กราฟิกอันร้ายแรงซึ่งเกี่ยวข้องกับฮาร์ดแวร์โดยตรง"
 
-#: data/com.oculusdesktop.web.gschema.xml:271
+#: data/org.orbylis.web.gschema.xml:271
 msgid "Always ask for download directory"
 msgstr "ถามไดเรกทอรีดาวน์โหลดเสมอ"
 
-#: data/com.oculusdesktop.web.gschema.xml:272
+#: data/org.orbylis.web.gschema.xml:272
 msgid "Whether to present a directory chooser dialog for every download."
 msgstr "กำหนดว่าจะแสดงกล่องโต้ตอบเลือกไดเรกทอรีในแต่ละครั้งที่ดาวน์โหลดหรือไม่"
 
-#: data/com.oculusdesktop.web.gschema.xml:276
+#: data/org.orbylis.web.gschema.xml:276
 msgid "Enable immediately switch to new open tab"
 msgstr "เปิดใช้การสลับไปยังแท็บที่เปิดใหม่ทันที"
 
-#: data/com.oculusdesktop.web.gschema.xml:277
+#: data/org.orbylis.web.gschema.xml:277
 msgid "Whether to automatically switch to a new open tab."
 msgstr "กำหนดว่าจะสลับไปยังแท็บที่เปิดใหม่โดยอัตโนมัติหรือไม่"
 
-#: data/com.oculusdesktop.web.gschema.xml:281
+#: data/org.orbylis.web.gschema.xml:281
 msgid "Show developer actions"
 msgstr "แสดงการกระทำของนักพัฒนา"
 
-#: data/com.oculusdesktop.web.gschema.xml:282
+#: data/org.orbylis.web.gschema.xml:282
 msgid ""
 "Whether to show developer context menu actions. This allows use of the Page "
 "Source and Inspect Element actions."
@@ -584,61 +584,61 @@ msgstr ""
 "กำหนดว่าจะแสดงการกระทำเมนูคลิกขวาสำหรับนักพัฒนาหรือไม่ ซึ่งจะทำให้สามารถใช้การกระทำ "
 "\"ต้นฉบับหน้าเว็บ\" และ \"ตรวจสอบองค์ประกอบ\" ได้"
 
-#: data/com.oculusdesktop.web.gschema.xml:286
+#: data/org.orbylis.web.gschema.xml:286
 msgid "Always show full URL"
 msgstr "แสดง URL แบบเต็มเสมอ"
 
-#: data/com.oculusdesktop.web.gschema.xml:287
+#: data/org.orbylis.web.gschema.xml:287
 msgid "Whether to show the full URL in the address bar even when unfocused."
 msgstr "กำหนดว่าจะแสดง URL แบบเต็มในแถบที่อยู่หรือไม่ แม้ว่าจะไม่ได้โฟกัสก็ตาม"
 
-#: data/com.oculusdesktop.web.gschema.xml:291
+#: data/org.orbylis.web.gschema.xml:291
 msgid "Automatically open URIs"
 msgstr "เปิด URI โดยอัตโนมัติ"
 
-#: data/com.oculusdesktop.web.gschema.xml:292
+#: data/org.orbylis.web.gschema.xml:292
 msgid "This is a permission map of security origins to URL schemes."
 msgstr "นี่คือแม็ปการกำหนดสิทธิ์ของต้นทางความปลอดภัยกับโครงร่าง URL"
 
-#: data/com.oculusdesktop.web.gschema.xml:298
+#: data/org.orbylis.web.gschema.xml:298
 msgid "Web application additional URLs"
 msgstr "URL เพิ่มเติมสำหรับเว็บแอปพลิเคชัน"
 
-#: data/com.oculusdesktop.web.gschema.xml:299
+#: data/org.orbylis.web.gschema.xml:299
 msgid "The list of URLs that should be opened by the web application"
 msgstr "รายชื่อ URL ที่จะให้เปิดในเว็บแอปพลิเคชันนี้"
 
-#: data/com.oculusdesktop.web.gschema.xml:303
+#: data/org.orbylis.web.gschema.xml:303
 msgid "Show navigation buttons in WebApp"
 msgstr "แสดงปุ่มนำทางใน WebApp"
 
-#: data/com.oculusdesktop.web.gschema.xml:304
+#: data/org.orbylis.web.gschema.xml:304
 msgid "Whether to show buttons for navigation in WebApp."
 msgstr "กำหนดว่าจะแสดงปุ่มสำหรับการนำทางใน WebApp หรือไม่"
 
-#: data/com.oculusdesktop.web.gschema.xml:308
+#: data/org.orbylis.web.gschema.xml:308
 msgid "Run in background"
 msgstr "ทำงานในเบื้องหลัง"
 
-#: data/com.oculusdesktop.web.gschema.xml:309
+#: data/org.orbylis.web.gschema.xml:309
 msgid ""
 "If enabled, application continues running in the background after closing "
 "the window."
 msgstr "ถ้าเปิดใช้งาน แอปพลิเคชันจะทำงานในเบื้องหลังต่อไปหลังจากปิดหน้าต่าง"
 
-#: data/com.oculusdesktop.web.gschema.xml:313
+#: data/org.orbylis.web.gschema.xml:313
 msgid "WebApp is system-wide"
 msgstr "WebApp เป็นแบบทั่วทั้งระบบ"
 
-#: data/com.oculusdesktop.web.gschema.xml:314
+#: data/org.orbylis.web.gschema.xml:314
 msgid "If enabled, application cannot be edited or removed."
 msgstr "ถ้าเปิดใช้งาน แอปพลิเคชันจะไม่สามารถแก้ไขหรือลบออกได้"
 
-#: data/com.oculusdesktop.web.gschema.xml:320
+#: data/org.orbylis.web.gschema.xml:320
 msgid "The downloads folder"
 msgstr "โฟลเดอร์ดาวน์โหลด"
 
-#: data/com.oculusdesktop.web.gschema.xml:321
+#: data/org.orbylis.web.gschema.xml:321
 msgid ""
 "The path of the folder where to download files to; or “Downloads” to use the "
 "default downloads folder, or “Desktop” to use the desktop folder."
@@ -646,41 +646,41 @@ msgstr ""
 "เส้นทางของโฟลเดอร์ที่จะเก็บไฟล์ดาวน์โหลด หรือใช้ค่า “Downloads” "
 "เพื่อใช้โฟลเดอร์ดาวน์โหลดเริ่มต้น หรือ “Desktop” เพื่อเก็บลงบนเดสก์ท็อป"
 
-#: data/com.oculusdesktop.web.gschema.xml:328
+#: data/org.orbylis.web.gschema.xml:328
 msgid "Window position"
 msgstr "ตำแหน่งหน้าต่าง"
 
-#: data/com.oculusdesktop.web.gschema.xml:329
+#: data/org.orbylis.web.gschema.xml:329
 msgid ""
 "The position to use for a new window that is not restored from a previous "
 "session."
 msgstr "ตำแหน่งที่จะใช้สำหรับหน้าต่างใหม่ที่ไม่ได้เรียกคืนจากเซสชันก่อนหน้า"
 
-#: data/com.oculusdesktop.web.gschema.xml:333
+#: data/org.orbylis.web.gschema.xml:333
 msgid "Window size"
 msgstr "ขนาดหน้าต่าง"
 
-#: data/com.oculusdesktop.web.gschema.xml:334
+#: data/org.orbylis.web.gschema.xml:334
 msgid ""
 "The size to use for a new window that is not restored from a previous "
 "session."
 msgstr "ขนาดที่จะใช้สำหรับหน้าต่างใหม่ที่ไม่ได้เรียกคืนจากเซสชันก่อนหน้า"
 
-#: data/com.oculusdesktop.web.gschema.xml:338
+#: data/org.orbylis.web.gschema.xml:338
 msgid "Is maximized"
 msgstr "สถานะขยายแผ่"
 
-#: data/com.oculusdesktop.web.gschema.xml:339
+#: data/org.orbylis.web.gschema.xml:339
 msgid ""
 "Whether a new window that is not restored from a previous session should be "
 "initially maximized."
 msgstr "กำหนดว่าจะขยายแผ่หน้าต่างใหม่ที่ไม่ได้เรียกคืนจากเซสชันก่อนหน้าในช่วงเริ่มแรกหรือไม่"
 
-#: data/com.oculusdesktop.web.gschema.xml:354
+#: data/org.orbylis.web.gschema.xml:354
 msgid "Disable forward and back buttons"
 msgstr "ปิดใช้งานปุ่มเดินหน้าและถอยกลับ"
 
-#: data/com.oculusdesktop.web.gschema.xml:355
+#: data/org.orbylis.web.gschema.xml:355
 msgid ""
 "If set to “true”, forward and back buttons are disabled, preventing users "
 "from accessing immediate browser history"
@@ -688,11 +688,11 @@ msgstr ""
 "ถ้ากำหนดเป็น “true” ปุ่มเดินหน้าและถอยกลับจะถูกปิดใช้งาน "
 "ซึ่งจะทำให้ผู้ใช้ไม่สามารถเข้าถึงประวัติเบราว์เซอร์ได้อย่างทันที"
 
-#: data/com.oculusdesktop.web.gschema.xml:378
+#: data/org.orbylis.web.gschema.xml:378
 msgid "Decision to apply when microphone permission is requested for this host"
 msgstr "การตัดสินใจที่จะใช้เมื่อมีการร้องขอสิทธิ์ไมโครโฟนสำหรับโฮสต์นี้"
 
-#: data/com.oculusdesktop.web.gschema.xml:379
+#: data/org.orbylis.web.gschema.xml:379
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s microphone. The “undecided” default means the browser "
@@ -703,12 +703,12 @@ msgstr ""
 "หมายถึงให้เบราว์เซอร์ต้องถามผู้ใช้ก่อน ขณะที่ “allow” และ “deny” "
 "จะบ่งบอกให้ทำการตัดสินใจอัตโนมัติเมื่อมีคำขอเข้ามา"
 
-#: data/com.oculusdesktop.web.gschema.xml:383
+#: data/org.orbylis.web.gschema.xml:383
 msgid ""
 "Decision to apply when geolocation permission is requested for this host"
 msgstr "การตัดสินใจที่จะใช้เมื่อมีการร้องขอสิทธิ์ตำแหน่งภูมิศาสตร์สำหรับโฮสต์นี้"
 
-#: data/com.oculusdesktop.web.gschema.xml:384
+#: data/org.orbylis.web.gschema.xml:384
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s location. The “undecided” default means the browser "
@@ -719,12 +719,12 @@ msgstr ""
 "หมายถึงให้เบราว์เซอร์ต้องถามผู้ใช้ก่อน ขณะที่ “allow” และ “deny” "
 "จะบ่งบอกให้ทำการตัดสินใจอัตโนมัติเมื่อมีคำขอเข้ามา"
 
-#: data/com.oculusdesktop.web.gschema.xml:388
+#: data/org.orbylis.web.gschema.xml:388
 msgid ""
 "Decision to apply when notification permission is requested for this host"
 msgstr "การตัดสินใจที่จะใช้เมื่อมีการร้องขอสิทธิ์การแจ้งเตือนสำหรับโฮสต์นี้"
 
-#: data/com.oculusdesktop.web.gschema.xml:389
+#: data/org.orbylis.web.gschema.xml:389
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to show notifications. The “undecided” default means the browser needs to "
@@ -735,12 +735,12 @@ msgstr ""
 "หมายถึงให้เบราว์เซอร์ต้องถามผู้ใช้ก่อน ขณะที่ “allow” และ “deny” "
 "จะบ่งบอกให้ทำการตัดสินใจอัตโนมัติเมื่อมีคำขอเข้ามา"
 
-#: data/com.oculusdesktop.web.gschema.xml:393
+#: data/org.orbylis.web.gschema.xml:393
 msgid ""
 "Decision to apply when save password permission is requested for this host"
 msgstr "การตัดสินใจที่จะใช้เมื่อมีการร้องขอสิทธิ์การบันทึกรหัสผ่านสำหรับโฮสต์นี้"
 
-#: data/com.oculusdesktop.web.gschema.xml:394
+#: data/org.orbylis.web.gschema.xml:394
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to save passwords. The “undecided” default means the browser needs to ask "
@@ -751,11 +751,11 @@ msgstr ""
 "หมายถึงให้เบราว์เซอร์ต้องถามผู้ใช้ก่อน ขณะที่ “allow” และ “deny” "
 "จะบ่งบอกให้ทำการตัดสินใจอัตโนมัติเมื่อมีคำขอเข้ามา"
 
-#: data/com.oculusdesktop.web.gschema.xml:398
+#: data/org.orbylis.web.gschema.xml:398
 msgid "Decision to apply when webcam permission is requested for this host"
 msgstr "การตัดสินใจที่จะใช้เมื่อมีการร้องขอสิทธิ์เว็บแคมสำหรับโฮสต์นี้"
 
-#: data/com.oculusdesktop.web.gschema.xml:399
+#: data/org.orbylis.web.gschema.xml:399
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s webcam. The “undecided” default means the browser needs "
@@ -766,11 +766,11 @@ msgstr ""
 "หมายถึงให้เบราว์เซอร์ต้องถามผู้ใช้ก่อน ขณะที่ “allow” และ “deny” "
 "จะบ่งบอกให้ทำการตัดสินใจอัตโนมัติเมื่อมีคำขอเข้ามา"
 
-#: data/com.oculusdesktop.web.gschema.xml:403
+#: data/org.orbylis.web.gschema.xml:403
 msgid "Decision to apply when display permission is requested for this host"
 msgstr "การตัดสินใจที่จะใช้เมื่อมีการร้องขอสิทธิ์จอภาพสำหรับโฮสต์นี้"
 
-#: data/com.oculusdesktop.web.gschema.xml:404
+#: data/org.orbylis.web.gschema.xml:404
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s display. The “undecided” default means the browser "
@@ -781,12 +781,12 @@ msgstr ""
 "หมายถึงให้เบราว์เซอร์ต้องถามผู้ใช้ก่อน ขณะที่ “allow” และ “deny” "
 "จะบ่งบอกให้ทำการตัดสินใจอัตโนมัติเมื่อมีคำขอเข้ามา"
 
-#: data/com.oculusdesktop.web.gschema.xml:408
+#: data/org.orbylis.web.gschema.xml:408
 msgid ""
 "Decision to apply when advertisement permission is requested for this host"
 msgstr "การตัดสินใจที่จะใช้เมื่อมีการร้องขอสิทธิ์โฆษณาสำหรับโฮสต์นี้"
 
-#: data/com.oculusdesktop.web.gschema.xml:409
+#: data/org.orbylis.web.gschema.xml:409
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to allow advertisements. The “undecided” default means the browser global "
@@ -797,11 +797,11 @@ msgstr ""
 "หมายถึงให้เบราว์เซอร์ต้องถามผู้ใช้ก่อน ขณะที่ “allow” และ “deny” "
 "จะบ่งบอกให้ทำการตัดสินใจอัตโนมัติเมื่อมีคำขอเข้ามา"
 
-#: data/com.oculusdesktop.web.gschema.xml:413
+#: data/org.orbylis.web.gschema.xml:413
 msgid "Decision to apply when an autoplay policy is requested for this host"
 msgstr "การตัดสินใจที่จะใช้เมื่อมีการร้องขอนโยบายเล่นอัตโนมัติสำหรับโฮสต์นี้"
 
-#: data/com.oculusdesktop.web.gschema.xml:414
+#: data/org.orbylis.web.gschema.xml:414
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to autoplay. The “undecided” default means to allow autoplay of muted media, "
@@ -822,12 +822,12 @@ msgid "Version %s"
 msgstr "รุ่น %s"
 
 #: embed/ephy-about-handler.vala:113
-msgid "Oculus Web Technology Preview"
-msgstr "Oculus Web รุ่นทดสอบเทคโนโลยี"
+msgid "Orbylis Web Technology Preview"
+msgstr "Orbylis Web รุ่นทดสอบเทคโนโลยี"
 
 #: embed/ephy-about-handler.vala:129
-msgid "About Oculus Web"
-msgstr "เกี่ยวกับ “Oculus Web”"
+msgid "About Orbylis Web"
+msgstr "เกี่ยวกับ “Orbylis Web”"
 
 #: embed/ephy-about-handler.vala:133
 msgid "A simple, clean, beautiful view of the web"
@@ -866,8 +866,8 @@ msgstr ""
 
 #. Displayed when opening the browser for the first time.
 #: embed/ephy-about-handler.vala:311
-msgid "Welcome to Oculus Web"
-msgstr "ยินดีต้อนรับสู่ “Oculus Web”"
+msgid "Welcome to Orbylis Web"
+msgstr "ยินดีต้อนรับสู่ “Orbylis Web”"
 
 #: embed/ephy-about-handler.vala:311
 msgid "Start browsing and your most-visited sites will appear here."
@@ -1060,8 +1060,8 @@ msgstr "แท็บใหม่"
 
 #: embed/ephy-embed-shell.vala:554
 #, c-format
-msgid "URI %s not authorized to access Oculus Web resource %s"
-msgstr "URI %s ไม่ได้รับอนุญาตให้เข้าถึงทรัพยากร Oculus Web %s"
+msgid "URI %s not authorized to access Orbylis Web resource %s"
+msgstr "URI %s ไม่ได้รับอนุญาตให้เข้าถึงทรัพยากร Orbylis Web %s"
 
 #: embed/ephy-embed-utils.vala:73
 #, c-format
@@ -1083,7 +1083,7 @@ msgstr ", “%s”"
 
 #. Translators: this means WebDriver control.
 #: embed/ephy-embed.vala:149
-msgid "Oculus Web is being controlled by automation"
+msgid "Orbylis Web is being controlled by automation"
 msgstr ""
 
 #. Translators: 'ESC' and 'F11' are keyboard keys.
@@ -1649,8 +1649,8 @@ msgstr "โอ๊ะ! อาจจะมีปัญหา"
 #. Error details when a site cannot be loaded due to a page crash error.
 #: embed/ephy-web-view.vala:2012
 #, c-format
-msgid "The page %s may have caused Oculus Web to close unexpectedly."
-msgstr "หน้า %s อาจทำให้ “Oculus Web” ปิดตัวกะทันหัน"
+msgid "The page %s may have caused Orbylis Web to close unexpectedly."
+msgstr "หน้า %s อาจทำให้ “Orbylis Web” ปิดตัวกะทันหัน"
 
 #. Further error details when a site cannot be loaded due to a page crash error.
 #: embed/ephy-web-view.vala:2016
@@ -2059,47 +2059,47 @@ msgstr "รหัสผ่านในแบบฟอร์มใน %s"
 msgid "Password record not found"
 msgstr "หา %s ไม่พบ"
 
-#: oculus/ask.vala:96
+#: orbylis/ask.vala:96
 msgid "Ask about this page…"
 msgstr ""
 
-#: oculus/ask.vala:99
+#: orbylis/ask.vala:99
 msgid "Select some text on the page first."
 msgstr ""
 
-#: oculus/ask.vala:101
+#: orbylis/ask.vala:101
 msgid "Summarize"
 msgstr ""
 
-#: oculus/ask.vala:101
+#: orbylis/ask.vala:101
 msgid "Summarize this page in a few sentences."
 msgstr ""
 
-#: oculus/ask.vala:102
+#: orbylis/ask.vala:102
 msgid "Key points"
 msgstr ""
 
-#: oculus/ask.vala:102
+#: orbylis/ask.vala:102
 msgid "List the key points of this page as short bullet points."
 msgstr ""
 
-#: oculus/ask.vala:103
+#: orbylis/ask.vala:103
 msgid "Explain selection"
 msgstr ""
 
-#: oculus/ask.vala:103
+#: orbylis/ask.vala:103
 msgid "Explain the selected text in simple words."
 msgstr ""
 
-#: oculus/ask.vala:104
+#: orbylis/ask.vala:104
 msgid "Translate selection"
 msgstr ""
 
-#: oculus/ask.vala:104
+#: orbylis/ask.vala:104
 msgid "Translate the selected text into English."
 msgstr ""
 
-#: oculus/ask.vala:244
+#: orbylis/ask.vala:244
 msgid "Your next question is about the selected text."
 msgstr ""
 
@@ -2149,12 +2149,12 @@ msgid "_Undo"
 msgstr "เรี_ยกคืน"
 
 #: src/bookmarks/ephy-bookmarks-import.vala:83
-msgid "File is not a valid Oculus Web bookmarks file: missing tags table"
-msgstr "ไฟล์นี้ไม่ใช่ไฟล์ที่คั่นหน้า Oculus Web ที่ถูกต้อง: ตารางแท็กขาดหายไป"
+msgid "File is not a valid Orbylis Web bookmarks file: missing tags table"
+msgstr "ไฟล์นี้ไม่ใช่ไฟล์ที่คั่นหน้า Orbylis Web ที่ถูกต้อง: ตารางแท็กขาดหายไป"
 
 #: src/bookmarks/ephy-bookmarks-import.vala:103
-msgid "File is not a valid Oculus Web bookmarks file: missing bookmarks table"
-msgstr "ไฟล์นี้ไม่ใช่ไฟล์ที่คั่นหน้า Oculus Web ที่ถูกต้อง: ตารางที่คั่นหน้าขาดหายไป"
+msgid "File is not a valid Orbylis Web bookmarks file: missing bookmarks table"
+msgstr "ไฟล์นี้ไม่ใช่ไฟล์ที่คั่นหน้า Orbylis Web ที่ถูกต้อง: ตารางที่คั่นหน้าขาดหายไป"
 
 #: src/bookmarks/ephy-bookmarks-import.vala:207
 #: src/bookmarks/ephy-bookmarks-import.vala:236
@@ -2382,8 +2382,8 @@ msgid "URL …"
 msgstr "URL …"
 
 #: src/ephy-main.vala:189
-msgid "Oculus Web options"
-msgstr "ตัวเลือกของ “Oculus Web”"
+msgid "Orbylis Web options"
+msgstr "ตัวเลือกของ “Orbylis Web”"
 
 #: src/ephy-passwords-view.vala:137
 msgid "Delete All Passwords?"
@@ -2427,9 +2427,9 @@ msgstr "ไซต์ที่พบตัวติดตามนี้"
 
 #: src/ephy-privacy-report.vala:188
 #, c-format
-msgid "Oculus Web prevented %u tracker from following you across websites"
+msgid "Orbylis Web prevented %u tracker from following you across websites"
 msgid_plural ""
-"Oculus Web prevented %u trackers from following you across websites"
+"Orbylis Web prevented %u trackers from following you across websites"
 msgstr[0] ""
 
 #. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
@@ -2721,15 +2721,15 @@ msgstr[0] "การดาวน์โหลด %d รายการกำล�
 
 #: src/ephy-window.vala:2432
 msgid ""
-"Use Oculus Web as your default web browser and for opening external links"
-msgstr "ใช้ “Oculus Web” เป็นเบราว์เซอร์ตั้งต้นของคุณ รวมทั้งเมื่อเปิดลิงก์จากที่อื่นด้วย"
+"Use Orbylis Web as your default web browser and for opening external links"
+msgstr "ใช้ “Orbylis Web” เป็นเบราว์เซอร์ตั้งต้นของคุณ รวมทั้งเมื่อเปิดลิงก์จากที่อื่นด้วย"
 
 #: src/ephy-window.vala:2434
 msgid ""
-"Use Oculus Web Technology Preview as your default web browser and for "
+"Use Orbylis Web Technology Preview as your default web browser and for "
 "opening external links"
 msgstr ""
-"ใช้ Oculus Web Technology Preview เป็นเบราว์เซอร์ตั้งต้นของคุณ "
+"ใช้ Orbylis Web Technology Preview เป็นเบราว์เซอร์ตั้งต้นของคุณ "
 "รวมทั้งเมื่อเปิดลิงก์จากที่อื่นด้วย"
 
 #: src/ephy-window.vala:2436
@@ -3157,12 +3157,12 @@ msgid "Specifies the profile where the migrator should run"
 msgstr "ระบุแหล่งโปรไฟล์ที่จะให้เครื่องมือปรับย้ายทำงาน"
 
 #: src/profile-migrator/ephy-profile-migrator.vala:325
-msgid "Oculus Web profile migrator"
-msgstr "เครื่องมือปรับย้ายโปรไฟล์ของ Oculus Web"
+msgid "Orbylis Web profile migrator"
+msgstr "เครื่องมือปรับย้ายโปรไฟล์ของ Orbylis Web"
 
 #: src/profile-migrator/ephy-profile-migrator.vala:326
-msgid "Oculus Web profile migrator options"
-msgstr "ตัวเลือกของเครื่องมือปรับย้ายโปรไฟล์ของ Oculus Web"
+msgid "Orbylis Web profile migrator options"
+msgstr "ตัวเลือกของเครื่องมือปรับย้ายโปรไฟล์ของ Orbylis Web"
 
 #: src/resources/gtk/action-bar-end.blp:28
 msgid "View Open Tabs"
@@ -3523,7 +3523,7 @@ msgstr "รายงาน_ความเป็นส่วนตัว"
 msgid "Passw_ords"
 msgstr "_รหัสผ่าน"
 
-#. Oculus: a side pane that answers questions about the page, with a model that runs on this computer
+#. Orbylis: a side pane that answers questions about the page, with a model that runs on this computer
 #: src/resources/gtk/page-menu-button.blp:81
 msgid "_Ask About This Page"
 msgstr ""
@@ -4648,14 +4648,14 @@ msgstr "เ_ปิดใช้"
 #~ "นี่คือเบราว์เซอร์ที่เหมาะกับคุณ"
 
 #~ msgid "Web is often referred to by its code name, Epiphany."
-#~ msgstr "“เว็บ” มักถูกเรียกด้วยชื่อเล่นอีกชื่อหนึ่งว่า Oculus Web"
+#~ msgstr "“เว็บ” มักถูกเรียกด้วยชื่อเล่นอีกชื่อหนึ่งว่า Orbylis Web"
 
 #~ msgid "The GNOME Project"
 #~ msgstr "The GNOME Project"
 
 #, c-format
 #~ msgid "%s’s GNOME Web on %s"
-#~ msgstr "Oculus Web สำหรับ %s ใน %s"
+#~ msgstr "Orbylis Web สำหรับ %s ใน %s"
 
 #, c-format
 #~ msgid "Failed to get desktop filename for webapp id %s"
@@ -4875,7 +4875,7 @@ msgstr "เ_ปิดใช้"
 #~ "and add web extensions, visit <a href=\"https://"
 #~ "addons.mozilla.org\">addons.mozilla.org</a>"
 #~ msgstr ""
-#~ "Oculus Web รองรับส่วนขยายเว็บที่พัฒนาสำหรับ Mozilla Firefox "
+#~ "Orbylis Web รองรับส่วนขยายเว็บที่พัฒนาสำหรับ Mozilla Firefox "
 #~ "เมื่อต้องการหาและเพิ่มส่วนขยายเว็บ ให้ไปที่ <a href=\"https://"
 #~ "addons.mozilla.org\">addons.mozilla.org</a>"
 

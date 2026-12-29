@@ -9,7 +9,7 @@ private string database_dir;
 private Ephy.SQLiteConnection? fixture_connection;
 
 private string database_path () {
-    return Path.build_filename (database_dir, "oculus-web-sqlite-test.db");
+    return Path.build_filename (database_dir, "orbylis-web-sqlite-test.db");
 }
 
 private Ephy.SQLiteConnection open_connection (string temporary_file) {
@@ -23,7 +23,7 @@ private Ephy.SQLiteConnection open_connection (string temporary_file) {
 }
 
 private void set_up_folder (void* fixture) {
-    database_dir = Fixtures.make_dir ("oculus-web-sqlite");
+    database_dir = Fixtures.make_dir ("orbylis-web-sqlite");
 }
 
 private void set_up_database (void* fixture) {
@@ -76,7 +76,7 @@ private void test_create_connection (void* fixture) {
     connection.delete_database ();
     assert_false (FileUtils.test (temporary_file, FileTest.IS_REGULAR));
 
-    temporary_file = Path.build_filename (Environment.get_tmp_dir (), "directory-that-does-not-exist", "oculus_web_sqlite_test.db");
+    temporary_file = Path.build_filename (Environment.get_tmp_dir (), "directory-that-does-not-exist", "orbylis_web_sqlite_test.db");
     connection = new Ephy.SQLiteConnection (Ephy.SQLiteConnectionMode.READWRITE, temporary_file);
     Error? error = null;
     assert_false (connection.open (&error));

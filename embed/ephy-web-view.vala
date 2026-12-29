@@ -69,11 +69,11 @@ private class WebAppIcon : GLib.Object {
     public string? color;
 }
 
-/* Parental controls of Oculus Desktop. Sites blocked for this account don't resolve, which to the browser looks
+/* Parental controls of Orbylis Desktop. Sites blocked for this account don't resolve, which to the browser looks
  * like any other failed load, so the session's family agent is asked whether that is the reason. Where there is
  * no such service the call fails and the usual error page is shown. */
-private const string FAMILY_NAME = "com.oculusdesktop.FamilyAgent";
-private const string FAMILY_PATH = "/com/oculusdesktop/FamilyAgent";
+private const string FAMILY_NAME = "org.orbylis.FamilyAgent";
+private const string FAMILY_PATH = "/org/orbylis/FamilyAgent";
 
 private class BlockedCheck : GLib.Object {
     /* Not a reference: the view cancels the call when it is disposed */
@@ -86,8 +86,8 @@ private class BlockedCheck : GLib.Object {
 }
 
 public sealed class WebView : WebKit.WebView {
-    private const string PAGE_TEMPLATE_ERROR = "/com/oculusdesktop/web/page-templates/error.html";
-    private const string PAGE_TEMPLATE_ERROR_CSS = "/com/oculusdesktop/web/page-templates/error.css";
+    private const string PAGE_TEMPLATE_ERROR = "/org/orbylis/web/page-templates/error.html";
+    private const string PAGE_TEMPLATE_ERROR_CSS = "/org/orbylis/web/page-templates/error.css";
 
     private static uint64 next_uid = 1;
 
@@ -724,7 +724,7 @@ public sealed class WebView : WebKit.WebView {
         GLib.Bytes bytes;
 
         try {
-            bytes = GLib.resources_lookup_data ("/com/oculusdesktop/web/readability/Readability-readerable.js",
+            bytes = GLib.resources_lookup_data ("/org/orbylis/web/readability/Readability-readerable.js",
                                                 GLib.ResourceLookupFlags.NONE);
         } catch (GLib.Error error) {
             EmbedC.critical ("Failed to get Readability-readerable.js from resources: %s", error.message);
@@ -734,12 +734,12 @@ public sealed class WebView : WebKit.WebView {
         unowned uint8[] script = bytes.get_data ();
         evaluate_javascript.begin ((string) script, script.length,
                                    Defines.EPHY_READER_SCRIPT_WORLD_NAME,
-                                   "resource:///com/oculusdesktop/web/readability/Readability-readerable.js",
+                                   "resource:///org/orbylis/web/readability/Readability-readerable.js",
                                    cancellable,
                                    (source, result) => { readability_js_finish_cb (result); });
     }
 
-    /* The activity history of Oculus Desktop, which holds what was done in every app and is managed in System Settings.
+    /* The activity history of Orbylis Desktop, which holds what was done in every app and is managed in System Settings.
      * A page is recorded once it has settled, with its title, including pages that change their address without
      * loading. Only normal and web app windows record. Where there is no such service the call just fails. */
     private static bool record_activity (void* data) {
@@ -785,8 +785,8 @@ public sealed class WebView : WebKit.WebView {
         values.add ("{sv}", "url", new GLib.Variant.string (url));
         values.add ("{sv}", "title", new GLib.Variant.string (title));
 
-        bus.call.begin ("com.oculusdesktop.Activity1", "/com/oculusdesktop/Activity1",
-                        "com.oculusdesktop.Activity1", "Record", new GLib.Variant ("(a{sv})", values),
+        bus.call.begin ("org.orbylis.Activity1", "/org/orbylis/Activity1",
+                        "org.orbylis.Activity1", "Record", new GLib.Variant ("(a{sv})", values),
                         null, GLib.DBusCallFlags.NONE, -1, null, (obj, result) => {
             try {
                 bus.call.end (result);
@@ -2012,9 +2012,9 @@ public sealed class WebView : WebKit.WebView {
 
         var formatted_uri = "<strong>%s</strong>".printf (Ephy.encode_for_html (uri));
         /* Error details when a site cannot be loaded due to a page crash error. */
-        var first_paragraph = _("The page %s may have caused Oculus Web to close unexpectedly.").printf (formatted_uri);
+        var first_paragraph = _("The page %s may have caused Orbylis Web to close unexpectedly.").printf (formatted_uri);
 
-        var formatted_distributor = "<strong>%s</strong>".printf ("Oculus Web");
+        var formatted_distributor = "<strong>%s</strong>".printf ("Orbylis Web");
         /* Further error details when a site cannot be loaded due to a page crash error. */
         var second_paragraph = _("If this happens again, please report the problem to the %s developers.").printf (formatted_distributor);
 
@@ -2366,8 +2366,8 @@ public sealed class WebView : WebKit.WebView {
                                                   origin,
                                                   credential.get_username (),
                                                   credential.get_password (),
-                                                  "org.gnome.Epiphany.HTTPAuthCredentials.Username",
-                                                  "org.gnome.Epiphany.HTTPAuthCredentials.Password");
+                                                  "org.orbylis.web.HTTPAuthCredentials.Username",
+                                                  "org.orbylis.web.HTTPAuthCredentials.Password");
         offer_password_sync.begin (get_root () as Gtk.Window);
     }
 
@@ -2436,8 +2436,8 @@ public sealed class WebView : WebKit.WebView {
                                 origin,
                                 origin,
                                 null,
-                                "org.gnome.Epiphany.HTTPAuthCredentials.Username",
-                                "org.gnome.Epiphany.HTTPAuthCredentials.Password",
+                                "org.orbylis.web.HTTPAuthCredentials.Username",
+                                "org.orbylis.web.HTTPAuthCredentials.Password",
                                 false,
                                 cancellable,
                                 (source, result) => {

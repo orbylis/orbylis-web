@@ -15,7 +15,7 @@
  *  along with Epiphany.  If not, see <http://www.gnu.org/licenses/>.
  */
 
-/* How Oculus Web asks its questions: a Granite.MessageDialog, modal over the window of the widget it is about.
+/* How Orbylis Web asks its questions: a Granite.MessageDialog, modal over the window of the widget it is about.
  *
  * Build one with message_dialog_new (), add the buttons in order (the cancelling one first), connect to response and
  * show it with message_dialog_present (). Escape gives Gtk.ResponseType.DELETE_EVENT, which a handler must take to mean

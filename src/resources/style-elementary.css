@@ -42,7 +42,7 @@ popover.suggestions listview > row > grid {
   padding: 0.500000001rem 1.000000001rem;
 }
 
-/* Preferences: the libadwaita view switcher (round pills with icons) becomes the segmented text switcher the other Oculus apps use */
+/* Preferences: the libadwaita view switcher (round pills with icons) becomes the segmented text switcher the other Orbylis apps use */
 viewswitcher {
   border-spacing: 0;
 }

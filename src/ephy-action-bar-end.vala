@@ -22,7 +22,7 @@ namespace Ephy {
         private uint downloads_button_attention_timeout_id;
 
         class construct {
-            set_template_from_resource ("/com/oculusdesktop/web/gtk/action-bar-end.ui");
+            set_template_from_resource ("/org/orbylis/web/gtk/action-bar-end.ui");
 
             bind_template_child_full ("bookmarks_button", false, 0);
             bind_template_child_full ("page_menu_button", false, 0);

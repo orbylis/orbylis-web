@@ -4,7 +4,7 @@
  *  This file is part of Epiphany. GPL-3.0-or-later.
  */
 
-/* The settings schemas and keys, and the enums they use. data/com.oculusdesktop.web.enums.xml lists the values of the
+/* The settings schemas and keys, and the enums they use. data/org.orbylis.web.enums.xml lists the values of the
  * enums for the schema; keep the two the same. */
 
 namespace Ephy {
@@ -38,23 +38,23 @@ namespace Ephy {
 
 [CCode (lower_case_cprefix = "", cprefix = "")]
 namespace Prefs {
-    public const string EPHY_PREFS_UI_SCHEMA = "com.oculusdesktop.web.ui";
+    public const string EPHY_PREFS_UI_SCHEMA = "org.orbylis.web.ui";
     public const string EPHY_PREFS_UI_EXPAND_TABS_BAR = "expand-tabs-bar";
     public const string EPHY_PREFS_UI_TABS_BAR_VISIBILITY_POLICY = "tabs-bar-visibility-policy";
     public const string EPHY_PREFS_UI_KEEP_WINDOW_OPEN = "keep-window-open";
     public const string EPHY_PREFS_UI_BOTTOM_URL_BAR = "bottom-url-bar";
     public const string EPHY_PREFS_UI_WEBKIT_FEATURES_PANEL = "webkit-features-page";
     public const string EPHY_PREFS_UI_WEBKIT_INTERNAL_FEATURES = "webkit-features-page-show-internal";
-    public const string EPHY_PREFS_READER_SCHEMA = "com.oculusdesktop.web.reader";
+    public const string EPHY_PREFS_READER_SCHEMA = "org.orbylis.web.reader";
     public const string EPHY_PREFS_READER_FONT_STYLE = "font-style";
     public const string EPHY_PREFS_READER_COLOR_SCHEME = "color-scheme";
-    public const string EPHY_PREFS_STATE_SCHEMA = "com.oculusdesktop.web.state";
+    public const string EPHY_PREFS_STATE_SCHEMA = "org.orbylis.web.state";
     public const string EPHY_PREFS_STATE_DOWNLOAD_DIR = "download-dir";
     public const string EPHY_PREFS_STATE_RECENT_ENCODINGS = "recent-encodings";
     public const string EPHY_PREFS_STATE_WINDOW_POSITION = "window-position";
     public const string EPHY_PREFS_STATE_WINDOW_SIZE = "window-size";
     public const string EPHY_PREFS_STATE_IS_MAXIMIZED = "is-maximized";
-    public const string EPHY_PREFS_WEB_SCHEMA = "com.oculusdesktop.web.web";
+    public const string EPHY_PREFS_WEB_SCHEMA = "org.orbylis.web.web";
     public const string EPHY_PREFS_WEB_FONT_MIN_SIZE = "min-font-size";
     public const string EPHY_PREFS_WEB_LANGUAGE = "language";
     public const string EPHY_PREFS_WEB_USE_GNOME_FONTS = "use-gnome-fonts";
@@ -87,7 +87,7 @@ namespace Prefs {
     public const string EPHY_PREFS_WEB_AUTO_OPEN_SCHEMES = "auto-open-schemes";
     public const string EPHY_PREFS_WEB_READER_MODE_ZOOM_LEVEL = "reader-mode-zoom-level";
     public const string EPHY_PREFS_WEB_ENABLE_COOKIE_BANNER = "enable-cookie-banner";
-    public const string EPHY_PREFS_SCHEMA = "com.oculusdesktop.web";
+    public const string EPHY_PREFS_SCHEMA = "org.orbylis.web";
     public const string EPHY_PREFS_HOMEPAGE_URL = "homepage-url";
     public const string EPHY_PREFS_NEW_WINDOWS_IN_TABS = "new-windows-in-tabs";
     public const string EPHY_PREFS_WARN_ON_CLOSE_UNSUBMITTED_DATA = "warn-on-close-unsubmitted-data";
@@ -102,7 +102,7 @@ namespace Prefs {
     public const string EPHY_PREFS_ACTIVE_CLEAR_DATA_ITEMS = "active-clear-data-items";
     public const string EPHY_PREFS_INCOGNITO_SEARCH_ENGINE = "incognito-search-engine";
     public const string EPHY_PREFS_USE_SEARCH_SUGGESTIONS = "use-search-suggestions";
-    public const string EPHY_PREFS_LOCKDOWN_SCHEMA = "com.oculusdesktop.web.lockdown";
+    public const string EPHY_PREFS_LOCKDOWN_SCHEMA = "org.orbylis.web.lockdown";
     public const string EPHY_PREFS_LOCKDOWN_FULLSCREEN = "disable-fullscreen";
     public const string EPHY_PREFS_LOCKDOWN_ARBITRARY_URL = "disable-arbitrary-url";
     public const string EPHY_PREFS_LOCKDOWN_BOOKMARK_EDITING = "disable-bookmark-editing";
@@ -111,7 +111,7 @@ namespace Prefs {
     public const string EPHY_PREFS_LOCKDOWN_PRINTING = "disable-printing";
     public const string EPHY_PREFS_LOCKDOWN_QUIT = "disable-quit";
     public const string EPHY_PREFS_LOCKDOWN_CONTEXT_MENU = "disable-context-menu";
-    public const string EPHY_PREFS_WEB_APP_SCHEMA = "com.oculusdesktop.web.webapp";
+    public const string EPHY_PREFS_WEB_APP_SCHEMA = "org.orbylis.web.webapp";
     public const string EPHY_PREFS_WEB_APP_ADDITIONAL_URLS = "additional-urls";
     public const string EPHY_PREFS_WEB_APP_SHOW_NAVIGATION_BUTTONS = "show-navigation-buttons";
     public const string EPHY_PREFS_WEB_APP_RUN_IN_BACKGROUND = "run-in-background";

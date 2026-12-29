@@ -58,74 +58,74 @@ namespace Ephy {
     private unowned string? autofill_key_and_label (AutofillField field, out unowned string? label) {
         switch (field) {
         case AutofillField.FIRSTNAME:
-            label = "Oculus Web Autofill - Firstname";
+            label = "Orbylis Web Autofill - Firstname";
             return "firstname";
         case AutofillField.LASTNAME:
-            label = "Oculus Web Autofill - Lastname";
+            label = "Orbylis Web Autofill - Lastname";
             return "lastname";
         case AutofillField.FULLNAME:
-            label = "Oculus Web Autofill - Fullname";
+            label = "Orbylis Web Autofill - Fullname";
             return "fullname";
         case AutofillField.USERNAME:
-            label = "Oculus Web Autofill - Username";
+            label = "Orbylis Web Autofill - Username";
             return "username";
         case AutofillField.EMAIL:
-            label = "Oculus Web Autofill - Email";
+            label = "Orbylis Web Autofill - Email";
             return "email";
         case AutofillField.PHONE:
-            label = "Oculus Web Autofill - Phone";
+            label = "Orbylis Web Autofill - Phone";
             return "phone";
         case AutofillField.CARD_EXPDATE_MONTH_MM:
         case AutofillField.CARD_EXPDATE_MONTH:
-            label = "Oculus Web Autofill - Credit Card Month Expiration Date - MM";
+            label = "Orbylis Web Autofill - Credit Card Month Expiration Date - MM";
             return "credit-card-expdate-month-mm";
         case AutofillField.CARD_EXPDATE_MONTH_M:
-            label = "Oculus Web Autofill - Credit Card Month Expiration Date - M";
+            label = "Orbylis Web Autofill - Credit Card Month Expiration Date - M";
             return "credit-card-expdate-month-m";
         case AutofillField.CARD_EXPDATE_YEAR_YYYY:
         case AutofillField.CARD_EXPDATE_YEAR:
-            label = "Oculus Web Autofill - Credit Card Year Expiration Date - YYYY";
+            label = "Orbylis Web Autofill - Credit Card Year Expiration Date - YYYY";
             return "credit-card-expdate-year-yyyy";
         case AutofillField.CARD_EXPDATE_YEAR_YY:
-            label = "Oculus Web Autofill - Credit Card Year Expiration Date - YY";
+            label = "Orbylis Web Autofill - Credit Card Year Expiration Date - YY";
             return "credit-card-expdate-year-yy";
         case AutofillField.CARD_EXPDATE:
-            label = "Oculus Web Autofill - Credit Card Expiration Date";
+            label = "Orbylis Web Autofill - Credit Card Expiration Date";
             return "credit-card-expdate";
         case AutofillField.NAME_ON_CARD:
-            label = "Oculus Web Autofill - Credit Card Name on Card";
+            label = "Orbylis Web Autofill - Credit Card Name on Card";
             return "credit-card-name-on-card";
         case AutofillField.CARD_NUMBER:
-            label = "Oculus Web Autofill - Credit Card Number";
+            label = "Orbylis Web Autofill - Credit Card Number";
             return "credit-card-number";
         case AutofillField.CARD_TYPE_NAME:
         case AutofillField.CARD_TYPE:
-            label = "Oculus Web Autofill - Credit Card Type Name";
+            label = "Orbylis Web Autofill - Credit Card Type Name";
             return "credit-card-type-name";
         case AutofillField.CARD_TYPE_CODE:
-            label = "Oculus Web Autofill - Credit Card Type Code";
+            label = "Orbylis Web Autofill - Credit Card Type Code";
             return "credit-card-type-code";
         case AutofillField.STREET_ADDRESS:
-            label = "Oculus Web Autofill - Street Address";
+            label = "Orbylis Web Autofill - Street Address";
             return "street-address";
         case AutofillField.COUNTRY_CODE:
-            label = "Oculus Web Autofill - Country Code";
+            label = "Orbylis Web Autofill - Country Code";
             return "country-code";
         case AutofillField.COUNTRY_NAME:
         case AutofillField.COUNTRY:
-            label = "Oculus Web Autofill - Country Name";
+            label = "Orbylis Web Autofill - Country Name";
             return "country-name";
         case AutofillField.ORGANIZATION:
-            label = "Oculus Web Autofill - Organization";
+            label = "Orbylis Web Autofill - Organization";
             return "organization";
         case AutofillField.POSTAL_CODE:
-            label = "Oculus Web Autofill - Postal Code";
+            label = "Orbylis Web Autofill - Postal Code";
             return "postal-code";
         case AutofillField.STATE:
-            label = "Oculus Web Autofill - State";
+            label = "Orbylis Web Autofill - State";
             return "state";
         case AutofillField.CITY:
-            label = "Oculus Web Autofill - City";
+            label = "Orbylis Web Autofill - City";
             return "city";
         default:
             label = null;

@@ -2,7 +2,7 @@
 
 set -eu
 
-srcdirs="embed lib oculus src"
+srcdirs="embed lib orbylis src"
 uidirs="src/resources/gtk"
 
 # find source files that contain gettext keywords

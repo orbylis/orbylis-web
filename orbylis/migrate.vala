@@ -1,8 +1,8 @@
 /*
  * SPDX-License-Identifier: GPL-3.0-or-later
- * SPDX-FileCopyrightText: 2026 Oculus Desktop
+ * SPDX-FileCopyrightText: 2026 Orbylis Desktop
  *
- * First start of this version of Oculus Web: bring across the data of an earlier Oculus Web (which kept it under the name
+ * First start of this version of Orbylis Web: bring across the data of an earlier Orbylis Web (which kept it under the name
  * of GNOME Web, "epiphany") or, failing that, of GNOME Web itself, and give the web apps the new application ID. Nothing
  * is ever moved or deleted where it came from, except the old page previews, and a failed copy leaves the new profile as
  * it was.
@@ -10,12 +10,12 @@
 
 // The names the folders had, and have now
 const string OLD_NAME = "epiphany";
-const string NEW_NAME = "oculus-web";
+const string NEW_NAME = "orbylis-web";
 // The settings paths the browser had, and has now, as groups of the settings keyfile
 const string OLD_SETTINGS = "org/gnome/epiphany";
-const string NEW_SETTINGS = "com/oculusdesktop/web";
-const string MARKER = ".oculus-migrated";
-const string THUMBNAILS_MARKER = ".oculus-thumbnails";
+const string NEW_SETTINGS = "org/orbylis/web";
+const string MARKER = ".orbylis-migrated";
+const string THUMBNAILS_MARKER = ".orbylis-thumbnails";
 
 class Opts {
     public static string old_id;
@@ -26,7 +26,7 @@ class Opts {
 
 void log_message (string text) {
     if (Opts.verbose) {
-        printerr ("oculus-web-migrate: %s\n", text);
+        printerr ("orbylis-web-migrate: %s\n", text);
     }
 }
 
@@ -124,7 +124,7 @@ void copy_old_data (string data_dir, string config_dir) {
         return;
     }
 
-    // An earlier Oculus Web kept its data in this app's own folders; GNOME Web kept it in its own app's
+    // An earlier Orbylis Web kept its data in this app's own folders; GNOME Web kept it in its own app's
     var in_place = has_profile (Path.build_filename (data_dir, OLD_NAME));
     var old_data = in_place ? data_dir : Path.build_filename (Opts.old_root, "data");
     var old_config = in_place ? config_dir : Path.build_filename (Opts.old_root, "config");
@@ -132,7 +132,7 @@ void copy_old_data (string data_dir, string config_dir) {
     var keyfile = Path.build_filename (config_dir, "glib-2.0", "settings", "keyfile");
 
     // Copy next to the destination first, then put each piece in place: a failure leaves nothing half-done behind
-    var staging = File.new_for_path (Path.build_filename (data_dir, ".oculus-migrate-staging"));
+    var staging = File.new_for_path (Path.build_filename (data_dir, ".orbylis-migrate-staging"));
     remove_tree (staging);
     try {
         string[] pieces = {};
@@ -227,7 +227,7 @@ void copy_old_thumbnails (string data_dir, string cache_dir) {
     if (exists (marker)) {
         return;
     }
-    // An earlier Oculus Web's own come first: they are the newer ones
+    // An earlier Orbylis Web's own come first: they are the newer ones
     string[] sources = {
         Path.build_filename (cache_dir, OLD_NAME, "thumbnails"),
         Path.build_filename (Opts.old_root, "cache", OLD_NAME, "thumbnails")

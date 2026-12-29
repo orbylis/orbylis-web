@@ -20,90 +20,90 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Poedit 3.9\n"
 
-#: data/com.oculusdesktop.web.desktop.in.in:2
-msgid "Oculus Web"
-msgstr "Oculus Web"
+#: data/org.orbylis.web.desktop.in.in:2
+msgid "Orbylis Web"
+msgstr "Orbylis Web"
 
-#: data/com.oculusdesktop.web.desktop.in.in:3
+#: data/org.orbylis.web.desktop.in.in:3
 msgid "Web Browser"
 msgstr "تور توركۆرگۈ"
 
-#: data/com.oculusdesktop.web.desktop.in.in:4
-#: data/com.oculusdesktop.web.metainfo.xml.in.in:7
+#: data/org.orbylis.web.desktop.in.in:4
+#: data/org.orbylis.web.metainfo.xml.in.in:7
 msgid "Browse the web"
 msgstr "تور بەتكە كۆز يۈگۈرتىدۇ"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/com.oculusdesktop.web.desktop.in.in:6
+#: data/org.orbylis.web.desktop.in.in:6
 msgid "web;browser;internet;"
 msgstr "web;browser;internet;تور؛توركۆرگۈ؛ئىنتېرنېت؛;"
 
-#: data/com.oculusdesktop.web.desktop.in.in:20
+#: data/org.orbylis.web.desktop.in.in:20
 msgid "New Window"
 msgstr "يېڭى كۆزنەك"
 
-#: data/com.oculusdesktop.web.desktop.in.in:24
+#: data/org.orbylis.web.desktop.in.in:24
 msgid "New Incognito Window"
 msgstr "يېڭى ئىزسىز كۆزنەك"
 
-#: data/com.oculusdesktop.web.metainfo.xml.in.in:9
+#: data/org.orbylis.web.metainfo.xml.in.in:9
 msgid ""
-"The web browser of Oculus Desktop: a simple, clean, beautiful view of the "
+"The web browser of Orbylis Desktop: a simple, clean, beautiful view of the "
 "web, with parental controls, activity history and questions about the page "
 "you are reading, answered on your computer."
 msgstr ""
 
-#: data/com.oculusdesktop.web.metainfo.xml.in.in:14
-msgid "Oculus Web is based on GNOME Web."
+#: data/org.orbylis.web.metainfo.xml.in.in:14
+msgid "Orbylis Web is based on GNOME Web."
 msgstr ""
 
-#: data/com.oculusdesktop.web.metainfo.xml.in.in:20
+#: data/org.orbylis.web.metainfo.xml.in.in:20
 msgid "A browser window"
 msgstr "توركۆرگۈ كۆزنىكى"
 
-#: data/com.oculusdesktop.web.metainfo.xml.in.in:48
+#: data/org.orbylis.web.metainfo.xml.in.in:48
 msgid ""
-"The browser is now called Oculus Web everywhere, and its version follows the "
-"Oculus Platform."
+"The browser is now called Orbylis Web everywhere, and its version follows the "
+"Orbylis Platform."
 msgstr ""
 
-#: data/com.oculusdesktop.web.metainfo.xml.in.in:49
+#: data/org.orbylis.web.metainfo.xml.in.in:49
 msgid "Firefox Sync and web extensions are no longer part of it."
 msgstr ""
 
-#: data/com.oculusdesktop.web.gschema.xml:12
+#: data/org.orbylis.web.gschema.xml:12
 msgid "Browse with caret"
 msgstr "نۇر بەلگىسىدە كۆز يۈگۈرتۈش"
 
-#: data/com.oculusdesktop.web.gschema.xml:16
+#: data/org.orbylis.web.gschema.xml:16
 msgid "Home page"
 msgstr "باش بەت"
 
-#: data/com.oculusdesktop.web.gschema.xml:17
+#: data/org.orbylis.web.gschema.xml:17
 msgid "Address of the user’s home page."
 msgstr "ئىشلەتكۈچى باش بېتىنىڭ ئادرېسى."
 
-#: data/com.oculusdesktop.web.gschema.xml:21
+#: data/org.orbylis.web.gschema.xml:21
 msgid "Default search engine"
 msgstr "كۆڭۈلدىكى ئىزدەش موتورى"
 
-#: data/com.oculusdesktop.web.gschema.xml:22
+#: data/org.orbylis.web.gschema.xml:22
 msgid "Name of the search engine selected by default."
 msgstr "تاللانغان كۆڭۈلدىكى ئىزدەش موتورىنىڭ ئىسمى."
 
-#: data/com.oculusdesktop.web.gschema.xml:26
+#: data/org.orbylis.web.gschema.xml:26
 msgid "Incognito search engine"
 msgstr "ئىزسىز ئىزدەش موتورى"
 
-#: data/com.oculusdesktop.web.gschema.xml:27
+#: data/org.orbylis.web.gschema.xml:27
 msgid "Name of the search engine selected in incognito mode."
 msgstr "تاللانغان ئىزسىز ھالەتتىكى ئىزدەش موتورىنىڭ ئىسمى."
 
-#: data/com.oculusdesktop.web.gschema.xml:38
+#: data/org.orbylis.web.gschema.xml:38
 msgid "List of the search engines."
 msgstr "ئىزدەش موتورىنىڭ تىزىمى."
 
-#: data/com.oculusdesktop.web.gschema.xml:39
+#: data/org.orbylis.web.gschema.xml:39
 msgid ""
 "List of the search engines. It is an array of vardicts with each vardict "
 "corresponding to a search engine, and with the following supported keys: "
@@ -116,29 +116,29 @@ msgstr ""
 "ئىسمى. «url» ئىزدەش ئاتالغۇسى %s بىلەن ئالماشتۇرۇلغاندىن كېيىنكى ئىزدەش تور "
 "ئادرېسى. «bang» ئىزدەش موتورىنىڭ تېزلەتمە سۆزى."
 
-#: data/com.oculusdesktop.web.gschema.xml:49
+#: data/org.orbylis.web.gschema.xml:49
 msgid "Enable Search Suggestions"
 msgstr "ئىزدەش تەۋسىيەسىنى قوزغات"
 
-#: data/com.oculusdesktop.web.gschema.xml:50
+#: data/org.orbylis.web.gschema.xml:50
 msgid "Whether to show Search Suggestion in url entry popdown."
 msgstr "تور ئادرېس بالداق ئىزدەش  نەتىجىسىدە ئىزدەش نەتىجىسىنى كۆرسىتەمدۇ يوق."
 
-#: data/com.oculusdesktop.web.gschema.xml:54
+#: data/org.orbylis.web.gschema.xml:54
 msgid "Force new windows to be opened in tabs"
 msgstr "يېڭى كۆزنەك مەجبۇرىي ھالدا بەتكۈچتە ئېچىلىدۇ"
 
-#: data/com.oculusdesktop.web.gschema.xml:55
+#: data/org.orbylis.web.gschema.xml:55
 msgid ""
 "Force new window requests to be opened in tabs instead of using a new window."
 msgstr ""
 "يېڭى كۆزنەك ئىلتىماسى كەلگەندە يېڭى كۆزنەك ئاچماي يېڭى بەتكۈچنى ئاچىدۇ."
 
-#: data/com.oculusdesktop.web.gschema.xml:62
+#: data/org.orbylis.web.gschema.xml:62
 msgid "Whether to automatically restore the last session"
 msgstr "ئەڭ ئاخىرقى جەريانچاقنى ئاپتوماتىك ئەسلىگە كەلتۈرەمدۇ يوق"
 
-#: data/com.oculusdesktop.web.gschema.xml:63
+#: data/org.orbylis.web.gschema.xml:63
 msgid ""
 "Defines how the session will be restored during startup. Allowed values are "
 "“always” (the previous state of the application is always restored) and "
@@ -149,7 +149,7 @@ msgstr ""
 "«crashed» يەنى يىمىرىلگەن (ئالدىنقى قېتىم پىروگرامما نورمال ئاخىرلاشمىغان "
 "بولسا ئەسلىگە كەلتۈرىدۇ)."
 
-#: data/com.oculusdesktop.web.gschema.xml:67
+#: data/org.orbylis.web.gschema.xml:67
 msgid ""
 "Whether to delay loading of tabs that are not immediately visible on session "
 "restore"
@@ -157,7 +157,7 @@ msgstr ""
 "بەتكۈچلەرنىڭ ئوقۇلۇشىنى كېچىكتۈرۈپ، ئۇنى جەريانچاق ئەسلىگە كەلتۈرۈلگەندە شۇ "
 "ھامان كۆرسەتمەيدىغان قىلامدۇ"
 
-#: data/com.oculusdesktop.web.gschema.xml:68
+#: data/org.orbylis.web.gschema.xml:68
 msgid ""
 "When this option is set to true, tabs will not start loading until the user "
 "switches to them, upon session restore."
@@ -165,11 +165,11 @@ msgstr ""
 "مەزكۇر تاللانما true قىلىپ بەلگىلەنسە، جەريانچاق ئەسلىگە كەلتۈرۈلگەندە، "
 "ئىشلەتكۈچى بەتكۈچكە ئالماشمىغۇچە، ئۇلار ئوقۇلمايدۇ."
 
-#: data/com.oculusdesktop.web.gschema.xml:72
+#: data/org.orbylis.web.gschema.xml:72
 msgid "List of adblock filters"
 msgstr "ئېلان توسۇش سۈزگۈچ تىزىمى"
 
-#: data/com.oculusdesktop.web.gschema.xml:73
+#: data/org.orbylis.web.gschema.xml:73
 msgid ""
 "List of URLs with content filtering rules in JSON format to be used by the "
 "ad blocker."
@@ -177,11 +177,11 @@ msgstr ""
 "ئېلان سۈزگۈچكە ئىشلىتىلىدىغان سۈزگۈچ قائىدىسى بار JSON پىچىمىدىكى تور ئادرېس "
 "تىزىمى."
 
-#: data/com.oculusdesktop.web.gschema.xml:77
+#: data/org.orbylis.web.gschema.xml:77
 msgid "Whether to ask for setting browser as default"
 msgstr "كۆڭۈلدىكى توركۆرگۈگە تەڭشەشتە سورامدۇ يوق"
 
-#: data/com.oculusdesktop.web.gschema.xml:78
+#: data/org.orbylis.web.gschema.xml:78
 msgid ""
 "When this option is set to true, browser will ask for being default if it is "
 "not already set."
@@ -189,22 +189,22 @@ msgstr ""
 "ئەگەر بۇ تاللانما TRUE يەنى راست دەپ تەڭشەلسە، نۆۋەتتىكى توركۆرگۈ كۆڭۈلدىكى "
 "توركۆرگۈ بولمىغاندا ئۇنى كۆڭۈلدىكى توركۆرگۈگە تەڭشەشنى سورايدۇ."
 
-#: data/com.oculusdesktop.web.gschema.xml:82
+#: data/org.orbylis.web.gschema.xml:82
 msgid "Start in incognito mode"
 msgstr "ئىزسىز ھالەتتە باشلايدۇ"
 
-#: data/com.oculusdesktop.web.gschema.xml:83
+#: data/org.orbylis.web.gschema.xml:83
 msgid ""
 "When this option is set to true, browser will always start in incognito mode"
 msgstr ""
 "ئەگەر بۇ تاللانما TRUE يەنى راست دەپ تەڭشەلسە، توركۆرگۈ ھەمىشە ئىزسىز "
 "ھالەتتە قوزغىلىدۇ"
 
-#: data/com.oculusdesktop.web.gschema.xml:87
+#: data/org.orbylis.web.gschema.xml:87
 msgid "Active clear data items."
 msgstr "سانلىق مەلۇمات تۈرىنى تازىلاشنى ئاكتىپلايدۇ."
 
-#: data/com.oculusdesktop.web.gschema.xml:88
+#: data/org.orbylis.web.gschema.xml:88
 msgid ""
 "Selection (bitmask) which clear data items should be active by default. 1 = "
 "Cookies, 2 = HTTP disk cache, 4 = Local storage data, 8 = Offline web "
@@ -218,11 +218,11 @@ msgstr ""
 "WebSQL ساندانى، 64 = قىستۇرما سانلىق مەلۇماتى،  128 = HSTS تۈزۈم غەملىكى، "
 "256 = ئەقلىي ئىقتىدارلىق ئىزلاشنى توسۇش سانلىق مەلۇماتى."
 
-#: data/com.oculusdesktop.web.gschema.xml:94
+#: data/org.orbylis.web.gschema.xml:94
 msgid "Expand tabs size to fill the available space on the tabs bar."
 msgstr "بەتكۈچ چوڭلۇقىنى يېيىپ بەتكۈچ بالداقنىڭ بوش بوشلۇقىنى تولدۇرىدۇ."
 
-#: data/com.oculusdesktop.web.gschema.xml:95
+#: data/org.orbylis.web.gschema.xml:95
 msgid ""
 "If enabled the tabs will expand to use the entire available space in the "
 "tabs bar. This setting is ignored in Pantheon desktop."
@@ -230,19 +230,19 @@ msgstr ""
 "ئەگەر بۇ تاللانما قوزغىتىلسا، بەتكۈچ پۈتكۈل بەتكۈچ بالداقنىڭ بوشلۇقىنى "
 "ئىگىلەيدۇ. بۇ تەڭشەك Pantheon ئۈستەلئۈستىدە ئىشلىمەيدۇ."
 
-#: data/com.oculusdesktop.web.gschema.xml:99
+#: data/org.orbylis.web.gschema.xml:99
 msgid "Show url bar at bottom"
 msgstr "تور ئادرېس بالداقنى ئاستىدا كۆرسىتىدۇ"
 
-#: data/com.oculusdesktop.web.gschema.xml:100
+#: data/org.orbylis.web.gschema.xml:100
 msgid "Whether to show url bar on bottom."
 msgstr "ئاستىدا تور ئادرېسىنى كۆرسىتەمدۇ يوق."
 
-#: data/com.oculusdesktop.web.gschema.xml:104
+#: data/org.orbylis.web.gschema.xml:104
 msgid "The visibility policy for the tabs bar."
 msgstr "بەتكۈچ بالدىقىنى كۆرسىتىش پىرىنسىپى."
 
-#: data/com.oculusdesktop.web.gschema.xml:105
+#: data/org.orbylis.web.gschema.xml:105
 msgid ""
 "Controls when the tabs bar is shown. Possible values are “always” (the tabs "
 "bar is always shown), “more-than-one” (the tabs bar is only shown if there’s "
@@ -256,20 +256,20 @@ msgstr ""
 "ئۈستەلئۈستى مۇھىتىدا بۇ تەڭشەككە پەرۋا قىلمايدۇ ۋە قىممىتى «always» يەنى "
 "ھەمىشە ئىشلىتىلىدۇ."
 
-#: data/com.oculusdesktop.web.gschema.xml:109
+#: data/org.orbylis.web.gschema.xml:109
 msgid "Keep window open when closing last tab"
 msgstr "ئاخىرقى بەتكۈچنى ياپقاندا كۆزنەك ئوچۇق تۇرىدۇ"
 
-#: data/com.oculusdesktop.web.gschema.xml:110
+#: data/org.orbylis.web.gschema.xml:110
 msgid "If enabled application window is kept open when closing the last tab."
 msgstr ""
 "ئەگەر قوزغىتىلسا ئاخىرقى بەتكۈچنى ياپقاندا پىروگرامما كۆزنىكى ئوچۇق تۇرىدۇ."
 
-#: data/com.oculusdesktop.web.gschema.xml:114
+#: data/org.orbylis.web.gschema.xml:114
 msgid "Show the WebKit features preferences page."
 msgstr "WebKit ئالاھىدىلىك مايىللىق بېتىنى كۆرسىتىدۇ."
 
-#: data/com.oculusdesktop.web.gschema.xml:115
+#: data/org.orbylis.web.gschema.xml:115
 msgid ""
 "Controls whether the preferences window shows the page which allows toggling "
 "experimental and development WebKit features. This setting is ignored in "
@@ -279,11 +279,11 @@ msgstr ""
 "كۆرسىتىشكە يول قويۇش قويماسلىقنى تىزگىنلەيدۇ. بۇ تەڭشەكنى تېخنىكىلىق ئالدىن "
 "كۆزىتىشتە پەرۋا قىلمايدۇ، ھەمىشە «true » ئىشلىتىلىلىدۇ."
 
-#: data/com.oculusdesktop.web.gschema.xml:119
+#: data/org.orbylis.web.gschema.xml:119
 msgid "Show internal WebKit features in the features preferences page."
 msgstr "ئالاھىدىلىك مايىللىق بېتىدە ئىچكى WebKit ئالاھىدىلىكنى كۆرسىتىدۇ."
 
-#: data/com.oculusdesktop.web.gschema.xml:120
+#: data/org.orbylis.web.gschema.xml:120
 msgid ""
 "Controls whether the features page in the preferences window shows internal "
 "WebKit features."
@@ -291,11 +291,11 @@ msgstr ""
 "مايىللىق كۆزنىكىدىكى ئالاھىدىلىك بېتى ئىچكى WebKit ئالاھىدىلىكىنى كۆرسىتەمدۇ "
 "يوق دېگەننى تىزگىنلەيدۇ."
 
-#: data/com.oculusdesktop.web.gschema.xml:126
+#: data/org.orbylis.web.gschema.xml:126
 msgid "Reader mode article font style."
 msgstr "ئوقۇش ھالىتىدىكى خەت نۇسخا ئۇسلۇبى."
 
-#: data/com.oculusdesktop.web.gschema.xml:127
+#: data/org.orbylis.web.gschema.xml:127
 msgid ""
 "Chooses the style of the main body text for articles in reader mode. "
 "Possible values are “sans” and “serif”."
@@ -303,11 +303,11 @@ msgstr ""
 "ئوقۇش ھالىتىدىكى ماقالىنىڭ ئاساسىي گەۋدە تېكىستىنىڭ ئۇسلۇبى تاللىنىدۇ. "
 "قىممىتى «sans» ۋە «serif»."
 
-#: data/com.oculusdesktop.web.gschema.xml:131
+#: data/org.orbylis.web.gschema.xml:131
 msgid "Reader mode color scheme."
 msgstr "ئوقۇش ھالىتى رەڭ لايىھەسى."
 
-#: data/com.oculusdesktop.web.gschema.xml:132
+#: data/org.orbylis.web.gschema.xml:132
 msgid ""
 "Selects the style of colors for articles displayed in reader mode. Possible "
 "values are “light” (dark text on light background) and “dark” (light text on "
@@ -320,25 +320,25 @@ msgstr ""
 "ئىشلەتكەن GNOME 42 ۋە ئۇنىڭدىن يۇقىرى نەشرىدىكى سىستېمىدا بۇ تەڭشەككە پەرۋا "
 "قىلمايدۇ."
 
-#: data/com.oculusdesktop.web.gschema.xml:138
+#: data/org.orbylis.web.gschema.xml:138
 msgid "Minimum font size"
 msgstr "ئەڭ كىچىك خەت چوڭلۇقى"
 
-#: data/com.oculusdesktop.web.gschema.xml:142
+#: data/org.orbylis.web.gschema.xml:142
 #, fuzzy
 msgid "Use system fonts"
 msgstr "ئىختىيارى خەت نۇسخا ئىشلىتىدۇ"
 
-#: data/com.oculusdesktop.web.gschema.xml:143
+#: data/org.orbylis.web.gschema.xml:143
 #, fuzzy
 msgid "Use the system font settings."
 msgstr "GNOME خەت نۇسخا تەڭشىكىنى ئىشلىتىدۇ."
 
-#: data/com.oculusdesktop.web.gschema.xml:147
+#: data/org.orbylis.web.gschema.xml:147
 msgid "Custom sans-serif font"
 msgstr "ئىختىيارى sans-serif خەت نۇسخىسى"
 
-#: data/com.oculusdesktop.web.gschema.xml:148
+#: data/org.orbylis.web.gschema.xml:148
 msgid ""
 "A value to be used to override sans-serif desktop font when use-gnome-fonts "
 "is set."
@@ -346,11 +346,11 @@ msgstr ""
 "بۇ use-gnome-fonts بەلگىلەنگەن ۋاقىتتا sans-serif ئۈستەلئۈستى خەت نۇسخىسىنىڭ "
 "ئورنىغا ئىشلىتىدىغان خەت نۇسخىسى."
 
-#: data/com.oculusdesktop.web.gschema.xml:152
+#: data/org.orbylis.web.gschema.xml:152
 msgid "Custom serif font"
 msgstr "ئىختىيارى serif خەت نۇسخىسى"
 
-#: data/com.oculusdesktop.web.gschema.xml:153
+#: data/org.orbylis.web.gschema.xml:153
 msgid ""
 "A value to be used to override serif desktop font when use-gnome-fonts is "
 "set."
@@ -358,11 +358,11 @@ msgstr ""
 "بۇ use-gnome-fonts بەلگىلەنگەن ۋاقىتتا serif ئۈستەلئۈستى خەت نۇسخىسىنىڭ "
 "ئورنىغا ئىشلىتىدىغان خەت نۇسخىسى."
 
-#: data/com.oculusdesktop.web.gschema.xml:157
+#: data/org.orbylis.web.gschema.xml:157
 msgid "Custom monospace font"
 msgstr "ئىختىيارى تەڭ كەڭلىكتىكى خەت نۇسخىسى"
 
-#: data/com.oculusdesktop.web.gschema.xml:158
+#: data/org.orbylis.web.gschema.xml:158
 msgid ""
 "A value to be used to override monospace desktop font when use-gnome-fonts "
 "is set."
@@ -370,77 +370,77 @@ msgstr ""
 "بۇ use-gnome-fonts بەلگىلەنگەن ۋاقىتتا monospace(تەڭ كەڭلىكتىكى) ئۈستەلئۈستى "
 "خەت نۇسخىسىنىڭ ئورنىغا ئىشلىتىدىغان خەت نۇسخىسى."
 
-#: data/com.oculusdesktop.web.gschema.xml:162
+#: data/org.orbylis.web.gschema.xml:162
 msgid "Use a custom CSS"
 msgstr "ئىختىيارى CSS نى ئىشلەتسۇن"
 
-#: data/com.oculusdesktop.web.gschema.xml:163
+#: data/org.orbylis.web.gschema.xml:163
 msgid "Use a custom CSS file to modify websites own CSS."
 msgstr ""
 "ئىختىيارى CSS ھۆججىتىنى ئىشلىتىپ توربەتنىڭ ئۆزىنىڭ CSS نى ئۆزگەرتىۋېتىدۇ."
 
-#: data/com.oculusdesktop.web.gschema.xml:167
+#: data/org.orbylis.web.gschema.xml:167
 msgid "Use a custom JS"
 msgstr "ئىختىيارى JS ئىشلىتىدۇ"
 
-#: data/com.oculusdesktop.web.gschema.xml:168
+#: data/org.orbylis.web.gschema.xml:168
 msgid "Use a custom JS file to modify websites."
 msgstr "ئىختىيارى JS ھۆججىتى ئىشلىتىپ تور بېكەت قىلمىشىنى ئۆزگەرتىدۇ."
 
-#: data/com.oculusdesktop.web.gschema.xml:172
+#: data/org.orbylis.web.gschema.xml:172
 msgid "Enable spell checking"
 msgstr "ئىملا تەكشۈرۈشنى قوزغىتىدۇ"
 
-#: data/com.oculusdesktop.web.gschema.xml:173
+#: data/org.orbylis.web.gschema.xml:173
 msgid "Spell check any text typed in editable areas."
 msgstr "تەھرىرلەش رايونلىرىغا كىرگۈزۈلگەن تېكىستلەرنىڭ ئىماسىنى تەكشۈرىدۇ."
 
-#: data/com.oculusdesktop.web.gschema.xml:177
+#: data/org.orbylis.web.gschema.xml:177
 msgid "Default encoding"
 msgstr "كۆڭۈلدىكى كودلاش"
 
-#: data/com.oculusdesktop.web.gschema.xml:178
+#: data/org.orbylis.web.gschema.xml:178
 msgid ""
 "Default encoding. Accepted values are the ones WebKitGTK can understand."
 msgstr ""
 "كۆڭۈلدىكى كودلاش. بۇنىڭ قىممەتلىرىنى WebKitGTK چۈشىنىدىغان بولۇشى كېرەك."
 
-#: data/com.oculusdesktop.web.gschema.xml:182
+#: data/org.orbylis.web.gschema.xml:182
 #: src/resources/gtk/prefs-general-page.blp:207
 msgid "Languages"
 msgstr "تىل"
 
-#: data/com.oculusdesktop.web.gschema.xml:183
+#: data/org.orbylis.web.gschema.xml:183
 msgid ""
 "Preferred languages. Array of locale codes or “system” to use current locale."
 msgstr ""
 "مايىللىق تىل. يەرلىك كود بار سانلار قاتارى تولدۇرۇلىدۇ ياكى «system» يەنى "
 "سىستېمىنىڭ نۆۋەتتىكى يەرلىك تەڭشىكىنى ئىشلىتىدۇ."
 
-#: data/com.oculusdesktop.web.gschema.xml:187
+#: data/org.orbylis.web.gschema.xml:187
 msgid "Allow popups"
 msgstr "سەكرىمە كۆزنەكلەرگە ئىجازەت"
 
-#: data/com.oculusdesktop.web.gschema.xml:188
+#: data/org.orbylis.web.gschema.xml:188
 msgid ""
 "Allow sites to open new windows using JavaScript (if JavaScript is enabled)."
 msgstr ""
 "يېڭى كۆزنەكلەرنى JavaScript ئارقىلىق ئېچىشقا ئىجازەت بېرىدۇ(JavaScript "
 "قوزغىتىلغان بولسا)."
 
-#: data/com.oculusdesktop.web.gschema.xml:192
+#: data/org.orbylis.web.gschema.xml:192
 msgid "Hide cookie banner"
 msgstr "ساقلانما لەۋھەسىنى يوشۇر"
 
-#: data/com.oculusdesktop.web.gschema.xml:193
+#: data/org.orbylis.web.gschema.xml:193
 msgid "Hide cookie banners."
 msgstr "ساقلانما لەۋھەسىنى يوشۇرىدۇ."
 
-#: data/com.oculusdesktop.web.gschema.xml:197
+#: data/org.orbylis.web.gschema.xml:197
 msgid "User agent"
 msgstr "ئىشلەتكۈچى ۋاكالەتچىسى"
 
-#: data/com.oculusdesktop.web.gschema.xml:198
+#: data/org.orbylis.web.gschema.xml:198
 msgid ""
 "String that will be used as user agent, to identify the browser to the web "
 "servers."
@@ -448,37 +448,37 @@ msgstr ""
 "ئىشلەتكۈچى ۋاكالەتچىسى سۈپىتىدە ئىشلىتىدىغان تېكىست بولۇپ، تور مۇلازىمېتىرى "
 "توركۆرگۈنى پەرق قىلىش ئۈچۈن ئىشلىتىدۇ."
 
-#: data/com.oculusdesktop.web.gschema.xml:202
+#: data/org.orbylis.web.gschema.xml:202
 msgid "Enable adblock"
 msgstr "ئېلان توسقۇچنى قوزغات"
 
-#: data/com.oculusdesktop.web.gschema.xml:203
+#: data/org.orbylis.web.gschema.xml:203
 msgid ""
 "Whether to block the embedded advertisements that web pages might want to "
 "show."
 msgstr "سىڭدۈرۈلگەن ئېلانلارنى چەكلەمدۇ يوق."
 
-#: data/com.oculusdesktop.web.gschema.xml:207
+#: data/org.orbylis.web.gschema.xml:207
 msgid "Remember passwords"
 msgstr "ئىمنى ئەستە تۇت"
 
-#: data/com.oculusdesktop.web.gschema.xml:208
+#: data/org.orbylis.web.gschema.xml:208
 msgid "Whether to store and prefill passwords in websites."
 msgstr "تور بېكەتتىكى ئىمنى ساقلاپ ۋە ئالدىن تولدۇرامدۇ يوق."
 
-#: data/com.oculusdesktop.web.gschema.xml:212
+#: data/org.orbylis.web.gschema.xml:212
 msgid "Autofill form data"
 msgstr "جەدۋەل سانلىق مەلۇماتىنى ئۆزلۈكىدىن تولدۇر"
 
-#: data/com.oculusdesktop.web.gschema.xml:213
+#: data/org.orbylis.web.gschema.xml:213
 msgid "Whether to auto fill form data in websites."
 msgstr "تور بېكەتتىكى جەدۋەلنى سانلىق مەلۇماتىنى ئۆزلۈكىدىن تولدۇرامدۇ يوق."
 
-#: data/com.oculusdesktop.web.gschema.xml:217
+#: data/org.orbylis.web.gschema.xml:217
 msgid "Enable site-specific quirks"
 msgstr "تور بېكەت بەلگىلىگەن غەلىتە ھالىتىنى قوزغىتىدۇ"
 
-#: data/com.oculusdesktop.web.gschema.xml:218
+#: data/org.orbylis.web.gschema.xml:218
 msgid ""
 "Enable quirks to make specific websites work better. You might want to "
 "disable this setting if debugging a specific issue."
@@ -486,19 +486,19 @@ msgstr ""
 "غەلىتە ھالەت قوزغىتىلسا بەزى تور بېكەت تېخىمۇ ياخشى ئىشلەيدۇ. مۇئەييەن بىر "
 "مەسىلىنى سازلىغاندا بۇ تەڭشەكنى چەكلىشىڭىز كېرەك بولۇشى مۇمكىن."
 
-#: data/com.oculusdesktop.web.gschema.xml:222
+#: data/org.orbylis.web.gschema.xml:222
 msgid "Enable Intelligent Tracking Prevention (ITP)"
 msgstr "ئىدراكلىق ئىزلاشنىڭ ئالدىنى ئېلىش (ITP) نى قوزغىتىدۇ"
 
-#: data/com.oculusdesktop.web.gschema.xml:223
+#: data/org.orbylis.web.gschema.xml:223
 msgid "Whether to enable Intelligent Tracking Prevention."
 msgstr "ئىدراكلىق ئىزلاشنىڭ ئالدىنى ئېلىش (ITP) نى قوزغىتامدۇ يوق."
 
-#: data/com.oculusdesktop.web.gschema.xml:227
+#: data/org.orbylis.web.gschema.xml:227
 msgid "Allow websites to store local website data"
 msgstr "تور بېكەتنىڭ يەرلىك تور بېكەت سانلىق مەلۇماتىنى ساقلىشىغا يول قويىدۇ"
 
-#: data/com.oculusdesktop.web.gschema.xml:228
+#: data/org.orbylis.web.gschema.xml:228
 msgid ""
 "Whether to allow websites to store cookies, local storage data, and "
 "IndexedDB databases. Disabling this will break many websites."
@@ -507,23 +507,23 @@ msgstr ""
 "سانداننى ساقلىشىغا يول قويامدۇ يوق. بۇ تاللانما چەكلەنسە نۇرغۇن تور بېكەت "
 "ئادەتتىكىدەك ئىشلىمەيدۇ."
 
-#: data/com.oculusdesktop.web.gschema.xml:232
+#: data/org.orbylis.web.gschema.xml:232
 msgid "Default zoom level for new pages"
 msgstr "يېڭى بەتنىڭ كۆڭۈلدىكى چوڭلۇق دەرىجىسى"
 
-#: data/com.oculusdesktop.web.gschema.xml:236
+#: data/org.orbylis.web.gschema.xml:236
 msgid "Default reader mode zoom level."
 msgstr "كۆڭۈلدىكى ئوقۇش ھالىتى چوڭلۇق دەرىجىسى."
 
-#: data/com.oculusdesktop.web.gschema.xml:237
+#: data/org.orbylis.web.gschema.xml:237
 msgid "Sets the zoom level for reader mode pages."
 msgstr "ئوقۇش ھالىتىدىكى بەتنىڭ چوڭلۇق دەرىجىسىنى تەڭشەيدۇ."
 
-#: data/com.oculusdesktop.web.gschema.xml:241
+#: data/org.orbylis.web.gschema.xml:241
 msgid "Enable autosearch"
 msgstr "ئۆزلۈكىدىن ئىزدەشنى قوزغىتىدۇ"
 
-#: data/com.oculusdesktop.web.gschema.xml:242
+#: data/org.orbylis.web.gschema.xml:242
 msgid ""
 "Whether to automatically search the web when something that does not look "
 "like a URL is entered in the address bar. If this setting is disabled, "
@@ -534,11 +534,11 @@ msgstr ""
 "توردىن ئىزدەمدۇ يوق. ئەگەر بۇ تەڭشەك چەكلەنسە، تارتما تىزىملىكتىن ئىزدەش "
 "موتورى تاللانمىغۇچە، ھەممە مەزمۇن تور ئادرېسى سۈپىتىدە يۈكلىنىدۇ."
 
-#: data/com.oculusdesktop.web.gschema.xml:246
+#: data/org.orbylis.web.gschema.xml:246
 msgid "Enable mouse gestures"
 msgstr "چاشقىنەك قول ئىشارىتىنى قوزغات"
 
-#: data/com.oculusdesktop.web.gschema.xml:247
+#: data/org.orbylis.web.gschema.xml:247
 msgid ""
 "Whether to enable mouse gestures. Mouse gestures are based on Opera’s "
 "behaviour and are activated using the middle mouse button + gesture."
@@ -547,35 +547,35 @@ msgstr ""
 "قىلمىشىغا ئوخشاپ كېتىدۇ، چاشقىنەك ئوتتۇرا توپچىسى + قول ئىشارىتى ئارقىلىق "
 "قوزغىتىلىدۇ."
 
-#: data/com.oculusdesktop.web.gschema.xml:251
+#: data/org.orbylis.web.gschema.xml:251
 msgid "Enable navigation gestures"
 msgstr "يولباشچى قول ئىشارىتىنى قوزغات"
 
-#: data/com.oculusdesktop.web.gschema.xml:252
+#: data/org.orbylis.web.gschema.xml:252
 msgid "Whether to enable back and forward navigation gestures."
 msgstr "قايت ۋە ئالدىغا يولباشچى قول ئىشارىتىنى قوزغىتامدۇ يوق."
 
-#: data/com.oculusdesktop.web.gschema.xml:256
+#: data/org.orbylis.web.gschema.xml:256
 msgid "Last upload directory"
 msgstr "ئاخىرقى يۈكلىگەن مۇندەرىجە"
 
-#: data/com.oculusdesktop.web.gschema.xml:257
+#: data/org.orbylis.web.gschema.xml:257
 msgid "Keep track of last upload directory"
 msgstr "ئاخىرقى يۈكلىگەن مۇندەرىجىنى ئىزلايدۇ"
 
-#: data/com.oculusdesktop.web.gschema.xml:261
+#: data/org.orbylis.web.gschema.xml:261
 msgid "Last download directory"
 msgstr "ئاخىرقى چۈشۈرۈش مۇندەرىجىسى"
 
-#: data/com.oculusdesktop.web.gschema.xml:262
+#: data/org.orbylis.web.gschema.xml:262
 msgid "Keep track of last download directory"
 msgstr "ئاخىرقى چۈشۈرۈش مۇندەرىجىسىنى ئىزلايدۇ"
 
-#: data/com.oculusdesktop.web.gschema.xml:266
+#: data/org.orbylis.web.gschema.xml:266
 msgid "Hardware acceleration policy"
 msgstr "قاتتىق دېتال تېزلىتىش تەدبىرى"
 
-#: data/com.oculusdesktop.web.gschema.xml:267
+#: data/org.orbylis.web.gschema.xml:267
 msgid ""
 "Whether to enable hardware acceleration. Possible values are “always” and "
 "“never”. Hardware acceleration may be required to achieve acceptable "
@@ -588,29 +588,29 @@ msgstr ""
 "ئەسلەك ئىشلىتىش ئېھتىياجىنى ئاشۇرۇۋېتىدۇ ھەمدە قاتتىق دېتالنىڭ مۇئەييەن "
 "كۆرسىتىش كارتا قوزغاتقۇسىدىكى ئېغىر دەرىجىدىكى خاتالىقنى ئاشكارىلىشى مۇمكىن."
 
-#: data/com.oculusdesktop.web.gschema.xml:271
+#: data/org.orbylis.web.gschema.xml:271
 msgid "Always ask for download directory"
 msgstr "ھەمىشە چۈشۈرۈش مۇندەرىجىسىنى سورايدۇ"
 
-#: data/com.oculusdesktop.web.gschema.xml:272
+#: data/org.orbylis.web.gschema.xml:272
 msgid "Whether to present a directory chooser dialog for every download."
 msgstr ""
 "ھەر قېتىم چۈشۈرۈش ۋەزىپىسىنى ئىجرا قىلغاندا تاللاش سۆزلەشكۈسىنى تەمىنلەمدۇ "
 "يوق."
 
-#: data/com.oculusdesktop.web.gschema.xml:276
+#: data/org.orbylis.web.gschema.xml:276
 msgid "Enable immediately switch to new open tab"
 msgstr "دەرھال يېڭى ئوچۇق بەتكۈچكە ئالماشتۇرۇشنى قوزغىتىدۇ"
 
-#: data/com.oculusdesktop.web.gschema.xml:277
+#: data/org.orbylis.web.gschema.xml:277
 msgid "Whether to automatically switch to a new open tab."
 msgstr "يېڭى ئوچۇق بەتكۈچكە ئۆزلۈكىدىن ئالمىشامدۇ يوق."
 
-#: data/com.oculusdesktop.web.gschema.xml:281
+#: data/org.orbylis.web.gschema.xml:281
 msgid "Show developer actions"
 msgstr "ئىجادكار مەشغۇلاتىنى كۆرسىتىدۇ"
 
-#: data/com.oculusdesktop.web.gschema.xml:282
+#: data/org.orbylis.web.gschema.xml:282
 msgid ""
 "Whether to show developer context menu actions. This allows use of the Page "
 "Source and Inspect Element actions."
@@ -618,45 +618,45 @@ msgstr ""
 "ئىجادكار مەزمۇن تىزىملىك مەشغۇلاتىنى كۆرسىتەمدۇ يوق. بۇ مەشغۇلات بەت مەنبەسى "
 "ۋە ئېلېمېنت تەكشۈرۈش مەشغۇلاتى ئىشلىتىشكە يول قويىدۇ."
 
-#: data/com.oculusdesktop.web.gschema.xml:286
+#: data/org.orbylis.web.gschema.xml:286
 msgid "Always show full URL"
 msgstr "ھەمىشە تولۇق تور ئادرېسىنى كۆرسىتىدۇ"
 
-#: data/com.oculusdesktop.web.gschema.xml:287
+#: data/org.orbylis.web.gschema.xml:287
 msgid "Whether to show the full URL in the address bar even when unfocused."
 msgstr ""
 "ئادرېس بالداقتا تولۇق تور ئادرېسىنى كۆرسىتەمدۇ يوق ھەتتا فوكۇسلانمىغان "
 "ھالەتتىمۇ."
 
-#: data/com.oculusdesktop.web.gschema.xml:291
+#: data/org.orbylis.web.gschema.xml:291
 msgid "Automatically open URIs"
 msgstr "URI نى ئۆزلۈكىدىن ئاچىدۇ"
 
-#: data/com.oculusdesktop.web.gschema.xml:292
+#: data/org.orbylis.web.gschema.xml:292
 msgid "This is a permission map of security origins to URL schemes."
 msgstr "بۇ بىخەتەر مەنبەدىن تور ئادرېسى لايىھەسى بولغان ئىجازەت تەسۋىرى."
 
-#: data/com.oculusdesktop.web.gschema.xml:298
+#: data/org.orbylis.web.gschema.xml:298
 msgid "Web application additional URLs"
 msgstr "تور ئەپنىڭ قوشۇمچە تور ئادرېسى"
 
-#: data/com.oculusdesktop.web.gschema.xml:299
+#: data/org.orbylis.web.gschema.xml:299
 msgid "The list of URLs that should be opened by the web application"
 msgstr "تور ئەپ ئاچالايدىغان تور ئادرېسىنىڭ تىزىمى"
 
-#: data/com.oculusdesktop.web.gschema.xml:303
+#: data/org.orbylis.web.gschema.xml:303
 msgid "Show navigation buttons in WebApp"
 msgstr "تور ئەپتە يولباشچى توپچىنى كۆرسىتىدۇ"
 
-#: data/com.oculusdesktop.web.gschema.xml:304
+#: data/org.orbylis.web.gschema.xml:304
 msgid "Whether to show buttons for navigation in WebApp."
 msgstr "تور ئەپتە يولباشچى توپچىنى كۆرسىتەمدۇ يوق."
 
-#: data/com.oculusdesktop.web.gschema.xml:308
+#: data/org.orbylis.web.gschema.xml:308
 msgid "Run in background"
 msgstr "ئارقا سۇپىدا ئىجرا قىل"
 
-#: data/com.oculusdesktop.web.gschema.xml:309
+#: data/org.orbylis.web.gschema.xml:309
 msgid ""
 "If enabled, application continues running in the background after closing "
 "the window."
@@ -664,19 +664,19 @@ msgstr ""
 "ئەگەر قوزغىتىلسا، كۆزنەك يېپىلغاندىن كېيىن ئەپ ئارقا سۇپىدا ئىجرا قىلىشنى "
 "داۋاملاشتۇرىدۇ."
 
-#: data/com.oculusdesktop.web.gschema.xml:313
+#: data/org.orbylis.web.gschema.xml:313
 msgid "WebApp is system-wide"
 msgstr "تور ئەپ سىستېما دائىرىسىدە"
 
-#: data/com.oculusdesktop.web.gschema.xml:314
+#: data/org.orbylis.web.gschema.xml:314
 msgid "If enabled, application cannot be edited or removed."
 msgstr "ئەگەر قوزغىتىلسا ئەپنى تەھرىرلەپ ياكى چىقىرىۋەتكىلى بولمايدۇ."
 
-#: data/com.oculusdesktop.web.gschema.xml:320
+#: data/org.orbylis.web.gschema.xml:320
 msgid "The downloads folder"
 msgstr "چۈشۈرۈش قىسقۇچى"
 
-#: data/com.oculusdesktop.web.gschema.xml:321
+#: data/org.orbylis.web.gschema.xml:321
 msgid ""
 "The path of the folder where to download files to; or “Downloads” to use the "
 "default downloads folder, or “Desktop” to use the desktop folder."
@@ -684,33 +684,33 @@ msgstr ""
 "ھۆججەت چۈشۈرىدىغان قىسقۇچنىڭ يولى؛ ياكى «Downloads» كۆڭۈلدىكى قىسقۇچنى "
 "ئىشلىتىشنى ياكى  «Desktop» ئۈستەلئۈستى قىسقۇچنى ئىشلىتىشنى بىلدۈرىدۇ."
 
-#: data/com.oculusdesktop.web.gschema.xml:328
+#: data/org.orbylis.web.gschema.xml:328
 msgid "Window position"
 msgstr "كۆزنەك ئورنى"
 
-#: data/com.oculusdesktop.web.gschema.xml:329
+#: data/org.orbylis.web.gschema.xml:329
 msgid ""
 "The position to use for a new window that is not restored from a previous "
 "session."
 msgstr ""
 "ئالدىنقى جەريانچاقدىن ئەسلىگە قايتۇرغاندا يېڭى كۆزنەكنىڭ ئېكراندىكى ئورنى."
 
-#: data/com.oculusdesktop.web.gschema.xml:333
+#: data/org.orbylis.web.gschema.xml:333
 msgid "Window size"
 msgstr "كۆزنەك چوڭلۇقى"
 
-#: data/com.oculusdesktop.web.gschema.xml:334
+#: data/org.orbylis.web.gschema.xml:334
 msgid ""
 "The size to use for a new window that is not restored from a previous "
 "session."
 msgstr ""
 "ئالدىنقى جەريانچاقدىن ئەسلىگە قايتۇرغاندا يېڭى كۆزنەكنىڭ ئېكراندىكى چوڭلۇقى."
 
-#: data/com.oculusdesktop.web.gschema.xml:338
+#: data/org.orbylis.web.gschema.xml:338
 msgid "Is maximized"
 msgstr "چوڭايتىلغان"
 
-#: data/com.oculusdesktop.web.gschema.xml:339
+#: data/org.orbylis.web.gschema.xml:339
 msgid ""
 "Whether a new window that is not restored from a previous session should be "
 "initially maximized."
@@ -718,11 +718,11 @@ msgstr ""
 "ئالدىنقى جەريانچاقدىن ئەسلىگە قايتۇرۇلمىغان يېڭى كۆزنەك ئېچىلغاندا ئۇنى "
 "ئۆزلۈكىدىن ئەڭ چوڭ قىلامدۇ يوق."
 
-#: data/com.oculusdesktop.web.gschema.xml:354
+#: data/org.orbylis.web.gschema.xml:354
 msgid "Disable forward and back buttons"
 msgstr "ئالدىغا ۋە قايت توپچىنى چەكلەيدۇ"
 
-#: data/com.oculusdesktop.web.gschema.xml:355
+#: data/org.orbylis.web.gschema.xml:355
 msgid ""
 "If set to “true”, forward and back buttons are disabled, preventing users "
 "from accessing immediate browser history"
@@ -731,11 +731,11 @@ msgstr ""
 "شۇنداقلا ئىشلەتكۈچىنىڭ يېقىندا زىيارەت قىلغان تارىخ خاتىرىسىنى بىۋاسىتە "
 "زىيارەت قىلىشىنى توسىدۇ"
 
-#: data/com.oculusdesktop.web.gschema.xml:378
+#: data/org.orbylis.web.gschema.xml:378
 msgid "Decision to apply when microphone permission is requested for this host"
 msgstr "بۇ مۇلازىمېتىر مىكروفون ئىشلىتىش ئىجازىتىنى ئىلتىماس قىلغاندىكى قارار"
 
-#: data/com.oculusdesktop.web.gschema.xml:379
+#: data/org.orbylis.web.gschema.xml:379
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s microphone. The “undecided” default means the browser "
@@ -748,13 +748,13 @@ msgstr ""
 "يەنى يول قوي ۋە «deny» يەنى رەت قىل تاللانغاندا توركۆرگۈ ئۆزلۈكىدىن قارار "
 "قىلىدۇ."
 
-#: data/com.oculusdesktop.web.gschema.xml:383
+#: data/org.orbylis.web.gschema.xml:383
 msgid ""
 "Decision to apply when geolocation permission is requested for this host"
 msgstr ""
 "بۇ مۇلازىمېتىر جۇغراپىيەلىك ئورۇن ئۇچۇرى ئىجازىتىنى ئىلتىماس قىلغاندىكى قارار"
 
-#: data/com.oculusdesktop.web.gschema.xml:384
+#: data/org.orbylis.web.gschema.xml:384
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s location. The “undecided” default means the browser "
@@ -767,12 +767,12 @@ msgstr ""
 "يەنى يول قوي ۋە «deny» يەنى رەت قىل تاللانغاندا توركۆرگۈ ئۆزلۈكىدىن قارار "
 "قىلىدۇ."
 
-#: data/com.oculusdesktop.web.gschema.xml:388
+#: data/org.orbylis.web.gschema.xml:388
 msgid ""
 "Decision to apply when notification permission is requested for this host"
 msgstr "بۇ مۇلازىمېتىر ئۇقتۇرۇش ئىجازىتىنى ئىلتىماس قىلغاندىكى قارار"
 
-#: data/com.oculusdesktop.web.gschema.xml:389
+#: data/org.orbylis.web.gschema.xml:389
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to show notifications. The “undecided” default means the browser needs to "
@@ -784,12 +784,12 @@ msgstr ""
 "قىلىنمىغان بولۇپ توركۆرگۈ ئىشلەتكۈچىدىن ئىجازەت سورايدۇ، «allow» يەنى يول "
 "قوي ۋە «deny» يەنى رەت قىل تاللانغاندا توركۆرگۈ ئۆزلۈكىدىن قارار قىلىدۇ."
 
-#: data/com.oculusdesktop.web.gschema.xml:393
+#: data/org.orbylis.web.gschema.xml:393
 msgid ""
 "Decision to apply when save password permission is requested for this host"
 msgstr "بۇ مۇلازىمېتىر ئىم ساقلاش ئىجازىتىنى ئىلتىماس قىلغاندىكى قارار"
 
-#: data/com.oculusdesktop.web.gschema.xml:394
+#: data/org.orbylis.web.gschema.xml:394
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to save passwords. The “undecided” default means the browser needs to ask "
@@ -801,12 +801,12 @@ msgstr ""
 "بولۇپ توركۆرگۈ ئىشلەتكۈچىدىن ئىجازەت سورايدۇ، «allow» يەنى يول قوي ۋە «deny» "
 "يەنى رەت قىل تاللانغاندا توركۆرگۈ ئۆزلۈكىدىن قارار قىلىدۇ."
 
-#: data/com.oculusdesktop.web.gschema.xml:398
+#: data/org.orbylis.web.gschema.xml:398
 msgid "Decision to apply when webcam permission is requested for this host"
 msgstr ""
 "بۇ مۇلازىمېتىر تور كامېراسىنى ئىشلىتىش ئىجازىتىنى ئىلتىماس قىلغاندىكى قارار"
 
-#: data/com.oculusdesktop.web.gschema.xml:399
+#: data/org.orbylis.web.gschema.xml:399
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s webcam. The “undecided” default means the browser needs "
@@ -819,11 +819,11 @@ msgstr ""
 "يەنى يول قوي ۋە «deny» يەنى رەت قىل تاللانغاندا توركۆرگۈ ئۆزلۈكىدىن قارار "
 "قىلىدۇ."
 
-#: data/com.oculusdesktop.web.gschema.xml:403
+#: data/org.orbylis.web.gschema.xml:403
 msgid "Decision to apply when display permission is requested for this host"
 msgstr "بۇ مۇلازىمېتىر كۆرسىتىش ئىجازىتىنى ئىلتىماس قىلغاندىكى قارار"
 
-#: data/com.oculusdesktop.web.gschema.xml:404
+#: data/org.orbylis.web.gschema.xml:404
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s display. The “undecided” default means the browser "
@@ -836,12 +836,12 @@ msgstr ""
 "سورايدۇ، «allow» يەنى يول قوي ۋە «deny» يەنى رەت قىل تاللانغاندا توركۆرگۈ "
 "ئۆزلۈكىدىن قارار قىلىدۇ."
 
-#: data/com.oculusdesktop.web.gschema.xml:408
+#: data/org.orbylis.web.gschema.xml:408
 msgid ""
 "Decision to apply when advertisement permission is requested for this host"
 msgstr "بۇ مۇلازىمېتىر ئېلان كۆرسىتىش ئىجازىتىنى ئىلتىماس قىلغاندىكى قارار"
 
-#: data/com.oculusdesktop.web.gschema.xml:409
+#: data/org.orbylis.web.gschema.xml:409
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to allow advertisements. The “undecided” default means the browser global "
@@ -853,13 +853,13 @@ msgstr ""
 "بولۇپ توركۆرگۈ ئىشلەتكۈچىدىن ئىجازەت سورايدۇ، «allow» يەنى يول قوي ۋە «deny» "
 "يەنى رەت قىل تاللانغاندا توركۆرگۈ ئۆزلۈكىدىن قارار قىلىدۇ."
 
-#: data/com.oculusdesktop.web.gschema.xml:413
+#: data/org.orbylis.web.gschema.xml:413
 msgid "Decision to apply when an autoplay policy is requested for this host"
 msgstr ""
 "بۇ مۇلازىمېتىر ئۆزلۈكىدىن ياڭرىتىش تۈزۈمى ئىجازىتىنى ئىلتىماس قىلغاندىكى "
 "قارار"
 
-#: data/com.oculusdesktop.web.gschema.xml:414
+#: data/org.orbylis.web.gschema.xml:414
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to autoplay. The “undecided” default means to allow autoplay of muted media, "
@@ -882,12 +882,12 @@ msgid "Version %s"
 msgstr "نەشر %s"
 
 #: embed/ephy-about-handler.vala:113
-msgid "Oculus Web Technology Preview"
-msgstr "Oculus Web تېخنىكا ئالدىن كۆزىتىشى"
+msgid "Orbylis Web Technology Preview"
+msgstr "Orbylis Web تېخنىكا ئالدىن كۆزىتىشى"
 
 #: embed/ephy-about-handler.vala:129
-msgid "About Oculus Web"
-msgstr "Oculus Web ھەققىدە"
+msgid "About Orbylis Web"
+msgstr "Orbylis Web ھەققىدە"
 
 #: embed/ephy-about-handler.vala:133
 msgid "A simple, clean, beautiful view of the web"
@@ -927,7 +927,7 @@ msgstr ""
 
 #. Displayed when opening the browser for the first time.
 #: embed/ephy-about-handler.vala:311
-msgid "Welcome to Oculus Web"
+msgid "Welcome to Orbylis Web"
 msgstr ""
 
 #: embed/ephy-about-handler.vala:311
@@ -1127,8 +1127,8 @@ msgstr "يېڭى بەتكۈچ"
 
 #: embed/ephy-embed-shell.vala:554
 #, c-format
-msgid "URI %s not authorized to access Oculus Web resource %s"
-msgstr "URI %s نىڭ Oculus Web مەنبەسى %s زىيارەت قىلىشقا ئىجازەت بەرمىگەن"
+msgid "URI %s not authorized to access Orbylis Web resource %s"
+msgstr "URI %s نىڭ Orbylis Web مەنبەسى %s زىيارەت قىلىشقا ئىجازەت بەرمىگەن"
 
 #: embed/ephy-embed-utils.vala:73
 #, c-format
@@ -1150,7 +1150,7 @@ msgstr "، «%s»"
 
 #. Translators: this means WebDriver control.
 #: embed/ephy-embed.vala:149
-msgid "Oculus Web is being controlled by automation"
+msgid "Orbylis Web is being controlled by automation"
 msgstr ""
 
 #. Translators: 'ESC' and 'F11' are keyboard keys.
@@ -1724,7 +1724,7 @@ msgstr "ئاپلا، مەسىلە كۆرۈلگەندەك قىلىدۇ"
 #. Error details when a site cannot be loaded due to a page crash error.
 #: embed/ephy-web-view.vala:2012
 #, c-format
-msgid "The page %s may have caused Oculus Web to close unexpectedly."
+msgid "The page %s may have caused Orbylis Web to close unexpectedly."
 msgstr ""
 
 #. Further error details when a site cannot be loaded due to a page crash error.
@@ -2145,47 +2145,47 @@ msgstr "%s جەدۋەلدىكى ئىم"
 msgid "Password record not found"
 msgstr "«%s» تېپىلمىدى."
 
-#: oculus/ask.vala:96
+#: orbylis/ask.vala:96
 msgid "Ask about this page…"
 msgstr ""
 
-#: oculus/ask.vala:99
+#: orbylis/ask.vala:99
 msgid "Select some text on the page first."
 msgstr ""
 
-#: oculus/ask.vala:101
+#: orbylis/ask.vala:101
 msgid "Summarize"
 msgstr ""
 
-#: oculus/ask.vala:101
+#: orbylis/ask.vala:101
 msgid "Summarize this page in a few sentences."
 msgstr ""
 
-#: oculus/ask.vala:102
+#: orbylis/ask.vala:102
 msgid "Key points"
 msgstr ""
 
-#: oculus/ask.vala:102
+#: orbylis/ask.vala:102
 msgid "List the key points of this page as short bullet points."
 msgstr ""
 
-#: oculus/ask.vala:103
+#: orbylis/ask.vala:103
 msgid "Explain selection"
 msgstr ""
 
-#: oculus/ask.vala:103
+#: orbylis/ask.vala:103
 msgid "Explain the selected text in simple words."
 msgstr ""
 
-#: oculus/ask.vala:104
+#: orbylis/ask.vala:104
 msgid "Translate selection"
 msgstr ""
 
-#: oculus/ask.vala:104
+#: orbylis/ask.vala:104
 msgid "Translate the selected text into English."
 msgstr ""
 
-#: oculus/ask.vala:244
+#: orbylis/ask.vala:244
 msgid "Your next question is about the selected text."
 msgstr ""
 
@@ -2235,14 +2235,14 @@ msgid "_Undo"
 msgstr "يېنىۋال(_U)"
 
 #: src/bookmarks/ephy-bookmarks-import.vala:83
-msgid "File is not a valid Oculus Web bookmarks file: missing tags table"
+msgid "File is not a valid Orbylis Web bookmarks file: missing tags table"
 msgstr ""
-"مەزكۇر ھۆججەت ئىناۋەتلىك Oculus Web خەتكۈچ ھۆججىتى ئەمەس: بەلگە جەدۋىلى كەم"
+"مەزكۇر ھۆججەت ئىناۋەتلىك Orbylis Web خەتكۈچ ھۆججىتى ئەمەس: بەلگە جەدۋىلى كەم"
 
 #: src/bookmarks/ephy-bookmarks-import.vala:103
-msgid "File is not a valid Oculus Web bookmarks file: missing bookmarks table"
+msgid "File is not a valid Orbylis Web bookmarks file: missing bookmarks table"
 msgstr ""
-"مەزكۇر ھۆججەت ئىناۋەتلىك Oculus Web خەتكۈچ ھۆججىتى ئەمەس: خەتكۈچ جەدۋىلى كەم"
+"مەزكۇر ھۆججەت ئىناۋەتلىك Orbylis Web خەتكۈچ ھۆججىتى ئەمەس: خەتكۈچ جەدۋىلى كەم"
 
 #: src/bookmarks/ephy-bookmarks-import.vala:207
 #: src/bookmarks/ephy-bookmarks-import.vala:236
@@ -2473,7 +2473,7 @@ msgid "URL …"
 msgstr "تور ئادرېسى…"
 
 #: src/ephy-main.vala:189
-msgid "Oculus Web options"
+msgid "Orbylis Web options"
 msgstr ""
 
 #: src/ephy-passwords-view.vala:137
@@ -2520,10 +2520,10 @@ msgstr "بۇ ئىزلىغۇچنى بايقىغان بېكەت"
 
 #: src/ephy-privacy-report.vala:188
 #, c-format
-msgid "Oculus Web prevented %u tracker from following you across websites"
+msgid "Orbylis Web prevented %u tracker from following you across websites"
 msgid_plural ""
-"Oculus Web prevented %u trackers from following you across websites"
-msgstr[0] "Oculus Web تور ھالقىپ سىزگە ئەگەشكەن %u ئىزلىغۇچنى توستى"
+"Orbylis Web prevented %u trackers from following you across websites"
+msgstr[0] "Orbylis Web تور ھالقىپ سىزگە ئەگەشكەن %u ئىزلىغۇچنى توستى"
 
 #. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
 #: src/ephy-security-dialog.vala:104
@@ -2817,15 +2817,15 @@ msgstr[0] "%d چۈشۈرۈش مەشغۇلاتى ئىجرا قىلىنىۋاتى�
 
 #: src/ephy-window.vala:2432
 msgid ""
-"Use Oculus Web as your default web browser and for opening external links"
+"Use Orbylis Web as your default web browser and for opening external links"
 msgstr ""
 
 #: src/ephy-window.vala:2434
 msgid ""
-"Use Oculus Web Technology Preview as your default web browser and for "
+"Use Orbylis Web Technology Preview as your default web browser and for "
 "opening external links"
 msgstr ""
-"Oculus Web تېخنىكىلىق ئالدىن كۆزىتىش نەشرىنى كۆڭۈلدىكى توركۆرگۈ قىلىپ "
+"Orbylis Web تېخنىكىلىق ئالدىن كۆزىتىش نەشرىنى كۆڭۈلدىكى توركۆرگۈ قىلىپ "
 "تەڭشەيدۇ ھەمدە سىرتقى ئۇلانمىنى ئاچىدۇ"
 
 #: src/ephy-window.vala:2436
@@ -3253,12 +3253,12 @@ msgid "Specifies the profile where the migrator should run"
 msgstr "سەپلەك(profile) كۆچۈرگۈچ ئىجرا قىلىدىغان نىشاندىكى سەپلەكنى كۆرسىتىدۇ"
 
 #: src/profile-migrator/ephy-profile-migrator.vala:325
-msgid "Oculus Web profile migrator"
-msgstr "Oculus Web سەپلىمە ھۆججىتىنى يۆتكەش ياردەمچىسى"
+msgid "Orbylis Web profile migrator"
+msgstr "Orbylis Web سەپلىمە ھۆججىتىنى يۆتكەش ياردەمچىسى"
 
 #: src/profile-migrator/ephy-profile-migrator.vala:326
-msgid "Oculus Web profile migrator options"
-msgstr "Oculus Web سەپلىمە ھۆججىتىنى يۆتكەش ياردەمچىسىنىڭ تاللانمىسى"
+msgid "Orbylis Web profile migrator options"
+msgstr "Orbylis Web سەپلىمە ھۆججىتىنى يۆتكەش ياردەمچىسىنىڭ تاللانمىسى"
 
 #: src/resources/gtk/action-bar-end.blp:28
 msgid "View Open Tabs"
@@ -3622,7 +3622,7 @@ msgstr "شەخسىيەت دوكلاتى(_V)"
 msgid "Passw_ords"
 msgstr "ئىم(_O)"
 
-#. Oculus: a side pane that answers questions about the page, with a model that runs on this computer
+#. Orbylis: a side pane that answers questions about the page, with a model that runs on this computer
 #: src/resources/gtk/page-menu-button.blp:81
 msgid "_Ask About This Page"
 msgstr ""
@@ -4767,7 +4767,7 @@ msgstr "قوزغات(_E)"
 
 #~ msgid "Web is often referred to by its code name, Epiphany."
 #~ msgstr ""
-#~ "كىشىلەر ئادەتتە GNOME توركۆرگۈنى ئۇنىڭ ئىجادىيەت ئىسمى Oculus Web بىلەن "
+#~ "كىشىلەر ئادەتتە GNOME توركۆرگۈنى ئۇنىڭ ئىجادىيەت ئىسمى Orbylis Web بىلەن "
 #~ "ئاتايدۇ."
 
 #~ msgid "The GNOME Project"
@@ -4990,7 +4990,7 @@ msgstr "قوزغات(_E)"
 #~ "and add web extensions, visit <a href=\"https://"
 #~ "addons.mozilla.org\">addons.mozilla.org</a>"
 #~ msgstr ""
-#~ "Oculus Web بىلەن Mozilla Firefox نىڭ تور كېڭەيتىلمىسى ئۆزئارا قوللايدۇ. "
+#~ "Orbylis Web بىلەن Mozilla Firefox نىڭ تور كېڭەيتىلمىسى ئۆزئارا قوللايدۇ. "
 #~ "تور كېڭەيتىلمىسىنى ئىزدەپ قوشۇشتا <a href=\"https://"
 #~ "addons.mozilla.org\">addons.mozilla.org</a> نى زىيارەت قىلىڭ"
 

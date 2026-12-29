@@ -1,8 +1,8 @@
 # List of source files containing translatable strings.
 # Please keep this file sorted alphabetically.
-data/com.oculusdesktop.web.desktop.in.in
-data/com.oculusdesktop.web.metainfo.xml.in.in
-data/com.oculusdesktop.web.gschema.xml
+data/org.orbylis.web.desktop.in.in
+data/org.orbylis.web.metainfo.xml.in.in
+data/org.orbylis.web.gschema.xml
 embed/ephy-about-handler.vala
 embed/ephy-client-certificate-manager.vala
 embed/ephy-download.vala
@@ -35,7 +35,7 @@ lib/history/ephy-history-service-hosts-table.vala
 lib/passwords/ephy-password-export.vala
 lib/passwords/ephy-password-import.vala
 lib/passwords/ephy-password-manager.vala
-oculus/ask.vala
+orbylis/ask.vala
 src/bookmarks/ephy-bookmark-properties.vala
 src/bookmarks/ephy-bookmark-row.vala
 src/bookmarks/ephy-bookmarks-dialog.vala

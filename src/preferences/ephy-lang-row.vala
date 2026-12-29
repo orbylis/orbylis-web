@@ -31,7 +31,7 @@ public sealed class LangRow : Adw.ActionRow {
     public signal void move_row (LangRow dest_row);
 
     class construct {
-        set_template_from_resource ("/com/oculusdesktop/web/gtk/lang-row.ui");
+        set_template_from_resource ("/org/orbylis/web/gtk/lang-row.ui");
 
         install_action ("row.move-up", null, (Gtk.WidgetActionActivateFunc) move_up_cb);
         install_action ("row.move-down", null, (Gtk.WidgetActionActivateFunc) move_down_cb);

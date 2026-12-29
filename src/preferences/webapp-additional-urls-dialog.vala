@@ -10,7 +10,7 @@ public sealed class WebappAdditionalURLsDialog : Adw.NavigationPage {
     private unowned Gtk.Button add_button;
 
     class construct {
-        set_template_from_resource ("/com/oculusdesktop/web/gtk/webapp-additional-urls-dialog.ui");
+        set_template_from_resource ("/org/orbylis/web/gtk/webapp-additional-urls-dialog.ui");
 
         bind_template_child_full ("url_group", false, 0);
         bind_template_child_full ("add_row", false, 0);

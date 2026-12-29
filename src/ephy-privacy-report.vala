@@ -37,7 +37,7 @@ public sealed class PrivacyReport : Adw.Dialog {
 
     class construct {
         typeof (Granite.Placeholder).ensure ();
-        set_template_from_resource ("/com/oculusdesktop/web/gtk/privacy-report.ui");
+        set_template_from_resource ("/org/orbylis/web/gtk/privacy-report.ui");
 
         bind_template_child_full ("website_listbox", false, 0);
         bind_template_child_full ("no_trackers_placeholder", false, 0);
@@ -185,7 +185,7 @@ public sealed class PrivacyReport : Adw.Dialog {
         add_domain_rows (tracker_table, tracker_listbox);
 
         uint length = summary.length ();
-        string description = ngettext ("Oculus Web prevented %u tracker from following you across websites", "Oculus Web prevented %u trackers from following you across websites", length).printf (length);
+        string description = ngettext ("Orbylis Web prevented %u tracker from following you across websites", "Orbylis Web prevented %u trackers from following you across websites", length).printf (length);
         website_prefs_page.set_description (description);
         tracker_prefs_page.set_description (description);
 

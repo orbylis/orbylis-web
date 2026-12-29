@@ -1,6 +1,6 @@
 /*
  * SPDX-License-Identifier: GPL-3.0-or-later
- * SPDX-FileCopyrightText: 2026 Oculus Desktop
+ * SPDX-FileCopyrightText: 2026 Orbylis Desktop
  *
  * Ask in a real browser window: "Ask About Selection" in the page's menu, and nothing of it in a private window. Run
  * with the argument "private" for the latter.
@@ -62,13 +62,13 @@ private void test_menu () {
     unowned WebKit.WebView view = embed.web_view;
 
     if (private_mode) {
-        assert_null (find (window, typeof (Oculus.AskHost)));
+        assert_null (find (window, typeof (Orbylis.AskHost)));
         assert_null (ask_item (view, "chosen words", false));
         window.destroy ();
         return;
     }
 
-    var host = (Oculus.AskHost) find (window, typeof (Oculus.AskHost));
+    var host = (Orbylis.AskHost) find (window, typeof (Orbylis.AskHost));
     assert_nonnull (host);
     assert_null (ask_item (view, null, false));
     assert_null (ask_item (view, "secret", true));
@@ -93,7 +93,7 @@ int main (string[] args) {
 
     string directory;
     try {
-        directory = DirUtils.make_tmp ("oculus-ask-window-XXXXXX");
+        directory = DirUtils.make_tmp ("orbylis-ask-window-XXXXXX");
     } catch (FileError e) {
         error ("%s", e.message);
     }
@@ -102,7 +102,7 @@ int main (string[] args) {
     Environment.set_variable ("XDG_CONFIG_HOME", directory, true);
     Environment.set_variable ("XDG_CACHE_HOME", directory, true);
     var socket = Path.build_filename (directory, "api.sock");
-    Environment.set_variable ("OCULUS_MODELS_SOCKET", socket, true);
+    Environment.set_variable ("ORBYLIS_MODELS_SOCKET", socket, true);
 
     TestBus.up ();
     unowned string[] argv = args;
@@ -112,7 +112,7 @@ int main (string[] args) {
     try {
         service = new Subprocess (SubprocessFlags.STDIN_PIPE | SubprocessFlags.STDOUT_SILENCE
                                   | SubprocessFlags.STDERR_SILENCE,
-                                  "python3", "-I", Test.build_filename (Test.FileType.DIST, "oculus-ask-service.py"), socket);
+                                  "python3", "-I", Test.build_filename (Test.FileType.DIST, "orbylis-ask-service.py"), socket);
     } catch (Error e) {
         error ("%s", e.message);
     }
@@ -136,7 +136,7 @@ int main (string[] args) {
         assert_no_error (e);
     }
 
-    Test.add_func ("/oculus/ask/menu", test_menu);
+    Test.add_func ("/orbylis/ask/menu", test_menu);
     int result = Test.run ();
 
     service.force_exit ();

@@ -661,10 +661,10 @@ public sealed class FiltersManager : GLib.Object {
 
         if (hush_enabled) {
             try {
-                var data = GLib.resources_lookup_data ("/com/oculusdesktop/web/hush.json", GLib.ResourceLookupFlags.NONE);
+                var data = GLib.resources_lookup_data ("/org/orbylis/web/hush.json", GLib.ResourceLookupFlags.NONE);
 
-                var info = new FilterInfo ("/com/oculusdesktop/web/hush.json", this);
-                info.set_identifier (FilterInfo.identifier_for_source_uri ("com/oculusdesktop/web/hush.json"));
+                var info = new FilterInfo ("/org/orbylis/web/hush.json", this);
+                info.set_identifier (FilterInfo.identifier_for_source_uri ("org/orbylis/web/hush.json"));
                 info.index = i; /* already incremented by termination of the for loop */
                 info.is_hush = true;
 
@@ -730,7 +730,7 @@ public sealed class FiltersManager : GLib.Object {
                 C.debug ("[ ephy-filters-manager.vala ] Added filters object at position %d to user content manager %p", i, ucm);
                 ucm.add_filter (filters[i]);
             } else {
-                C.debug ("[ ephy-filters-manager.vala ] Filters object at position %d is missing from the filters list. This is normal only if you just started Oculus Web or modified your filters setting, or if the download timed out.", i);
+                C.debug ("[ ephy-filters-manager.vala ] Filters object at position %d is missing from the filters list. This is normal only if you just started Orbylis Web or modified your filters setting, or if the download timed out.", i);
             }
         }
     }

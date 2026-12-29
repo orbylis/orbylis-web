@@ -74,7 +74,7 @@ public sealed class HistoryDialog : Adw.Dialog {
     class construct {
         typeof (Granite.Placeholder).ensure ();
         typeof (Granite.Toast).ensure ();
-        set_template_from_resource ("/com/oculusdesktop/web/gtk/history-dialog.ui");
+        set_template_from_resource ("/org/orbylis/web/gtk/history-dialog.ui");
 
         /* UI Elements */
         bind_template_child_full ("header_bars_stack", false, 0);

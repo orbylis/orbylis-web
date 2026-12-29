@@ -1,17 +1,17 @@
 /*
  * SPDX-License-Identifier: GPL-3.0-or-later
- * SPDX-FileCopyrightText: 2026 Oculus Desktop
+ * SPDX-FileCopyrightText: 2026 Orbylis Desktop
  *
- * For looking at the browser's screens off-screen (nothing happens unless OCULUS_SHOT is set). The value is
+ * For looking at the browser's screens off-screen (nothing happens unless ORBYLIS_SHOT is set). The value is
  * <file.png>[;<action>[;<seconds>[;<question>]]]: after the window shows, run the action (such as app.preferences or
  * win.toggle-ask), wait, save every window of the application as a picture (the other windows as <file>-2.png and so
  * on), and quit. A question is put to the Ask pane first. Used by the screenshot scripts in the build tooling.
  */
-namespace Oculus {
+namespace Orbylis {
 
 public class Shots : Object {
     public static void maybe_start (Gtk.Window window, Marble.AskPanel? panel) {
-        var spec = Environment.get_variable ("OCULUS_SHOT");
+        var spec = Environment.get_variable ("ORBYLIS_SHOT");
         if (spec == null) {
             return;
         }

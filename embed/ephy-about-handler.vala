@@ -42,7 +42,7 @@ private class AboutApplications : GLib.Object {
 
 public sealed class AboutHandler : GLib.Object {
     internal const int OVERVIEW_MAX_ITEMS = 9;
-    private const string PAGE_TEMPLATE_ABOUT_CSS = "ephy-resource:///com/oculusdesktop/web/page-templates/about.css";
+    private const string PAGE_TEMPLATE_ABOUT_CSS = "ephy-resource:///org/orbylis/web/page-templates/about.css";
 
     private Ephy.SMaps? smaps;
 
@@ -110,7 +110,7 @@ public sealed class AboutHandler : GLib.Object {
     private bool handle_about (WebKit.URISchemeRequest request) {
         var version = _("Version %s").printf (Config.VERSION);
         string? path = icon_path (Config.APPLICATION_ID, 256, Gtk.IconLookupFlags.FORCE_REGULAR);
-        unowned string name = Config.TECH_PREVIEW == 0 ? "Oculus Web" : _("Oculus Web Technology Preview");
+        unowned string name = Config.TECH_PREVIEW == 0 ? "Orbylis Web" : _("Orbylis Web Technology Preview");
 
         var data = ("<html><head><title>%s</title>" +
                     "<meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" />" +
@@ -126,7 +126,7 @@ public sealed class AboutHandler : GLib.Object {
                     "<tr><td class=\"prop-label\">%s</td><td class=\"prop-value\">%u.%u.%u</td></tr>" +
                     "</table>" +
                     "</div></div></body></html>").printf (
-            _("About Oculus Web"),
+            _("About Orbylis Web"),
             path != null ? path : "",
             name,
             version,
@@ -378,7 +378,7 @@ public sealed class AboutHandler : GLib.Object {
                     "<link href=\"" + PAGE_TEMPLATE_ABOUT_CSS + "\" rel=\"stylesheet\" type=\"text/css\">\n" +
                     "</head>\n" +
                     "<body class=\"incognito-body\">\n" +
-                    "  <img class=\"incognito-body-image\" src=\"ephy-resource:///com/oculusdesktop/web/page-icons/private-mode.svg\">\n" +
+                    "  <img class=\"incognito-body-image\" src=\"ephy-resource:///org/orbylis/web/page-icons/private-mode.svg\">\n" +
                     "  <br/>\n" +
                     "  <h1>%s</h1>\n" +
                     "  <p>%s</p>\n" +

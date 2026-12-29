@@ -87,12 +87,12 @@ namespace Ephy {
         return status == 0;
     }
 
-    /* Oculus: brings across the data of an earlier version or of GNOME Web (oculus/migrate.vala), which does nothing
+    /* Orbylis: brings across the data of an earlier version or of GNOME Web (orbylis/migrate.vala), which does nothing
      * when there is nothing to bring. Every program that opens the profile runs it first. */
     public void profile_utils_migrate_app_data () {
-        string program = Config.PKGLIBEXECDIR + "/oculus-web-migrate";
+        string program = Config.PKGLIBEXECDIR + "/orbylis-web-migrate";
         if (Config.DEVELOPER_MODE != 0)
-            program = Config.BUILD_ROOT + "/oculus/oculus-web-migrate";
+            program = Config.BUILD_ROOT + "/orbylis/orbylis-web-migrate";
 
         string[] argv = { program, "--new-app-id", Config.APPLICATION_ID };
 

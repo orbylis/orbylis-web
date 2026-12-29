@@ -1,8 +1,8 @@
 /*
- *  This file is part of Oculus Web. GPL-3.0-or-later.
+ *  This file is part of Orbylis Web. GPL-3.0-or-later.
  */
 
-/* Starting up as on Oculus Desktop. A program of its own: the other shell tests run as on any other desktop. */
+/* Starting up as on Orbylis Desktop. A program of its own: the other shell tests run as on any other desktop. */
 
 private void test_system_stylesheet () {
     // The system's stylesheet, not libadwaita's empty one, so that it follows the person's accent color and theme

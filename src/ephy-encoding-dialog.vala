@@ -47,7 +47,7 @@ public sealed class EncodingDialog : Adw.Dialog {
     private unowned Gtk.Widget related_box;
 
     class construct {
-        set_template_from_resource ("/com/oculusdesktop/web/gtk/encoding-dialog.ui");
+        set_template_from_resource ("/org/orbylis/web/gtk/encoding-dialog.ui");
 
         bind_template_child_full ("type_stack", false, 0);
         bind_template_child_full ("default_switch", false, 0);

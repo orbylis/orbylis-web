@@ -262,9 +262,9 @@ if get_option('unit_tests').enabled()
        env: envs
   )
 
-  # Oculus: the Ask pane (oculus/ask.vala), with a stand-in for the model service
-  ask_test = executable('test-oculus-ask',
-    'oculus-ask-test.vala',
+  # Orbylis: the Ask pane (orbylis/ask.vala), with a stand-in for the model service
+  ask_test = executable('test-orbylis-ask',
+    'orbylis-ask-test.vala',
     'ephy-test-fixtures.vala',
     dependencies: ephymain_dep,
     c_args: test_cargs,
@@ -275,8 +275,8 @@ if get_option('unit_tests').enabled()
        env: envs
   )
 
-  ask_window_test = executable('test-oculus-ask-window',
-    'oculus-ask-window-test.vala',
+  ask_window_test = executable('test-orbylis-ask-window',
+    'orbylis-ask-window-test.vala',
     'ephy-test-fixtures.vala',
     resources,
     readability_resources,

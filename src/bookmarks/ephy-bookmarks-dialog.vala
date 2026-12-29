@@ -36,7 +36,7 @@ public sealed class Ephy.BookmarksDialog : Adw.Bin {
 
     class construct {
         typeof (Granite.Placeholder).ensure ();
-        set_template_from_resource ("/com/oculusdesktop/web/gtk/bookmarks-dialog.ui");
+        set_template_from_resource ("/org/orbylis/web/gtk/bookmarks-dialog.ui");
 
         bind_template_child_full ("toast_overlay", false, 0);
         bind_template_child_full ("empty_placeholder", false, 0);

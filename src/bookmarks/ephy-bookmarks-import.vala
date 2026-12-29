@@ -80,7 +80,7 @@ public bool bookmarks_import (Ephy.BookmarksManager manager, string filename) th
     Gvdb.Table? table = root_table.get_table ("tags");
     if (table == null)
         throw import_error (BOOKMARKS_IMPORT_ERROR_TAGS,
-                            _("File is not a valid Oculus Web bookmarks file: missing tags table"));
+                            _("File is not a valid Orbylis Web bookmarks file: missing tags table"));
 
     /* Iterate over all keys (url's) in the table. */
     foreach (unowned string tag in table.get_names ())
@@ -100,7 +100,7 @@ public bool bookmarks_import (Ephy.BookmarksManager manager, string filename) th
     table = root_table.get_table ("bookmarks");
     if (table == null)
         throw import_error (BOOKMARKS_IMPORT_ERROR_BOOKMARKS,
-                            _("File is not a valid Oculus Web bookmarks file: missing bookmarks table"));
+                            _("File is not a valid Orbylis Web bookmarks file: missing bookmarks table"));
 
     manager.add_bookmarks (get_bookmarks_from_table (table));
 

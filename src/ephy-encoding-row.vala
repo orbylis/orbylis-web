@@ -27,7 +27,7 @@ public sealed class EncodingRow : Gtk.Box {
     private unowned Gtk.Image selected_image;
 
     class construct {
-        set_template_from_resource ("/com/oculusdesktop/web/gtk/encoding-row.ui");
+        set_template_from_resource ("/org/orbylis/web/gtk/encoding-row.ui");
 
         bind_template_child_full ("encoding_label", false, 0);
         bind_template_child_full ("selected_image", false, 0);

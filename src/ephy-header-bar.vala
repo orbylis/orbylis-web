@@ -22,7 +22,7 @@ namespace Ephy {
         private uint popover_hide_timeout_id;
 
         class construct {
-            set_template_from_resource ("/com/oculusdesktop/web/gtk/header-bar.ui");
+            set_template_from_resource ("/org/orbylis/web/gtk/header-bar.ui");
 
             bind_template_child_full ("header_bar", false, 0);
             bind_template_child_full ("action_bar_start", false, 0);

@@ -39,9 +39,9 @@ namespace Ephy {
         string base_path;
         if (profile_dir_is_web_application ()) {
             unowned string web_app_name = web_application_get_gapplication_id_from_profile_directory (profile_directory);
-            base_path = GLib.Path.build_path ("/", "/com/oculusdesktop/web/web-apps/", web_app_name);
+            base_path = GLib.Path.build_path ("/", "/org/orbylis/web/web-apps/", web_app_name);
         } else {
-            base_path = "/com/oculusdesktop/web/";
+            base_path = "/org/orbylis/web/";
         }
 
         foreach (unowned RelocatableSchema relocatable in RELOCATABLE_SCHEMAS) {
@@ -79,7 +79,7 @@ namespace Ephy {
              *
              * https://gitlab.gnome.org/GNOME/epiphany/issues/713
              */
-            C.error ("Oculus Web is trying to access web app settings outside web app"
+            C.error ("Orbylis Web is trying to access web app settings outside web app"
                      + " mode. Your web app may be broken. If so, you must delete it and"
                      + " recreate it.");
         }

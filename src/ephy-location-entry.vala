@@ -99,7 +99,7 @@ namespace Ephy {
 
         class construct {
             typeof (Marble.NavigationBar).ensure ();
-            set_template_from_resource ("/com/oculusdesktop/web/gtk/location-entry.ui");
+            set_template_from_resource ("/org/orbylis/web/gtk/location-entry.ui");
 
             bind_template_child_full ("nav", false, 0);
             bind_template_child_full ("site_menu_button", false, 0);
@@ -352,7 +352,7 @@ namespace Ephy {
                 dns_prefetch_handle_id = 0;
                 return GLib.Source.REMOVE;
             });
-            GLib.Source.set_name_by_id (dns_prefetch_handle_id, "[oculus-web] do_dns_prefetch");
+            GLib.Source.set_name_by_id (dns_prefetch_handle_id, "[orbylis-web] do_dns_prefetch");
         }
 
         /* A closure of the list item template, which is what it is called with */

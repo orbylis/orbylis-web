@@ -237,7 +237,7 @@ public sealed class Ephy.FindToolbar : Adw.Bin {
         }
 
         find_source_id = EmbedC.timeout_add_once (300, do_search, this);
-        GLib.Source.set_name_by_id (find_source_id, "[oculus-web] do_search");
+        GLib.Source.set_name_by_id (find_source_id, "[orbylis-web] do_search");
     }
 
     private void search_entry_changed_cb () {

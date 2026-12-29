@@ -21,7 +21,7 @@ public sealed class PasswordsView : Adw.Dialog {
     private string? expanded_record_id;
 
     class construct {
-        set_template_from_resource ("/com/oculusdesktop/web/gtk/passwords-view.ui");
+        set_template_from_resource ("/org/orbylis/web/gtk/passwords-view.ui");
 
         typeof (Granite.HeaderLabel).ensure ();
 
@@ -410,7 +410,7 @@ public sealed class PasswordsView : Adw.Dialog {
             return;
 
         refresh_source_id = GLib.Timeout.add (100, refresh_passwords_cb);
-        GLib.Source.set_name_by_id (refresh_source_id, "[oculus-web] refresh_passwords_cb");
+        GLib.Source.set_name_by_id (refresh_source_id, "[orbylis-web] refresh_passwords_cb");
     }
 
     private void password_modified_cb (Ephy.PasswordRecord record) {

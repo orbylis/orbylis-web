@@ -2,10 +2,10 @@
 # Web Process Extensions
 #
 
-web_process_extension_resource_files = files('resources/oculus-web-process-extension.gresource.xml')
-web_process_extension_resources = gnome.compile_resources('oculus-web-process-extension-resources',
+web_process_extension_resource_files = files('resources/orbylis-web-process-extension.gresource.xml')
+web_process_extension_resources = gnome.compile_resources('orbylis-web-process-extension-resources',
     web_process_extension_resource_files,
-    c_name: 'oculus_web_process_extension',
+    c_name: 'orbylis_web_process_extension',
     source_dir: 'resources'
 )
 

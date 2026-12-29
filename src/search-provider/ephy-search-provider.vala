@@ -123,7 +123,7 @@ namespace Ephy {
             string quoted_uri = GLib.Shell.quote (uri);
 
             try {
-                GLib.Process.spawn_command_line_async ("oculus-web -- " + quoted_uri);
+                GLib.Process.spawn_command_line_async ("orbylis-web -- " + quoted_uri);
             } catch (GLib.SpawnError error) {
                 C.warning ("Failed to open link %s: %s", quoted_uri, error.message);
             }

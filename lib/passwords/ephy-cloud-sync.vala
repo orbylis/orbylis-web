@@ -1,14 +1,14 @@
 /*
- *  This file is part of Oculus Web. GPL-3.0-or-later.
+ *  This file is part of Orbylis Web. GPL-3.0-or-later.
  */
 
 namespace Ephy {
     /* "Sync passkeys and passwords with Mauborgne": the host's keyring service owns the setting, the offer and the
      * install, as a Flatpak can do none of those. An older system has no such service, and then nothing is offered. */
     public sealed class CloudSync : GLib.Object {
-        private const string NAME = "com.oculusdesktop.KeyringCloudSync";
-        private const string PATH = "/com/oculusdesktop/KeyringCloudSync";
-        private const string INTERFACE = "com.oculusdesktop.KeyringCloudSync1";
+        private const string NAME = "org.orbylis.KeyringCloudSync";
+        private const string PATH = "/org/orbylis/KeyringCloudSync";
+        private const string INTERFACE = "org.orbylis.KeyringCloudSync1";
         private const string PROPERTIES = "org.freedesktop.DBus.Properties";
         /* The person installs, approves and subscribes while the call waits */
         private const int TIMEOUT_MS = 10 * 60 * 1000;

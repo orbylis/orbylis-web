@@ -306,8 +306,8 @@ private void test_password_insecure_banner (void* fixture) {
 private void test_password_wrong_http_auth (void* fixture) {
     Ephy.EmbedShell.get_default ().get_password_manager ().save (server_origin, server_origin, USERNAME, USERNAME,
                                                                  "wrong",
-                                                                 "org.gnome.Epiphany.HTTPAuthCredentials.Username",
-                                                                 "org.gnome.Epiphany.HTTPAuthCredentials.Password",
+                                                                 "org.orbylis.web.HTTPAuthCredentials.Username",
+                                                                 "org.orbylis.web.HTTPAuthCredentials.Password",
                                                                  true);
     wait_for_login (server_origin, USERNAME, "wrong");
 
