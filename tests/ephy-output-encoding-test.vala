@@ -20,6 +20,12 @@ private void test_encode_for_html_attribute () {
     assert_cmpstr (result, CompareOperator.EQ, "");
 }
 
+/* Letters and digits beyond ASCII are encoded too */
+private void test_encode_non_ascii_alphanumerics () {
+    assert_cmpstr (Ephy.encode_for_html_attribute ("aZ9é٣Ａ"), CompareOperator.EQ, "aZ9&#xE9;&#x663;&#xFF21;");
+    assert_cmpstr (Ephy.encode_for_js_quoted_data_value ("aZ9é"), CompareOperator.EQ, "aZ9\\u{E9}");
+}
+
 private void test_encode_for_js_quoted_data_value () {
     string result = Ephy.encode_for_js_quoted_data_value ("{\"key\": \"val=😀\"}");
     assert_cmpstr (result, CompareOperator.EQ, "\\u{7B}\\u{22}key\\u{22}\\u{3A}\\u{20}\\u{22}val\\u{3D}\\u{1F600}\\u{22}\\u{7D}");
@@ -34,6 +40,8 @@ int main (string[] args) {
     Test.add_func ("/lib/ephy-output-encoding/html", test_encode_for_html);
     Test.add_func ("/lib/ephy-output-encoding/html-attribute", test_encode_for_html_attribute);
     Test.add_func ("/lib/ephy-output-encoding/js-quoted-data-value", test_encode_for_js_quoted_data_value);
+
+    Test.add_func ("/lib/ephy-output-encoding/non-ascii-alphanumerics", test_encode_non_ascii_alphanumerics);
 
     return Test.run ();
 }

@@ -28,6 +28,11 @@ namespace Ephy {
         return str.str;
     }
 
+    /* 0-9, A-Z and a-z: only what is certain to be safe stays unencoded */
+    private bool is_ascii_alphanumeric (unichar u) {
+        return u < 128 && ((char) u).isalnum ();
+    }
+
     private string encode_all_except_alnum (string input, string prefix, string number_format, string suffix) {
         if (!input.validate ())
             return "";
@@ -36,7 +41,7 @@ namespace Ephy {
         int i = 0;
         unichar u;
         while (input.get_next_char (ref i, out u)) {
-            if (u.isalnum ()) {
+            if (is_ascii_alphanumeric (u)) {
                 str.append_unichar (u);
             } else {
                 str.append (prefix);
