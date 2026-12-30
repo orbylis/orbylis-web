@@ -24,7 +24,8 @@ namespace Ephy {
         ACCESS_WEBCAM_AND_MICROPHONE,
         WEBSITE_DATA_ACCESS,
         CLIPBOARD,
-        ACCESS_DISPLAY
+        ACCESS_DISPLAY,
+        POPUPS
     }
 
     private const string PERMISSIONS_FILENAME = "permissions.ini";
@@ -65,6 +66,8 @@ namespace Ephy {
             return "autoplay-permission";
         case PermissionType.ACCESS_DISPLAY:
             return "display-device-permission";
+        case PermissionType.POPUPS:
+            return "popups-permission";
         default:
             assert_not_reached ();
         }
@@ -326,6 +329,7 @@ namespace Ephy {
             js_enum.object_set_property ("ACCESS_WEBCAM", new JSC.Value.number (js_context, (double) PermissionType.ACCESS_WEBCAM));
             js_enum.object_set_property ("ACCESS_DISPLAY", new JSC.Value.number (js_context, (double) PermissionType.ACCESS_DISPLAY));
             js_enum.object_set_property ("SHOW_ADS", new JSC.Value.number (js_context, (double) PermissionType.SHOW_ADS));
+            js_enum.object_set_property ("POPUPS", new JSC.Value.number (js_context, (double) PermissionType.POPUPS));
             js_namespace.object_set_property ("PermissionType", js_enum);
         }
     }

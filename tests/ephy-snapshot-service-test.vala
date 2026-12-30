@@ -124,6 +124,45 @@ private void test_changed_address (void* fixture) {
     assert_true (FileUtils.test (data.snapshot_path, FileTest.EXISTS));
 }
 
+/* The picture of a view that has gone to another page is not saved as the first page's */
+private void test_navigated_away (void* fixture) {
+    unowned Ephy.SnapshotService service = Ephy.SnapshotService.get_default ();
+    string url = base_uri + "/left";
+
+    view.load_uri (url);
+    while (view.is_loading)
+        MainContext.default ().iteration (true);
+
+    data.request (service, view, null);
+    view.load_uri (base_uri + "/arrived");
+    data.loop.run ();
+
+    assert_nonnull ((void*) data.error);
+    assert_null ((void*) service.lookup_cached_snapshot_path (url));
+}
+
+/* Nor is the picture of a page of another site */
+private void test_other_site (void* fixture) {
+    unowned Ephy.SnapshotService service = Ephy.SnapshotService.get_default ();
+    string url = "https://elsewhere.example/";
+
+    view.load_uri (base_uri + "/shown");
+    while (view.is_loading)
+        MainContext.default ().iteration (true);
+
+    service.get_snapshot_path_for_page_async (view, url, null, (source, result) => {
+        try {
+            data.snapshot_path = ((Ephy.SnapshotService) source).get_snapshot_path_finish (result);
+        } catch (Error e) {
+            data.error = e;
+        }
+        data.loop.quit ();
+    });
+    data.loop.run ();
+
+    assert_nonnull ((void*) data.error);
+}
+
 private class MultiSnapshotData {
     public MainLoop loop = new MainLoop ();
     public uint remaining = 3;
@@ -265,6 +304,8 @@ int main (string[] args) {
     Fixtures.add (suite, "test_snapshot", set_up, test_snapshot, tear_down);
     Fixtures.add (suite, "test_cached_snapshot", set_up, test_cached_snapshot, tear_down);
     Fixtures.add (suite, "test_changed_address", set_up, test_changed_address, tear_down);
+    Fixtures.add (suite, "test_navigated_away", set_up, test_navigated_away, tear_down);
+    Fixtures.add (suite, "test_other_site", set_up, test_other_site, tear_down);
     Fixtures.add (suite, "test_snapshot_with_cancellable", set_up, test_snapshot_with_cancellable, tear_down);
     Fixtures.add (suite, "test_already_cancelled_snapshot", set_up, test_already_cancelled_snapshot, tear_down);
     Fixtures.add (suite, "test_delete_snapshot", set_up, test_delete_snapshot, tear_down);

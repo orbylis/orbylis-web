@@ -328,9 +328,8 @@ private class EmbedPrefs {
         Ephy.settings_get (Prefs.EPHY_PREFS_SCHEMA).bind (Prefs.EPHY_PREFS_ENABLE_CARET_BROWSING,
                                                             webkit_settings, "enable-caret-browsing",
                                                             GLib.SettingsBindFlags.GET);
-        /* WebKit blocks window.open () without a user gesture itself: no policy decision is asked for it */
-        web.bind (Prefs.EPHY_PREFS_WEB_ENABLE_POPUPS, webkit_settings, "javascript-can-open-windows-automatically",
-                  GLib.SettingsBindFlags.GET);
+        /* The window blocks pop-ups itself, by the site's permission: WebKit would drop them without a word */
+        webkit_settings.javascript_can_open_windows_automatically = true;
         web.bind (Prefs.EPHY_PREFS_WEB_FONT_MIN_SIZE, webkit_settings, "minimum-font-size",
                   GLib.SettingsBindFlags.GET);
         web.bind (Prefs.EPHY_PREFS_WEB_DEFAULT_ENCODING, webkit_settings, DEFAULT_ENCODING_SETTING,

@@ -50,7 +50,6 @@ private void test_switches (void* fixture) {
     unowned Gtk.Widget page = general (dialog);
 
     check_switch (page, "Block Advertisements", web_settings (), Prefs.EPHY_PREFS_WEB_ENABLE_ADBLOCK);
-    check_switch (page, "Block Popup Windows", web_settings (), Prefs.EPHY_PREFS_WEB_ENABLE_POPUPS, true);
     check_switch (page, "Block Cookie Banners", web_settings (), Prefs.EPHY_PREFS_WEB_ENABLE_COOKIE_BANNER, true);
     check_switch (page, "Ask Where to Save Files Before Downloading", web_settings (),
                   Prefs.EPHY_PREFS_WEB_ASK_ON_DOWNLOAD);

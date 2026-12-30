@@ -12,6 +12,12 @@ private void server_callback (Soup.Server server, Soup.ServerMessage msg, string
     unowned Soup.MessageHeaders response_headers = msg.get_response_headers ();
     unowned Soup.MessageBody response_body = msg.get_response_body ();
 
+    if (path == "/stall") {
+        /* Never answered */
+        msg.pause ();
+        return;
+    }
+
     if (path == "/redirect") {
         msg.set_status (Soup.Status.MOVED_PERMANENTLY, null);
         response_headers.append ("Location", "/redirect-result");
@@ -372,34 +378,101 @@ private void test_ephy_web_view_welcome () {
     wait_for_welcome (embed, true);
 }
 
-/* window.open () from a timer, without a user gesture */
-private void test_ephy_web_view_popup_blocking () {
-    unowned GLib.Settings web = Ephy.settings_get (Prefs.EPHY_PREFS_WEB_SCHEMA);
+/* window.open () from a timer, without a user gesture, still reaches the window, which decides by the site's
+ * permission */
+private void test_ephy_web_view_popup_reaches_window () {
+    var view = (Ephy.WebView) TestC.object_ref_sink (new_web_view ());
+    var loop = new MainLoop ();
+    int asked = 0;
 
-    foreach (bool allow in new bool[] { false, true }) {
-        web.set_boolean (Prefs.EPHY_PREFS_WEB_ENABLE_POPUPS, allow);
+    view.create.connect (() => {
+        asked++;
+        Gtk.Widget? no_view = null;
+        return no_view;
+    });
+    view.notify["title"].connect (() => {
+        if (view.title == "done")
+            loop.quit ();
+    });
+    view.load_html ("<script>setTimeout (() => { window.open ('about:blank'); document.title = 'done'; }, 100)</script>",
+                    "http://127.0.0.1:12321/");
+    loop.run ();
 
-        var view = (Ephy.WebView) TestC.object_ref_sink (new_web_view ());
-        var loop = new MainLoop ();
-        int asked = 0;
+    assert_cmpint (asked, CompareOperator.EQ, 1);
+}
 
-        view.create.connect (() => {
-            asked++;
-            Gtk.Widget? no_view = null;
-            return no_view;
-        });
-        view.notify["title"].connect (() => {
-            if (view.title == "done")
-                loop.quit ();
-        });
-        view.load_html ("<script>setTimeout (() => { window.open ('about:blank'); document.title = 'done'; }, 100)</script>",
-                        "http://127.0.0.1:12321/");
-        loop.run ();
+private const string LOADED_ORIGIN = "http://127.0.0.1:12321";
+private const string STALLED_URL = "http://localhost:12321/stall";
 
-        assert_cmpint (asked, CompareOperator.EQ, allow ? 1 : 0);
-    }
+/* Leaves the view showing a page of one site while a page of another is still on its way */
+private void load_then_stall (Ephy.WebView view) {
+    var loop = new MainLoop ();
+    ulong id = view.load_changed.connect ((web_view, event) => {
+        if (event == WebKit.LoadEvent.FINISHED)
+            loop.quit ();
+    });
+    view.load_url (LOADED_ORIGIN + "/");
+    loop.run ();
+    view.disconnect (id);
 
-    web.reset (Prefs.EPHY_PREFS_WEB_ENABLE_POPUPS);
+    view.load_url (STALLED_URL);
+    while (view.get_address () != STALLED_URL)
+        MainContext.default ().iteration (true);
+}
+
+private void test_ephy_web_view_permission_uses_committed_address (void* fixture) {
+    unowned Ephy.WebView view = fixture_view;
+    var loop = new MainLoop ();
+    string? asked_for = null;
+
+    load_then_stall (view);
+    assert_cmpstr (view.get_committed_address (), CompareOperator.EQ, LOADED_ORIGIN + "/");
+
+    view.permission_requested.connect ((type, request, origin) => {
+        asked_for = origin;
+        request.deny ();
+        loop.quit ();
+    });
+    view.evaluate_javascript.begin ("Notification.requestPermission ();", -1, null, null, null);
+    loop.run ();
+
+    assert_cmpstr (asked_for, CompareOperator.EQ, LOADED_ORIGIN);
+    view.stop_loading ();
+}
+
+private void test_ephy_web_view_title_of_uncommitted_page (void* fixture) {
+    unowned Ephy.WebView view = fixture_view;
+    unowned Ephy.HistoryService history = Ephy.EmbedShell.get_default ().get_global_history_service ();
+    var loop = new MainLoop ();
+
+    history.add_visit (new Ephy.HistoryPageVisit (STALLED_URL, 1, Ephy.HistoryPageVisitType.TYPED), null,
+                       (source, result) => loop.quit ());
+    loop.run ();
+    history.set_url_title (STALLED_URL, "Theirs", null, (source, result) => loop.quit ());
+    loop.run ();
+
+    load_then_stall (view);
+    ulong id = view.notify["title"].connect (() => {
+        if (view.title == "Spoofed")
+            loop.quit ();
+    });
+    view.evaluate_javascript.begin ("document.title = 'Spoofed';", -1, null, null, null);
+    loop.run ();
+    view.disconnect (id);
+    view.stop_loading ();
+
+    string? title = null;
+    history.get_url (STALLED_URL, null, (source, result) => {
+        try {
+            title = history.get_url_finish (result).title;
+        } catch (Error e) {
+            assert_no_error (e);
+        }
+        loop.quit ();
+    });
+    loop.run ();
+
+    assert_cmpstr (title, CompareOperator.EQ, "Theirs");
 }
 
 int main (string[] args) {
@@ -441,10 +514,12 @@ int main (string[] args) {
     Test.add_func ("/embed/ephy-web-view/load_url", test_ephy_web_view_load_url);
 
     Test.add_func ("/embed/ephy-web-view/applications_closed_while_loading", test_ephy_web_view_applications_closed_while_loading);
-    Test.add_func ("/embed/ephy-web-view/popup_blocking", test_ephy_web_view_popup_blocking);
+    Test.add_func ("/embed/ephy-web-view/popup_reaches_window", test_ephy_web_view_popup_reaches_window);
     Test.add_func ("/embed/ephy-web-view/welcome", test_ephy_web_view_welcome);
 
     var suite = new TestSuite ("web-view");
+    Fixtures.add (suite, "permission-uses-committed-address", set_up_view, test_ephy_web_view_permission_uses_committed_address, tear_down_view);
+    Fixtures.add (suite, "title-of-uncommitted-page", set_up_view, test_ephy_web_view_title_of_uncommitted_page, tear_down_view);
     Fixtures.add (suite, "normalize_or_autosearch", set_up_view, test_ephy_web_view_normalize_or_autosearch, tear_down_view);
     Fixtures.add (suite, "provisional_load_failure_updates_back_forward_list", set_up_view, test_ephy_web_view_provisional_load_failure_updates_back_forward_list, tear_down_view);
     Fixtures.add (suite, "error-pages-not-stored-in-history", set_up_view, test_ephy_web_view_error_pages_not_stored_in_history, tear_down_view);

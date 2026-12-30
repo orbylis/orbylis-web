@@ -817,6 +817,13 @@ public sealed class WebView : WebKit.WebView {
          * when adding it to the history db in load_committed. Should probably try to
          * use EphyWebView:address instead?
          */
+        /* A redirected load changes the URI before the new page is committed, while the title still comes from the
+         * previous page, which must not name another site in history */
+        unowned string? committed = last_committed_address;
+        if ((uri != null ? Ephy.uri_to_security_origin (uri) : null) !=
+            (committed != null ? Ephy.uri_to_security_origin (committed) : null))
+            return;
+
         if (uri != null && title != null && title != "" && !history_frozen)
             history_service.set_url_title (uri, title, null, null);
 
@@ -1006,6 +1013,11 @@ public sealed class WebView : WebKit.WebView {
         return false;
     }
 
+    /* The address of the page that is loaded, which get_address () may run ahead of */
+    public unowned string? get_committed_address () {
+        return last_committed_address;
+    }
+
     private bool permission_request_cb (WebKit.PermissionRequest request) {
         unowned Ephy.EmbedShell shell = Ephy.EmbedShell.get_default ();
         Ephy.PermissionType permission_type;
@@ -1040,7 +1052,10 @@ public sealed class WebView : WebKit.WebView {
             return false;
         }
 
-        string? origin = Ephy.uri_to_security_origin (get_address ());
+        /* The address may be that of a page not committed yet, while the previous one still runs and is asking. With
+         * nothing committed, WebKit denies the unhandled request. */
+        unowned string? committed = get_committed_address ();
+        string? origin = committed != null ? Ephy.uri_to_security_origin (committed) : null;
         if (origin == null)
             return false;
 

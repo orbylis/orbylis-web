@@ -29,6 +29,7 @@ namespace Ephy {
         public Gdk.Pixbuf? snapshot;
         public unowned WebKit.WebView? web_view;  /* a weak pointer */
         public string url;
+        public string? page_uri;  /* the web view's address when the snapshot was asked for */
 
         public SnapshotAsyncData (SnapshotService service, Gdk.Pixbuf? snapshot, WebKit.WebView? web_view, string url) {
             this.service = service;
@@ -36,8 +37,10 @@ namespace Ephy {
             this.web_view = web_view;
             this.url = url;
 
-            if (web_view != null)
+            if (web_view != null) {
+                page_uri = web_view.get_uri ();
                 web_view.add_weak_pointer ((void**) (&this.web_view));
+            }
         }
 
         ~SnapshotAsyncData () {
@@ -46,7 +49,9 @@ namespace Ephy {
         }
 
         public SnapshotAsyncData copy () {
-            return new SnapshotAsyncData (service, snapshot, web_view, url);
+            var data = new SnapshotAsyncData (service, snapshot, web_view, url);
+            data.page_uri = page_uri;
+            return data;
         }
 
         /* The task takes its own reference */
@@ -169,8 +174,29 @@ namespace Ephy {
             C.task_return_string (task, (owned) path);
         }
 
+        /* Whether a view at @current still shows the page kept under @url: it is at that address, or has not moved
+         * since the picture was asked for and is on the same site */
+        private static bool shows_page (string? current, string? asked_at, string url) {
+            if (current == null)
+                return false;
+            if (current.split ("#", 2)[0] == url.split ("#", 2)[0])
+                return true;
+
+            string? origin = uri_to_security_origin (url);
+            return current == asked_at && origin != null && origin == uri_to_security_origin (current);
+        }
+
         private void save_snapshot (Gdk.Texture texture, GLib.Task task) {
             unowned SnapshotAsyncData data = (SnapshotAsyncData) task.get_task_data ();
+
+            /* A redirected load changes the address before the new page shows, so the picture would be saved as
+             * another page's thumbnail. The address may differ from the URL it is kept under, but not in origin. */
+            if (data.web_view == null || !shows_page (data.web_view.get_uri (), data.page_uri, data.url)) {
+                task.return_new_error (GLib.Quark.from_string ("ephy-snapshot-service-error-quark"),
+                                       SnapshotServiceError.WEB_VIEW,
+                                       "WebView URI changed while taking snapshot for \"%s\"", data.url);
+                return;
+            }
 
             data.snapshot = prepare_snapshot (texture);
             if (data.snapshot == null) {

@@ -117,6 +117,8 @@ public sealed class Window : Adw.ApplicationWindow, Ephy.EmbedContainer, Ephy.Li
     private GLib.ListModel? search_engine_model;
     private GLib.List<VerifyUrlData> pending_decisions;
     private ulong filters_initialized_id;
+    /* The sites whose pop-up question is open */
+    private GLib.GenericSet<string> pending_popup_origins;
 
     private int current_width;
     private int current_height;
@@ -163,6 +165,7 @@ public sealed class Window : Adw.ApplicationWindow, Ephy.EmbedContainer, Ephy.Li
     }
 
     construct {
+        pending_popup_origins = new GLib.GenericSet<string> (GLib.str_hash, GLib.str_equal);
         previous_embed = GLib.WeakRef (null);
         cancellable = null;
 
@@ -1337,9 +1340,85 @@ public sealed class Window : Adw.ApplicationWindow, Ephy.EmbedContainer, Ephy.Li
         return window.create_web_view_cb (web_view, navigation_action);
     }
 
-    private unowned Gtk.Widget create_web_view_cb (WebKit.WebView web_view, WebKit.NavigationAction navigation_action) {
+    /* The origin of the page that is loaded, which decides about its pop-ups */
+    private static string? committed_origin (WebKit.WebView web_view) {
+        unowned string? address = ((Ephy.WebView) web_view).get_committed_address ();
+
+        return address != null ? Ephy.uri_to_security_origin (address) : null;
+    }
+
+    private static bool is_popup_allowed (WebKit.WebView web_view) {
+        string? origin = committed_origin (web_view);
+        if (origin == null)
+            return false;
+
+        unowned Ephy.PermissionsManager manager = Ephy.EmbedShell.get_default ().get_permissions_manager ();
+        return manager.get_permission (Ephy.PermissionType.POPUPS, origin) == Ephy.Permission.PERMIT;
+    }
+
+    private void handle_blocked_popup (WebKit.WebView web_view) {
+        unowned Ephy.Embed embed = embed_of (web_view);
+
+        if (embed != active_embed) {
+            embed.set_animate_popup_blocked (true);
+        } else if (header_bar.get_title_widget () is Ephy.LocationEntry) {
+            unowned Ephy.LocationEntry lentry = (Ephy.LocationEntry) header_bar.get_title_widget ();
+            ((Ephy.SiteMenuButton) lentry.get_site_menu_button ()).animate_popup_blocked ();
+        }
+
+        string? origin = committed_origin (web_view);
+        if (origin == null)
+            return;
+
+        unowned Ephy.PermissionsManager manager = Ephy.EmbedShell.get_default ().get_permissions_manager ();
+        if (manager.get_permission (Ephy.PermissionType.POPUPS, origin) == Ephy.Permission.UNDECIDED)
+            ask_about_popups (origin);
+    }
+
+    /* One question at a time for a site, however many windows it tries to open */
+    private void ask_about_popups (string origin) {
+        if (!get_visible () || pending_popup_origins.contains (origin))
+            return;
+
+        pending_popup_origins.add (origin);
+
+        var dialog = Ephy.message_dialog_new (this, _("Pop-up Request"), "", "dialog-question");
+        dialog.secondary_label.use_markup = true;
+        dialog.secondary_text = _("The page at “%s” would like to show pop-up windows").printf (
+            GLib.Markup.printf_escaped ("<b>%s</b>", origin));
+
+        Ephy.message_dialog_add_button (dialog, _("_Ask Later"), Response.CLOSE);
+        Ephy.message_dialog_add_button (dialog, _("_Deny"), Response.REJECT, "destructive-action");
+        Ephy.message_dialog_add_button (dialog, _("_Allow"), Response.ACCEPT, "suggested-action");
+
+        connect_popup_dialog (dialog, origin);
+
+        Ephy.message_dialog_present (dialog, Response.CLOSE, true);
+    }
+
+    private void connect_popup_dialog (Gtk.Dialog dialog, string origin) {
+        /* The closure holds the window and the origin until the dialog is answered */
+        Window window = this;
+        string pending_origin = origin;
+
+        dialog.response.connect ((response) => {
+            window.pending_popup_origins.remove (pending_origin);
+
+            if (response == Response.ACCEPT)
+                set_permission (Ephy.PermissionType.POPUPS, pending_origin, true);
+            else if (response == Response.REJECT)
+                set_permission (Ephy.PermissionType.POPUPS, pending_origin, false);
+        });
+    }
+
+    private unowned Gtk.Widget? create_web_view_cb (WebKit.WebView web_view, WebKit.NavigationAction navigation_action) {
         Ephy.NewTabFlags flags;
         unowned Window target_window;
+
+        if (!navigation_action.is_user_gesture () && !is_popup_allowed (web_view)) {
+            handle_blocked_popup (web_view);
+            return null;
+        }
 
         if (Ephy.EmbedShell.get_default ().mode != Ephy.EmbedShellMode.APPLICATION &&
             (Ephy.settings_get (Prefs.EPHY_PREFS_SCHEMA).get_boolean (Prefs.EPHY_PREFS_NEW_WINDOWS_IN_TABS) ||
@@ -1516,6 +1595,11 @@ public sealed class Window : Adw.ApplicationWindow, Ephy.EmbedContainer, Ephy.Li
         if (!Ephy.embed_utils_address_has_web_scheme (request_uri)) {
             unowned string? view_uri = web_view.get_uri ();
 
+            /* The page asking is the committed one: the URI may already be that of a page still loading. Unless it
+             * is the link itself, as when typed into the address bar. */
+            if (view_uri != request_uri)
+                view_uri = ((Ephy.WebView) web_view).get_committed_address ();
+
             decision.ignore ();
 
             if (view_uri == null)
@@ -1541,9 +1625,9 @@ public sealed class Window : Adw.ApplicationWindow, Ephy.EmbedContainer, Ephy.Li
         }
 
         if (decision_type == WebKit.PolicyDecisionType.NEW_WINDOW_ACTION &&
-            !Ephy.settings_get (Prefs.EPHY_PREFS_WEB_SCHEMA).get_boolean (Prefs.EPHY_PREFS_WEB_ENABLE_POPUPS) &&
-            !navigation_action.is_user_gesture ()) {
+            !navigation_action.is_user_gesture () && !is_popup_allowed (web_view)) {
             decision.ignore ();
+            handle_blocked_popup (web_view);
             return true;
         }
 
@@ -1821,6 +1905,11 @@ public sealed class Window : Adw.ApplicationWindow, Ephy.EmbedContainer, Ephy.Li
             if (embed.get_animate_reader_mode ()) {
                 site_menu_button.animate_reader_mode ();
                 embed.set_animate_reader_mode (false);
+            }
+
+            if (embed.get_animate_popup_blocked ()) {
+                site_menu_button.animate_popup_blocked ();
+                embed.set_animate_popup_blocked (false);
             }
         }
 

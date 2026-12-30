@@ -55,6 +55,7 @@ public sealed class SecurityDialog : Adw.Dialog {
     private unowned Adw.ComboRow access_webcam_combo_row;
     private unowned Adw.ComboRow access_display_combo_row;
     private unowned Adw.ComboRow autoplay_combo_row;
+    private unowned Adw.ComboRow popups_combo_row;
 
     class construct {
         set_template_from_resource ("/org/orbylis/web/gtk/security-dialog.ui");
@@ -132,6 +133,11 @@ public sealed class SecurityDialog : Adw.Dialog {
         autoplay_combo_row = add_permission_combo_row (_("Media Autoplay"), false, _("Without Sound"));
         autoplay_combo_row.notify["selected"].connect (on_autoplay_policy_combo_row_changed);
         listbox.append (autoplay_combo_row);
+
+        /* TRANSLATORS: This is a permission toggle in the Security & Permissions dialog. */
+        popups_combo_row = add_permission_combo_row (_("Pop-ups"), false, null);
+        popups_combo_row.notify["selected"].connect (on_popups_combo_row_changed);
+        listbox.append (popups_combo_row);
     }
 
     /* Returns the floating row; the caller appends it to the list */
@@ -209,6 +215,7 @@ public sealed class SecurityDialog : Adw.Dialog {
         set_permission_combo_row_state (permissions_manager, Ephy.PermissionType.ACCESS_WEBCAM, origin, access_webcam_combo_row);
         set_permission_combo_row_state (permissions_manager, Ephy.PermissionType.ACCESS_DISPLAY, origin, access_display_combo_row);
         set_permission_combo_row_state (permissions_manager, Ephy.PermissionType.AUTOPLAY_POLICY, origin, autoplay_combo_row);
+        set_permission_combo_row_state (permissions_manager, Ephy.PermissionType.POPUPS, origin, popups_combo_row);
     }
 
     private void apply_security_level (Ephy.SecurityLevel security_level) {
@@ -312,6 +319,10 @@ public sealed class SecurityDialog : Adw.Dialog {
 
     private void on_autoplay_policy_combo_row_changed () {
         handle_permission_combo_row_changed (autoplay_combo_row, Ephy.PermissionType.AUTOPLAY_POLICY);
+    }
+
+    private void on_popups_combo_row_changed () {
+        handle_permission_combo_row_changed (popups_combo_row, Ephy.PermissionType.POPUPS);
     }
 }
 

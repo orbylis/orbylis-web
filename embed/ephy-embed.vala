@@ -70,6 +70,7 @@ public sealed class Embed : Gtk.Box {
     private bool inspector_loaded;
     private bool first_load_finished;
     private bool animate_reader_mode;
+    private bool animate_popup_blocked;
     private bool animate_search_engine = true;
 
     /* Property order matters: they are set in this order on construction, and the title needs the view */
@@ -309,6 +310,14 @@ public sealed class Embed : Gtk.Box {
 
     public void set_typed_input (string? input) {
         typed_input = input;
+    }
+
+    public bool get_animate_popup_blocked () {
+        return animate_popup_blocked;
+    }
+
+    public void set_animate_popup_blocked (bool animate) {
+        animate_popup_blocked = animate;
     }
 
     public bool get_animate_reader_mode () {

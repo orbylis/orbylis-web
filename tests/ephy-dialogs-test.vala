@@ -348,11 +348,12 @@ private void test_security (void* fixture) {
     Ephy.PermissionType[] types = {
         Ephy.PermissionType.SHOW_NOTIFICATIONS, Ephy.PermissionType.SAVE_PASSWORD,
         Ephy.PermissionType.ACCESS_LOCATION, Ephy.PermissionType.ACCESS_MICROPHONE,
-        Ephy.PermissionType.ACCESS_WEBCAM, Ephy.PermissionType.ACCESS_DISPLAY, Ephy.PermissionType.AUTOPLAY_POLICY
+        Ephy.PermissionType.ACCESS_WEBCAM, Ephy.PermissionType.ACCESS_DISPLAY, Ephy.PermissionType.AUTOPLAY_POLICY,
+        Ephy.PermissionType.POPUPS
     };
     string[] titles = {
         "Notifications", "Password Saving", "Location Access", "Microphone Access", "Webcam Access",
-        "Display Access", "Media Autoplay"
+        "Display Access", "Media Autoplay", "Pop-ups"
     };
     for (int i = 0; i < types.length; i++) {
         unowned Adw.ComboRow combo = (Adw.ComboRow) Ui.row (dialog, titles[i]);

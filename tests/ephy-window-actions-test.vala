@@ -16,6 +16,17 @@ private void serve (Soup.Server server, Soup.ServerMessage message, string path,
                          "It goes on for a while, and then some more, to be sure of it.</p>");
         body = text.str + "</article></body></html>";
     }
+    if (path == "/stall") {
+        /* Never answered */
+        message.pause ();
+        return;
+    }
+    if (path == "/popup")
+        body = "<title>popup</title><script>setTimeout (() => { window.open ('/opened'); window.open ('/opened'); " +
+               "document.title = 'tried'; }, 100)</script>";
+    if (path == "/popup-link")
+        body = "<title>popup-link</title><a href='/opened' target='_blank'>x</a>" +
+               "<script>setTimeout (() => { document.querySelector ('a').click (); document.title = 'tried'; }, 100)</script>";
     message.set_status (200, null);
     message.set_response ("text/html", Soup.MemoryUse.COPY, body.data);
 }
@@ -421,6 +432,94 @@ private void tear_down (void* fixture) {
     Ui.close_windows ();
 }
 
+/* How many questions are being asked */
+private int questions () {
+    int n = 0;
+    foreach (unowned Gtk.Widget toplevel in Gtk.Window.list_toplevels ()) {
+        if (toplevel is Granite.MessageDialog && toplevel.visible)
+            n++;
+    }
+    return n;
+}
+
+/* Loads a page which tries to open a pop-up without a user gesture */
+private void try_popup (string path) {
+    view ().load_uri (origin + path);
+    Ui.wait_until (() => view ().title == "tried", path);
+    Ui.spin (300);
+}
+
+private Ephy.Permission popup_permission () {
+    return Ephy.EmbedShell.get_default ().get_permissions_manager ().get_permission (
+        Ephy.PermissionType.POPUPS, Ephy.uri_to_security_origin (origin));
+}
+
+private void set_popup_permission (Ephy.Permission permission) {
+    Ephy.EmbedShell.get_default ().get_permissions_manager ().set_permission (
+        Ephy.PermissionType.POPUPS, Ephy.uri_to_security_origin (origin), permission);
+}
+
+private void test_popups (void* fixture) {
+    unowned GLib.Settings main_settings = Ephy.settings_get (Prefs.EPHY_PREFS_SCHEMA);
+    main_settings.set_boolean (Prefs.EPHY_PREFS_NEW_WINDOWS_IN_TABS, true);
+    one_tab ();
+    set_popup_permission (Ephy.Permission.UNDECIDED);
+
+    /* Blocked and asked about, once however often the page tries */
+    try_popup ("popup");
+    assert_cmpint (questions (), CompareOperator.EQ, 1);
+    assert_cmpint (tabs ().n_pages, CompareOperator.EQ, 1);
+    respond (Gtk.ResponseType.CLOSE);
+    assert_cmpint ((int) popup_permission (), CompareOperator.EQ, (int) Ephy.Permission.UNDECIDED);
+
+    /* Asked again after "Ask Later"; allowing is remembered */
+    try_popup ("popup");
+    respond (Gtk.ResponseType.ACCEPT);
+    assert_cmpint ((int) popup_permission (), CompareOperator.EQ, (int) Ephy.Permission.PERMIT);
+    assert_cmpint (tabs ().n_pages, CompareOperator.EQ, 1);
+
+    view ().load_uri (origin + "popup");
+    Ui.wait_until (() => tabs ().n_pages > 1, "the pop-up");
+    assert_cmpint (questions (), CompareOperator.EQ, 0);
+    Ui.spin (500);
+    tabs ().get_tab_view ().selected_page = tabs ().get_tab_view ().get_nth_page (0);
+    one_tab ();
+
+    /* Denied sites are not asked about */
+    set_popup_permission (Ephy.Permission.DENY);
+    try_popup ("popup");
+    assert_cmpint (questions (), CompareOperator.EQ, 0);
+    assert_cmpint (tabs ().n_pages, CompareOperator.EQ, 1);
+
+    /* A link for a new window, followed by the page itself */
+    set_popup_permission (Ephy.Permission.UNDECIDED);
+    try_popup ("popup-link");
+    assert_cmpint (tabs ().n_pages, CompareOperator.EQ, 1);
+    respond (Gtk.ResponseType.REJECT);
+    assert_cmpint ((int) popup_permission (), CompareOperator.EQ, (int) Ephy.Permission.DENY);
+
+    set_popup_permission (Ephy.Permission.UNDECIDED);
+    main_settings.reset (Prefs.EPHY_PREFS_NEW_WINDOWS_IN_TABS);
+}
+
+/* A page asking to open another app is named, not the one on its way */
+private void test_external_link_origin (void* fixture) {
+    one_tab ();
+    load ("asking");
+    string stalled = origin.replace ("127.0.0.1", "localhost") + "stall";
+    view ().load_uri (stalled);
+    Ui.wait_until (() => view ().get_address () == stalled, "the load to start");
+
+    view ().evaluate_javascript.begin (
+        "const f = document.createElement ('iframe'); f.src = 'mailto:a@b.test'; document.body.append (f);",
+        -1, null, null, null);
+    var dialog = (Granite.MessageDialog) Ui.question ();
+    assert_true (dialog.secondary_text.contains (Ephy.uri_to_security_origin (origin)));
+    assert_false (dialog.secondary_text.contains ("localhost"));
+    respond (Gtk.ResponseType.CANCEL);
+    view ().stop_loading ();
+}
+
 int main (string[] args) {
     unowned string[] argv = args;
     if (!Ui.init (ref argv, "ephy-window-actions"))
@@ -441,6 +540,8 @@ int main (string[] args) {
     Fixtures.add (suite, "reload", set_up, test_reload, tear_down);
     Fixtures.add (suite, "zoom", set_up, test_zoom, tear_down);
     Fixtures.add (suite, "location", set_up, test_location, tear_down);
+    Fixtures.add (suite, "popups", set_up, test_popups, tear_down);
+    Fixtures.add (suite, "external-link-origin", set_up, test_external_link_origin, tear_down);
     Fixtures.add (suite, "page", set_up, test_page, tear_down);
     Fixtures.add (suite, "modes", set_up, test_modes, tear_down);
     Fixtures.add (suite, "overview-undo", set_up, test_overview_undo, tear_down);

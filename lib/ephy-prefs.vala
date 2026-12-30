@@ -63,7 +63,6 @@ namespace Prefs {
     public const string EPHY_PREFS_WEB_MONOSPACE_FONT = "monospace-font";
     public const string EPHY_PREFS_WEB_ENABLE_USER_CSS = "enable-user-css";
     public const string EPHY_PREFS_WEB_ENABLE_USER_JS = "enable-user-js";
-    public const string EPHY_PREFS_WEB_ENABLE_POPUPS = "enable-popups";
     public const string EPHY_PREFS_WEB_ENABLE_SPELL_CHECKING = "enable-spell-checking";
     public const string EPHY_PREFS_WEB_USER_AGENT = "user-agent";
     public const string EPHY_PREFS_WEB_DEFAULT_ENCODING = "default-encoding";
@@ -127,7 +126,6 @@ namespace Prefs {
         EPHY_PREFS_WEB_MONOSPACE_FONT,
         EPHY_PREFS_WEB_ENABLE_USER_CSS,
         EPHY_PREFS_WEB_ENABLE_USER_JS,
-        EPHY_PREFS_WEB_ENABLE_POPUPS,
         EPHY_PREFS_WEB_ENABLE_SPELL_CHECKING,
         EPHY_PREFS_WEB_USER_AGENT,
         EPHY_PREFS_WEB_DEFAULT_ENCODING,

@@ -13,7 +13,6 @@ public class PrefsGeneralPage : Adw.PreferencesPage {
 
     /* Web Content */
     private unowned Adw.SwitchRow adblock_allow_row;
-    private unowned Adw.SwitchRow popups_allow_row;
     private unowned Adw.SwitchRow cookie_banner_allow_row;
 
     /* Homepage */
@@ -77,7 +76,6 @@ public class PrefsGeneralPage : Adw.PreferencesPage {
 
         /* Web Content */
         bind_template_child_full ("adblock_allow_row", false, 0);
-        bind_template_child_full ("popups_allow_row", false, 0);
         bind_template_child_full ("cookie_banner_allow_row", false, 0);
 
         /* Homepage */
@@ -164,7 +162,6 @@ public class PrefsGeneralPage : Adw.PreferencesPage {
         webapp_url_row = (Adw.EntryRow) get_template_child (type, "webapp_url_row");
         webapp_title_row = (Adw.EntryRow) get_template_child (type, "webapp_title_row");
         adblock_allow_row = (Adw.SwitchRow) get_template_child (type, "adblock_allow_row");
-        popups_allow_row = (Adw.SwitchRow) get_template_child (type, "popups_allow_row");
         cookie_banner_allow_row = (Adw.SwitchRow) get_template_child (type, "cookie_banner_allow_row");
         homepage_box = (Gtk.Widget) get_template_child (type, "homepage_box");
         new_tab_homepage_radiobutton = (Gtk.CheckButton) get_template_child (type, "new_tab_homepage_radiobutton");
@@ -872,7 +869,6 @@ public class PrefsGeneralPage : Adw.PreferencesPage {
 
         /* Web Content */
         web.bind (Prefs.EPHY_PREFS_WEB_ENABLE_ADBLOCK, adblock_allow_row, "active", GLib.SettingsBindFlags.DEFAULT);
-        web.bind (Prefs.EPHY_PREFS_WEB_ENABLE_POPUPS, popups_allow_row, "active", GLib.SettingsBindFlags.INVERT_BOOLEAN);
         web.bind (Prefs.EPHY_PREFS_WEB_ENABLE_COOKIE_BANNER, cookie_banner_allow_row, "active",
                   GLib.SettingsBindFlags.INVERT_BOOLEAN);
 

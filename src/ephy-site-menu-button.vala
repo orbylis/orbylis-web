@@ -241,6 +241,11 @@ namespace Ephy {
             animate (2);
         }
 
+        public void animate_popup_blocked () {
+            do_animation = true;
+            animate (3);
+        }
+
         public void cancel_animation () {
             if (timeout_id != 0) {
                 GLib.Source.remove (timeout_id);
