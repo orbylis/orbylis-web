@@ -542,12 +542,9 @@ public bool bookmarks_import_from_chrome (Ephy.BookmarksManager manager, string 
     while (!iter.is_end ()) {
         var next = iter.next ();
         unowned Ephy.Bookmark bookmark = iter.get ();
-        unowned Ephy.Bookmark? existing_bookmark = get_existing_bookmark (bookmark.get_url (), bookmark.tags, manager);
-
-        if (existing_bookmark != null) {
-            iter.insert_before (existing_bookmark);
+        /* A bookmark already there only gains the imported tags */
+        if (get_existing_bookmark (bookmark.get_url (), bookmark.tags, manager) != null)
             iter.remove ();
-        }
         iter = next;
     }
 

@@ -279,6 +279,24 @@ private void test_chrome_reimport (void* fixture) {
     }
 }
 
+private void test_chrome_import_twice (void* fixture) {
+    var manager = empty_manager ();
+    string path = Path.build_filename (Ephy.profile_dir (), "Bookmarks");
+    write_file (path, """{"roots":{"bar":{"type":"folder","name":"bar","children":[
+        {"type":"url","name":"A","url":"https://chrome.example/a","date_added":"1"},
+        {"type":"url","name":"B","url":"https://chrome.example/b","date_added":"2"},
+        {"type":"url","name":"C","url":"https://chrome.example/c","date_added":"3"}]}}}""");
+
+    for (int i = 0; i < 2; i++) {
+        try {
+            Ephy.bookmarks_import_from_chrome (manager, path);
+        } catch (Error e) {
+            assert_no_error (e);
+        }
+        assert_cmpuint (manager.get_n_items (), CompareOperator.EQ, 3);
+    }
+}
+
 private bool import_firefox (Ephy.BookmarksManager manager, string profile) {
     Error* error = null;
     bool imported = Ephy.bookmarks_import_from_firefox (manager, profile, &error);
@@ -366,6 +384,7 @@ int main (string[] args) {
     Fixtures.add (suite, "html_round_trip", clean_profile, test_html_round_trip, clean_profile);
     Fixtures.add (suite, "chrome_without_date", clean_profile, test_chrome_without_date, clean_profile);
     Fixtures.add (suite, "chrome_reimport", clean_profile, test_chrome_reimport, clean_profile);
+    Fixtures.add (suite, "chrome_import_twice", clean_profile, test_chrome_import_twice, clean_profile);
     Fixtures.add (suite, "firefox_reimport", clean_profile, test_firefox_reimport, clean_profile);
     TestSuite.get_root ().add_suite ((owned) suite);
 
