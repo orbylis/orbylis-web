@@ -275,6 +275,27 @@ namespace Ephy {
                    history_service_initialize_visits_table (this);
         }
 
+        /* Apart from creating the tables, so that databases made before get them too. Without them every visit reads
+         * the whole table, and every deletion the whole child table. */
+        private void ensure_indexes () {
+            assert_history_thread ();
+
+            const string[] INDEXES = {
+                "CREATE INDEX IF NOT EXISTS hosts_url_index ON hosts (url)",
+                "CREATE INDEX IF NOT EXISTS urls_url_index ON urls (url)",
+                "CREATE INDEX IF NOT EXISTS urls_host_index ON urls (host)",
+                "CREATE INDEX IF NOT EXISTS visits_url_index ON visits (url)"
+            };
+
+            foreach (unowned string sql in INDEXES) {
+                try {
+                    history_database.execute (sql);
+                } catch (GLib.Error error) {
+                    C.warning ("Could not create history database index: %s", error.message);
+                }
+            }
+        }
+
         private void close_database_connections () {
             assert_history_thread ();
 
@@ -310,6 +331,9 @@ namespace Ephy {
 
             if (!success)
                 return null;
+
+            /* Creating the indexes can be slow, so the constructor does not wait for it */
+            self.ensure_indexes ();
 
             do {
                 void* message = HistoryC.async_queue_try_pop (self.queue);
@@ -930,7 +954,8 @@ namespace Ephy {
             close_database_connections ();
             history_database.delete_database ();
 
-            open_database_connections ();
+            if (open_database_connections ())
+                ensure_indexes ();
             open_transaction ();
 
             this.ref ();

@@ -408,6 +408,66 @@ private void test_clear (void* fixture) {
     run.loop.run ();
 }
 
+/* Which of the indexes the database on disk has */
+private int count_indexes () {
+    var connection = new Ephy.SQLiteConnection (Ephy.SQLiteConnectionMode.READWRITE, test_db_filename ());
+    int count = 0;
+
+    try {
+        connection.open ();
+        var statement = connection.create_statement (
+            "SELECT COUNT(*) FROM sqlite_master WHERE type = 'index' AND name IN " +
+            "('hosts_url_index', 'urls_url_index', 'urls_host_index', 'visits_url_index')",
+            Ephy.SQLiteStatementLifetime.SHORT_LIVED);
+        assert_true (statement.step ());
+        count = statement.get_column_as_int (0);
+    } catch (Error e) {
+        assert_no_error (e);
+    }
+    connection.close ();
+
+    return count;
+}
+
+/* Waits for the history thread to have done everything asked of it before */
+private void wait_for_history (Run run) {
+    run.service.find_urls (0, 0, (uint) (-1), 0, null, Ephy.HistorySortType.MOST_RECENTLY_VISITED, null,
+                           (source, result) => run.loop.quit ());
+    run.loop.run ();
+}
+
+private void test_indexes (void* fixture) {
+    var run = fixture_run;
+
+    wait_for_history (run);
+    run.service = null;
+    assert_cmpint (count_indexes (), CompareOperator.EQ, 4);
+
+    /* A database made before there were indexes gets them */
+    var connection = new Ephy.SQLiteConnection (Ephy.SQLiteConnectionMode.READWRITE, test_db_filename ());
+    try {
+        connection.open ();
+        connection.execute ("DROP INDEX urls_url_index");
+        connection.execute ("DROP INDEX visits_url_index");
+    } catch (Error e) {
+        assert_no_error (e);
+    }
+    connection.close ();
+    assert_cmpint (count_indexes (), CompareOperator.EQ, 2);
+
+    run.service = new Ephy.HistoryService (test_db_filename (), Ephy.SQLiteConnectionMode.READWRITE);
+    wait_for_history (run);
+    run.service = null;
+    assert_cmpint (count_indexes (), CompareOperator.EQ, 4);
+
+    /* Clearing makes a new database, with its indexes */
+    run.service = new Ephy.HistoryService (test_db_filename (), Ephy.SQLiteConnectionMode.READWRITE);
+    run.service.clear (null, null);
+    wait_for_history (run);
+    run.service = null;
+    assert_cmpint (count_indexes (), CompareOperator.EQ, 4);
+}
+
 private void test_cancellation (void* fixture) {
     var run = fixture_run;
     var cancellable = new Cancellable ();
@@ -465,6 +525,7 @@ int main (string[] args) {
     Fixtures.add (suite, "test_complex_url_query", set_up, test_complex_url_query, tear_down);
     Fixtures.add (suite, "test_complex_url_query_with_time_range", set_up, test_complex_url_query_with_time_range, tear_down);
     Fixtures.add (suite, "test_clear", set_up, test_clear, tear_down);
+    Fixtures.add (suite, "indexes", set_up, test_indexes, tear_down);
     Fixtures.add (suite, "test_cancellation", set_up, test_cancellation, tear_down);
     TestSuite.get_root ().add_suite ((owned) suite);
 
