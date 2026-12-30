@@ -111,7 +111,14 @@ private void test_password_csv_round_trip () {
         records.append (new Ephy.PasswordRecord ("{id}", "https://example.com", "https://example.com",
                                                  "user", password, null, null, 1, 1));
 
-    var rows = Ephy.password_csv_parse (Ephy.password_csv_format (records));
+    string csv = Ephy.password_csv_format (records);
+    assert_true (csv.has_prefix ("name,url,username,password,note\r\n"));
+    assert_true (csv.has_suffix (",\r\n"));
+    /* Spaces are not special in CSV: nothing is quoted for them */
+    assert_true (csv.contains (",user,with space,\r\n"));
+    assert_true (csv.contains (",user, edges ,\r\n"));
+
+    var rows = parse (csv);
     assert_cmpint ((int) rows.length, CompareOperator.EQ, passwords.length + 1);
     for (int i = 0; i < passwords.length; i++) {
         assert_cmpint (rows[i + 1].fields.length, CompareOperator.EQ, 5);
@@ -119,15 +126,51 @@ private void test_password_csv_round_trip () {
     }
 }
 
-private void test_password_csv_foreign () {
-    /* As other browsers write it: a BOM, CRLF line ends, unquoted spaces and quotes, blank lines */
-    var rows = Ephy.password_csv_parse ("\uFEFFurl,username,password\r\nhttps://a.test,me,my pass\"word\r\n\r\nhttps://b.test,,\"x\"\r\n");
+private GenericArray<Ephy.PasswordCsvRow> parse (string csv) {
+    try {
+        return Ephy.password_csv_parse (csv);
+    } catch (Error e) {
+        error ("%s", e.message);
+    }
+}
 
-    assert_cmpint ((int) rows.length, CompareOperator.EQ, 3);
+private void test_password_csv_foreign () {
+    /* As other browsers write it: a BOM, CRLF or LF line ends, unquoted spaces, blank lines */
+    var rows = parse ("\uFEFFurl,username,password\r\nhttps://a.test,me, my pass word \r\n\r\nhttps://b.test,,\"x\"\n\nhttps://c.test,\"a\"\"b\",a\rb");
+
+    assert_cmpint ((int) rows.length, CompareOperator.EQ, 4);
     assert_cmpstr (rows[0].fields[0], CompareOperator.EQ, "url");
-    assert_cmpstr (rows[1].fields[2], CompareOperator.EQ, "my pass\"word");
+    assert_cmpstr (rows[1].fields[2], CompareOperator.EQ, " my pass word ");
     assert_cmpstr (rows[2].fields[1], CompareOperator.EQ, "");
     assert_cmpstr (rows[2].fields[2], CompareOperator.EQ, "x");
+    assert_cmpstr (rows[3].fields[1], CompareOperator.EQ, "a\"b");
+    /* A carriage return alone does not end a row */
+    assert_cmpstr (rows[3].fields[2], CompareOperator.EQ, "a\rb");
+
+    assert_cmpint ((int) parse ("").length, CompareOperator.EQ, 0);
+    assert_cmpint ((int) parse ("\r\n\n").length, CompareOperator.EQ, 0);
+    assert_cmpint (parse ("a,\n")[0].fields.length, CompareOperator.EQ, 2);
+    assert_cmpint (parse ("\"\"")[0].fields.length, CompareOperator.EQ, 1);
+}
+
+private void test_password_csv_malformed () {
+    string[] files = {
+        "url,password\nhttps://a.test,my pass\"word\n",
+        "url,password\nhttps://a.test, \"x\"\n",
+        "url,password\nhttps://a.test,\"x\"y\n",
+        "url,password\nhttps://a.test,\"x\" ,z\n",
+        "url,password\nhttps://a.test,\"unterminated\n"
+    };
+
+    foreach (unowned string csv in files) {
+        try {
+            Ephy.password_csv_parse (csv);
+            assert_not_reached ();
+        } catch (Error e) {
+            assert_cmpstr (e.domain.to_string (), CompareOperator.EQ, "EphyPasswordsImportErrorQuark");
+            assert_cmpint (e.code, CompareOperator.EQ, 1002);
+        }
+    }
 }
 
 int main (string[] args) {
@@ -155,6 +198,7 @@ int main (string[] args) {
     Test.add_func ("/lib/passwords/import/chrome-decrypt", test_chrome_password_decrypt);
     Test.add_func ("/lib/passwords/csv/round-trip", test_password_csv_round_trip);
     Test.add_func ("/lib/passwords/csv/foreign", test_password_csv_foreign);
+    Test.add_func ("/lib/passwords/csv/malformed", test_password_csv_malformed);
 
     int ret = Test.run ();
 

@@ -12,11 +12,17 @@ namespace Ephy {
         CSV
     }
 
-    private const int PASSWORDS_IMPORT_ERROR_PASSWORDS = 1001;
+    private const int PASSWORDS_IMPORT_ERROR_DATABASE_UNREADABLE = 1001;
+    private const int PASSWORDS_IMPORT_ERROR_CSV_MALFORMED = 1002;
 
     private GLib.Error passwords_import_error (string message) {
         return new GLib.Error (GLib.Quark.from_string ("EphyPasswordsImportErrorQuark"),
-                               PASSWORDS_IMPORT_ERROR_PASSWORDS, "%s", message);
+                               PASSWORDS_IMPORT_ERROR_DATABASE_UNREADABLE, "%s", message);
+    }
+
+    private GLib.Error passwords_csv_error (string message) {
+        return new GLib.Error (GLib.Quark.from_string ("EphyPasswordsImportErrorQuark"),
+                               PASSWORDS_IMPORT_ERROR_CSV_MALFORMED, "%s", message);
     }
 
     /* The key Chrome keeps in the keyring */
@@ -254,51 +260,72 @@ namespace Ephy {
         }
     }
 
-    /* RFC 4180: a quoted field may hold commas, line breaks and doubled quotes; everything else is kept as written */
-    public GLib.GenericArray<PasswordCsvRow> password_csv_parse (string csv) {
+    private enum CsvState {
+        FIELD_START,
+        UNQUOTED,
+        QUOTED,
+        AFTER_QUOTE
+    }
+
+    /* RFC 4180: a quoted field may hold commas, line breaks and doubled quotes; spaces are part of a field. Rows end
+     * in CRLF, or in LF as Chrome writes them. A quote anywhere else fails the whole file: better than importing a
+     * mangled password, or silently losing one. */
+    public GLib.GenericArray<PasswordCsvRow> password_csv_parse (string csv) throws GLib.Error {
         var rows = new GLib.GenericArray<PasswordCsvRow> ();
         var row = new PasswordCsvRow ();
         var field = new GLib.StringBuilder ();
-        bool quoted = false;     /* inside quotes */
-        bool was_quoted = false; /* the field started with a quote */
+        var state = CsvState.FIELD_START;
+        bool row_has_content = false;
         char* text = (char*) csv;
-        int i = csv.has_prefix ("\xef\xbb\xbf") ? 3 : 0;
 
-        while (true) {
+        for (int i = csv.has_prefix ("\xef\xbb\xbf") ? 3 : 0; ; i++) {
             char c = text[i];
+            bool end_of_row = c == '\0' || c == '\n' || (c == '\r' && text[i + 1] == '\n');
 
-            if (quoted && c != '\0') {
+            if (state == CsvState.QUOTED) {
+                if (c == '\0')
+                    throw passwords_csv_error (_("Malformed CSV quoted field does not have a terminating quote"));
+
                 if (c != '"') {
                     field.append_c (c);
                 } else if (text[i + 1] == '"') {
                     field.append_c (c);
                     i++;
                 } else {
-                    quoted = false;
+                    state = CsvState.AFTER_QUOTE;
                 }
-            } else if (c == ',' || c == '\n' || c == '\r' || c == '\0') {
+            } else if (end_of_row) {
                 /* A blank line is not a row */
-                bool blank = c != ',' && row.fields.length == 0 && field.len == 0 && !was_quoted;
-                if (!blank)
+                if (row_has_content) {
                     row.add (field.str);
-                field.truncate (0);
-                was_quoted = false;
-
-                if (c != ',' && !blank) {
                     rows.add (row);
                     row = new PasswordCsvRow ();
+                    field.truncate (0);
+                    row_has_content = false;
+                    state = CsvState.FIELD_START;
                 }
+
                 if (c == '\0')
                     break;
-            } else if (c == '"' && !was_quoted && field.str.strip () == "") {
+                if (c == '\r')
+                    i++;
+            } else if (c == ',') {
+                row.add (field.str);
                 field.truncate (0);
-                quoted = true;
-                was_quoted = true;
-            } else if (!(was_quoted && c == ' ')) {
+                row_has_content = true;
+                state = CsvState.FIELD_START;
+            } else if (state == CsvState.AFTER_QUOTE) {
+                throw passwords_csv_error (_("Malformed CSV quoted field has characters after its closing quote"));
+            } else if (c == '"') {
+                if (state == CsvState.UNQUOTED)
+                    throw passwords_csv_error (_("Malformed CSV unquoted field contains a quote"));
+                row_has_content = true;
+                state = CsvState.QUOTED;
+            } else {
                 field.append_c (c);
+                row_has_content = true;
+                state = CsvState.UNQUOTED;
             }
-
-            i++;
         }
 
         return rows;
@@ -310,10 +337,18 @@ namespace Ephy {
         try {
             GLib.FileUtils.get_contents (filename, out file_string);
         } catch (GLib.FileError error) {
-            throw new GLib.Error (error.domain, error.code, "%s%s", _("Error in reading CSV file"), error.message);
+            throw new GLib.Error (error.domain, error.code, "%s: %s", _("Error in reading CSV file"), error.message);
         }
 
-        var rows = password_csv_parse (file_string);
+        GLib.GenericArray<PasswordCsvRow> rows;
+        try {
+            rows = password_csv_parse (file_string);
+        } catch (GLib.Error error) {
+            throw new GLib.Error (error.domain, error.code, "%s: %s", _("Error in reading CSV file"), error.message);
+        }
+
+        if (rows.length == 0)
+            throw passwords_csv_error (_("CSV file is empty"));
 
         for (uint i = 1; i < rows.length; i++) {
             unowned PasswordCsvRow header = rows[0];

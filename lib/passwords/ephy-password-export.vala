@@ -6,8 +6,8 @@
 
 namespace Ephy {
     private string escape_csv_field (string field) {
-        bool must_escape = field.index_of_char (' ') >= 0 ||
-                           field.index_of_char (',') >= 0 ||
+        /* Spaces are not special in CSV */
+        bool must_escape = field.index_of_char (',') >= 0 ||
                            field.index_of_char ('"') >= 0 ||
                            field.index_of_char ('\n') >= 0 ||
                            field.index_of_char ('\r') >= 0;
@@ -38,7 +38,8 @@ namespace Ephy {
     }
 
     public string password_csv_format (GLib.List<PasswordRecord> records) {
-        var csv = new GLib.StringBuilder ("name,url,username,password,note\n");
+        /* RFC 4180: rows end in CRLF */
+        var csv = new GLib.StringBuilder ("name,url,username,password,note\r\n");
 
         foreach (unowned PasswordRecord record in records) {
             append_csv_field (csv, get_export_name (record));
@@ -49,7 +50,7 @@ namespace Ephy {
             csv.append_c (',');
             append_csv_field (csv, record.password);
             /* There are no notes */
-            csv.append (",\n");
+            csv.append (",\r\n");
         }
 
         return csv.str;
@@ -74,7 +75,7 @@ namespace Ephy {
 
             var bytes = new GLib.Bytes (password_csv_format (records).data);
 
-            file.replace_contents_bytes_async.begin (bytes, null, false, GLib.FileCreateFlags.NONE, cancellable,
+            file.replace_contents_bytes_async.begin (bytes, null, false, GLib.FileCreateFlags.PRIVATE, cancellable,
                                                      (file_object, file_result) => {
                 try {
                     file.replace_contents_async.end (file_result, null);

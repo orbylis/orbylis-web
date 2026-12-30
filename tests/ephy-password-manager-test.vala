@@ -84,6 +84,47 @@ private void test_autofill_write (void* fixture) {
     assert_cmpuint (logins (manager).length (), CompareOperator.EQ, 1);
 }
 
+/* A file that is not right imports nothing, and says why */
+private void test_csv_import_refused (void* fixture) {
+    string[] files = { "", "url,password\n" + ORIGIN + ",one\n" + ORIGIN + ",t\"wo\n" };
+
+    foreach (unowned string contents in files) {
+        try {
+            FileUtils.set_contents (csv, contents);
+        } catch (FileError e) {
+            assert_no_error (e);
+        }
+        try {
+            Ephy.password_import_from_csv (manager, csv);
+            assert_not_reached ();
+        } catch (Error e) {
+            assert_true (e.message.contains ("CSV"));
+        }
+        assert_cmpuint (logins (manager).length (), CompareOperator.EQ, 0);
+    }
+}
+
+private void test_csv_export_is_private (void* fixture) {
+    save (manager, "alice", "one");
+    string path = csv + ".export";
+    var loop = new MainLoop ();
+
+    Ephy.password_export (manager, path, null, (object, result) => {
+        try {
+            Ephy.passwords_export_finish (manager, result);
+        } catch (Error e) {
+            assert_no_error (e);
+        }
+        loop.quit ();
+    });
+    loop.run ();
+
+    Posix.Stat info;
+    assert_cmpint (Posix.stat (path, out info), CompareOperator.EQ, 0);
+    assert_cmpuint ((uint) (info.st_mode & 0777), CompareOperator.EQ, 0600);
+    FileUtils.unlink (path);
+}
+
 private void test_csv_import (void* fixture) {
     try {
         FileUtils.set_contents (csv, "name,url,username,password\n" +
@@ -156,6 +197,8 @@ int main (string[] args) {
     Fixtures.add (suite, "update", set_up, test_update, tear_down);
     Fixtures.add (suite, "autofill-write", set_up, test_autofill_write, tear_down);
     Fixtures.add (suite, "csv-import", set_up, test_csv_import, tear_down);
+    Fixtures.add (suite, "csv_import_refused", set_up, test_csv_import_refused, tear_down);
+    Fixtures.add (suite, "csv_export_is_private", set_up, test_csv_export_is_private, tear_down);
     Fixtures.add (suite, "flush", set_up, test_flush, tear_down);
     TestSuite.get_root ().add_suite ((owned) suite);
 
