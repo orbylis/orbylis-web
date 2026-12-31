@@ -24,6 +24,8 @@ finish-args:
   - --filesystem=xdg-run/orbylis-models
   # Lets the AI gate start the model service when the setting is on
   - --talk-name=org.orbylis.Models1
+  # Orby, the assistant, may work with the Ask panel: seeing its name is how the panel knows the caller is Orby
+  - --talk-name=org.orbylis.orby
   # Keeping saved passwords in Mauborgne: the setting and offer are the keyring service's, the passwords go to Mauborgne
   - --talk-name=org.orbylis.KeyringCloudSync
   - --talk-name=io.github.jhaygood86.mauborgne.Credentials
