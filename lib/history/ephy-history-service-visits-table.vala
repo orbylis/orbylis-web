@@ -109,7 +109,7 @@ namespace Ephy {
         for (unowned GLib.List<string>? l = query.substring_list; l != null; l = l.next)
             sql.append ("(urls.url LIKE ? OR urls.title LIKE ?) AND ");
 
-        sql.append ("1");
+        sql.append ("1 ORDER BY visits.id");
 
         var visits = new GLib.List<HistoryPageVisit> ();
         SQLiteStatement statement;

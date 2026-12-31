@@ -417,7 +417,8 @@ private int count_indexes () {
         connection.open ();
         var statement = connection.create_statement (
             "SELECT COUNT(*) FROM sqlite_master WHERE type = 'index' AND name IN " +
-            "('hosts_url_index', 'urls_url_index', 'urls_host_index', 'visits_url_index')",
+            "('hosts_url_index', 'urls_url_index', 'urls_host_index', 'visits_url_index', " +
+            "'urls_pinned_visit_count_index', 'visits_visit_time_index')",
             Ephy.SQLiteStatementLifetime.SHORT_LIVED);
         assert_true (statement.step ());
         count = statement.get_column_as_int (0);
@@ -441,7 +442,7 @@ private void test_indexes (void* fixture) {
 
     wait_for_history (run);
     run.service = null;
-    assert_cmpint (count_indexes (), CompareOperator.EQ, 4);
+    assert_cmpint (count_indexes (), CompareOperator.EQ, 6);
 
     /* A database made before there were indexes gets them */
     var connection = new Ephy.SQLiteConnection (Ephy.SQLiteConnectionMode.READWRITE, test_db_filename ());
@@ -453,19 +454,19 @@ private void test_indexes (void* fixture) {
         assert_no_error (e);
     }
     connection.close ();
-    assert_cmpint (count_indexes (), CompareOperator.EQ, 2);
+    assert_cmpint (count_indexes (), CompareOperator.EQ, 4);
 
     run.service = new Ephy.HistoryService (test_db_filename (), Ephy.SQLiteConnectionMode.READWRITE);
     wait_for_history (run);
     run.service = null;
-    assert_cmpint (count_indexes (), CompareOperator.EQ, 4);
+    assert_cmpint (count_indexes (), CompareOperator.EQ, 6);
 
     /* Clearing makes a new database, with its indexes */
     run.service = new Ephy.HistoryService (test_db_filename (), Ephy.SQLiteConnectionMode.READWRITE);
     run.service.clear (null, null);
     wait_for_history (run);
     run.service = null;
-    assert_cmpint (count_indexes (), CompareOperator.EQ, 4);
+    assert_cmpint (count_indexes (), CompareOperator.EQ, 6);
 }
 
 private void test_cancellation (void* fixture) {

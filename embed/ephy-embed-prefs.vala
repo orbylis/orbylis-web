@@ -118,22 +118,26 @@ private class EmbedPrefs {
         }
     }
 
-    private static void update_user_javascript_on_all_ucm () {
+    /* Only our own script goes: the content managers hold other scripts too */
+    private static void replace_user_javascript_on_all_ucm (WebKit.UserScript? new_javascript) {
         foreach (unowned WebKit.UserContentManager ucm in ucm_list) {
-            ucm.remove_all_scripts ();
             if (javascript != null)
-                ucm.add_script (javascript);
+                ucm.remove_script (javascript);
+            if (new_javascript != null)
+                ucm.add_script (new_javascript);
         }
+
+        javascript = new_javascript;
     }
 
     private static void read_user_javascript (GLib.File file) {
         read_user_file (file, (text) => {
-            javascript = null;
+            WebKit.UserScript? new_javascript = null;
             if (text != null) {
-                javascript = new WebKit.UserScript (text, WebKit.UserContentInjectedFrames.ALL_FRAMES,
+                new_javascript = new WebKit.UserScript (text, WebKit.UserContentInjectedFrames.ALL_FRAMES,
                                                     WebKit.UserScriptInjectionTime.END, null, null);
             }
-            update_user_javascript_on_all_ucm ();
+            replace_user_javascript_on_all_ucm (new_javascript);
         });
     }
 
@@ -148,12 +152,11 @@ private class EmbedPrefs {
 
         if (user_javascript_monitor != null) {
             user_javascript_monitor.changed.disconnect (user_javascript_file_changed);
-            /* FIXME: this drops the style sheet's monitor, as the C code did */
-            user_style_sheet_monitor = null;
+            user_javascript_monitor = null;
         }
 
         if (!value) {
-            update_user_javascript_on_all_ucm ();
+            replace_user_javascript_on_all_ucm (null);
             return;
         }
 
