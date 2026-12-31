@@ -475,6 +475,51 @@ private void test_ephy_web_view_title_of_uncommitted_page (void* fixture) {
     assert_cmpstr (title, CompareOperator.EQ, "Theirs");
 }
 
+/* The title of a page once it has finished loading, which is after the user script would have run */
+private string? load_for_title (Ephy.WebView view) {
+    var loop = new MainLoop ();
+    ulong id = view.load_changed.connect ((web_view, event) => {
+        if (event == WebKit.LoadEvent.FINISHED)
+            loop.quit ();
+    });
+    view.load_html ("<title>plain</title>", "http://127.0.0.1:12321/");
+    loop.run ();
+    view.disconnect (id);
+
+    /* The title can follow the end of the load */
+    Timeout.add (200, () => {
+        loop.quit ();
+        return Source.REMOVE;
+    });
+    loop.run ();
+
+    return view.title;
+}
+
+private void test_ephy_web_view_user_javascript (void* fixture) {
+    unowned Ephy.WebView view = fixture_view;
+    unowned Settings web = Ephy.settings_get (Prefs.EPHY_PREFS_WEB_SCHEMA);
+    var path = Path.build_filename (Ephy.profile_dir (), Defines.USER_JAVASCRIPT_FILENAME);
+
+    try {
+        FileUtils.set_contents (path, "document.title = 'scripted';");
+    } catch (FileError e) {
+        assert_no_error (e);
+    }
+    web.set_boolean (Prefs.EPHY_PREFS_WEB_ENABLE_USER_JS, true);
+
+    /* The file is read in the background */
+    int tries = 0;
+    while (load_for_title (view) != "scripted")
+        assert_cmpint (++tries, CompareOperator.LT, 25);
+
+    /* Turning it off takes the script out of views that are open */
+    web.set_boolean (Prefs.EPHY_PREFS_WEB_ENABLE_USER_JS, false);
+    assert_cmpstr (load_for_title (view), CompareOperator.EQ, "plain");
+
+    FileUtils.unlink (path);
+}
+
 int main (string[] args) {
     /* FIXME: disable AC mode for now for WebView tests because CI doesn't support it. */
     Environment.set_variable ("WEBKIT_DISABLE_COMPOSITING_MODE", "1", false);
@@ -523,6 +568,7 @@ int main (string[] args) {
     Fixtures.add (suite, "normalize_or_autosearch", set_up_view, test_ephy_web_view_normalize_or_autosearch, tear_down_view);
     Fixtures.add (suite, "provisional_load_failure_updates_back_forward_list", set_up_view, test_ephy_web_view_provisional_load_failure_updates_back_forward_list, tear_down_view);
     Fixtures.add (suite, "error-pages-not-stored-in-history", set_up_view, test_ephy_web_view_error_pages_not_stored_in_history, tear_down_view);
+    Fixtures.add (suite, "user-javascript", set_up_view, test_ephy_web_view_user_javascript, tear_down_view);
     TestSuite.get_root ().add_suite ((owned) suite);
 
     int ret = Test.run ();
