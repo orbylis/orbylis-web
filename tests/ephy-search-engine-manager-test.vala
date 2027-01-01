@@ -271,6 +271,41 @@ private void test_opensearch () {
     assert_cmpstr ("https://www.opensearch.test/s=%test+search", CompareOperator.EQ, built_suggestions_address);
 }
 
+private void test_load_suggestions () {
+    var server = (Soup.Server) Object.new (typeof (Soup.Server));
+    server.add_handler (null, (server, msg, path, query) => {
+        msg.set_status (200, null);
+        msg.set_response ("application/json", Soup.MemoryUse.COPY, "[\"a\",[\"apple\",\"apricot\"]]".data);
+    });
+    try {
+        server.listen_local (0, Soup.ServerListenOptions.IPV4_ONLY);
+    } catch (Error e) {
+        assert_not_reached ();
+    }
+
+    var engine = new Ephy.SearchEngine ();
+    engine.name = "Local";
+    engine.url = "https://local.test/?q=%s";
+    var url = server.get_uris ().data.to_string () + "?q=a";
+    var session = new Soup.Session ();
+
+    /* Twice, so that the second query finds the connection already there */
+    for (int i = 0; i < 2; i++) {
+        var loop = new MainLoop ();
+        uint found = 0;
+        Ephy.SearchEngine.load_suggestions_async.begin (session, url, engine, null, (obj, res) => {
+            try {
+                found = Ephy.SearchEngine.load_suggestions_async.end (res).get_length ();
+            } catch (Error e) {
+                error ("%s", e.message);
+            }
+            loop.quit ();
+        });
+        loop.run ();
+        assert_cmpuint (found, CompareOperator.EQ, 2);
+    }
+}
+
 int main (string[] args) {
     Ephy.debug_init ();
 
@@ -288,6 +323,7 @@ int main (string[] args) {
 
     Test.add_func ("/lib/search-engine-manager/test_search_bang_for_name", test_search_bang_for_name);
     Test.add_func ("/lib/search-engine-manager/test_opensearch", test_opensearch);
+    Test.add_func ("/lib/search-engine/load_suggestions", test_load_suggestions);
 
     var suite = new TestSuite ("search-engines");
     Fixtures.add (suite, "test_search_engine_manager", set_up, test_search_engine_manager, tear_down);

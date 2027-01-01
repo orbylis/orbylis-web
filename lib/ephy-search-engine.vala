@@ -133,17 +133,20 @@ namespace Ephy {
         /* Fetches the suggestions from built_suggestions_url, which was built for engine with
          * build_suggestions_address() or ephy_search_engine_manager_parse_bang_suggestions().
          */
-        public static async GLib.Sequence<Suggestion> load_suggestions_async (string built_suggestions_url,
+        public static async GLib.Sequence<Suggestion> load_suggestions_async (Soup.Session session,
+                                                                               string built_suggestions_url,
                                                                                SearchEngine engine,
                                                                                GLib.Cancellable? cancellable) throws GLib.Error {
             assert (built_suggestions_url != "");
 
-            var session = new Soup.Session ();
-            session.user_agent = user_agent_get ();
-
             Soup.Message? msg = new Soup.Message ("GET", built_suggestions_url);
             if (msg == null)
                 throw new GLib.IOError.INVALID_ARGUMENT (_("Invalid search suggestions URL: %s"), built_suggestions_url);
+
+            /* Each new letter cancels the previous query, and its connection too if it is not ready yet. Preconnect
+             * without a cancellable so the next query can use the connection even if this one gets cancelled.
+             */
+            session.preconnect_async.begin (new Soup.Message ("HEAD", built_suggestions_url), GLib.Priority.DEFAULT, null);
 
             GLib.Bytes bytes;
             try {

@@ -52,12 +52,19 @@ namespace Ephy {
         private GLib.Sequence<Ephy.Suggestion> items = new GLib.Sequence<Ephy.Suggestion> ();
         private GLib.Cancellable? icon_cancellable;
         private uint num_custom_entries;
+        /* Kept for all search suggestion queries, so that they can reuse the connection */
+        private Soup.Session session;
 
         public Ephy.BookmarksManager bookmarks_manager { get; construct set; }
         public Ephy.HistoryService history_service { get; construct set; }
 
         public SuggestionModel (Ephy.HistoryService history_service, Ephy.BookmarksManager bookmarks_manager) {
             GLib.Object (history_service: history_service, bookmarks_manager: bookmarks_manager);
+        }
+
+        construct {
+            session = new Soup.Session ();
+            session.user_agent = user_agent_get ();
         }
 
         ~SuggestionModel () {
@@ -336,7 +343,7 @@ namespace Ephy {
                                                            GLib.Cancellable? cancellable) {
             try {
                 GLib.Sequence<Ephy.Suggestion> suggestions =
-                    yield Ephy.SearchEngine.load_suggestions_async (url, engine, cancellable);
+                    yield Ephy.SearchEngine.load_suggestions_async (session, url, engine, cancellable);
 
                 assert (data.search_engine_suggestions.get_length () == 0);
                 /* Nicer than looping manually. */
