@@ -3282,6 +3282,12 @@ public sealed class Window : Adw.ApplicationWindow, Ephy.EmbedContainer, Ephy.Li
         tab_bar.view = tab_view.get_tab_view ();
         tab_view.set_tab_bar (tab_bar);
 
+        /* Under Stained Glass the header and tab bars are see-through, so the pages are painted. Other themes have no
+         * rules for "glass". */
+        add_css_class ("glass");
+        tab_view.add_css_class (Granite.STYLE_CLASS_BACKGROUND);
+        action_bar.add_css_class (Granite.STYLE_CLASS_BACKGROUND);
+
         unowned Ephy.Shell shell = Ephy.Shell.get_default ();
         var mode = shell.mode;
 
